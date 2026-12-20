@@ -1,7 +1,5 @@
 # Column TXT Viewer & Editor
 
-**A text viewer first, an editor second.**
-
 Column TXT Viewer & Editor is an offline Windows app for *reading* plain-text files
 comfortably. It lays a `.txt`, `.md`, `.log` or any other text file out in
 newspaper-style columns, like the pages of a book, and you scroll sideways through
