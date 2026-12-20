@@ -1,0 +1,17 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1288, height: 717 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => localStorage.clear()); await p.reload();
+await p.keyboard.press('Control+n'); await p.waitForTimeout(400);
+const cl = await p.locator('#columns .column-line').first().boundingBox(); await p.mouse.click(cl.x + 5, cl.y + 5);
+await p.keyboard.type('Alpha'); await p.keyboard.press('Control+Enter'); await p.waitForTimeout(700);
+await p.keyboard.press('Control+Enter'); await p.waitForTimeout(700);
+console.log('2nd ctrl+enter on empty:', await p.textContent('#status'), '| editing', await p.evaluate(() => !!document.querySelector('#columns textarea') && document.activeElement.tagName));
+await p.keyboard.press('Enter'); await p.keyboard.press('Control+Enter'); await p.waitForTimeout(700);
+console.log('after Enter, ctrl+enter:', await p.textContent('#status'));
+await p.keyboard.type('Beta'); await p.keyboard.press('Control+Enter'); await p.waitForTimeout(700); await p.keyboard.type('Gamma');
+await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+console.log(await p.evaluate(() => [...document.querySelectorAll('#columns .column')].map(c => (c.classList.contains('collapsed') ? 'H:' : '') + [...c.querySelectorAll('.column-line')].map(l => l.textContent).join('|'))));
+console.log('errors', errs); await b.close();

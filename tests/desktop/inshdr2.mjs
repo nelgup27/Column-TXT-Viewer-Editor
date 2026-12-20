@@ -1,0 +1,17 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => { localStorage.setItem('column-txt-insert-headers', JSON.stringify([{ id: 'k', text: 'Chapter {n}' }])); localStorage.setItem('column-txt-insert-header', 'k'); });
+const text = ['Chapter 1', '', 'Alpha line.', 'Beta line.', 'Gamma line.', 'Delta line.'].join('\n');
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from(text) }); await p.waitForTimeout(400);
+const all = () => p.$$eval('#columns > .column:not(.collapsed)', cs => cs.map(c => [...c.querySelectorAll('.column-line')].map(l => l.textContent).join(' / ')));
+const clickLine = async n => { const r = await p.locator('#columns .column-line', { hasText: n }).first().boundingBox(); await p.mouse.click(r.x + 30, r.y + 5); await p.waitForTimeout(200); };
+await clickLine('Beta'); await p.keyboard.press('Alt+Enter'); await p.waitForTimeout(300); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+console.log('Alt+Enter:', await all());
+await clickLine('Delta'); await p.keyboard.press('Control+Alt+Enter'); await p.waitForTimeout(300); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+console.log('Ctrl+Alt+Enter:', await all());
+const r = await p.locator('#columns .column-line', { hasText: 'Alpha' }).first().boundingBox(); await p.mouse.click(r.x + 5, r.y + 5, { button: 'right' }); await p.waitForTimeout(200);
+console.log('menu', await p.$$eval('#context-menu button', bs => bs.slice(0,4).map(b => b.textContent.trim())));
+console.log('errors', errs); await b.close();

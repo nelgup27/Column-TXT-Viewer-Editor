@@ -1,0 +1,13 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1288, height: 717 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => localStorage.clear()); await p.reload();
+await p.keyboard.press('Control+n'); await p.waitForTimeout(400);
+const cl = await p.locator('#columns .column-line').first().boundingBox(); await p.mouse.click(cl.x + 5, cl.y + 5);
+await p.keyboard.type('Alpha line'); await p.keyboard.press('Control+Enter'); await p.waitForTimeout(800);
+const st = () => p.evaluate(() => { const t = document.querySelector('#columns textarea'); return { ta: t && JSON.stringify(t.value), sel: t && t.selectionStart, focus: document.activeElement.tagName, cols: document.querySelectorAll('#columns .column').length }; });
+console.log(await st());
+await p.keyboard.type('Beta'); console.log(await st());
+console.log('errors', errs); await b.close();

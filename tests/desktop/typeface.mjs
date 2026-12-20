@@ -1,0 +1,10 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from('Alpha.') }); await p.waitForTimeout(400);
+console.log(await p.$eval('#font-family', s => [s.style.fontFamily, ...[...s.options].map(o => o.value + ': ' + o.style.fontFamily)]));
+await p.$eval('#font-family', s => { s.value = 'georgia'; s.dispatchEvent(new Event('change', { bubbles: true })); }); await p.waitForTimeout(200);
+console.log('after', await p.$eval('#font-family', s => s.style.fontFamily));
+console.log('errors', errs); await b.close();

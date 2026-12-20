@@ -1,0 +1,12 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => { localStorage.setItem('column-txt-insert-headers', JSON.stringify([{id:'a',text:'Chapter {n}'},{id:'b',text:'{fill:═}\nHeading\n{fill:═}'}])); localStorage.setItem('column-txt-insert-header','b'); });
+await p.reload();
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from('Alpha.\nBeta.') }); await p.waitForTimeout(400);
+const r = await p.locator('#columns .column-line', { hasText: 'Beta' }).first().boundingBox(); await p.mouse.click(r.x + 5, r.y + 5, { button: 'right' }); await p.waitForTimeout(300);
+const bb = await p.locator('#context-menu').boundingBox();
+await p.screenshot({ path: '/tmp/tests/menuih.png', clip: bb });
+console.log(await p.$eval('#context-menu [data-action="insert-header"]', e => [e.textContent, getComputedStyle(e.querySelector('.ih-type')).display]));
+await b.close();

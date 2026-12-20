@@ -1,0 +1,15 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 600 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.setInputFiles('#file', { name: 'k.txt', mimeType: 'text/plain', buffer: Buffer.from(Array.from({ length: 40 }, (_, i) => `L${i + 1}`).join('\n')) }); await p.waitForTimeout(400);
+await p.keyboard.press('Control+f'); await p.waitForTimeout(200);
+const fb = await p.locator('#find-bar').boundingBox();
+await p.keyboard.press('Control+g'); await p.waitForTimeout(300);
+const pb = await p.locator('#popover').boundingBox();
+console.log('find', Math.round(fb.x + fb.width), Math.round(fb.y), 'goto', Math.round(pb.x + pb.width), Math.round(pb.y), 'find hidden now', await p.$eval('#find-bar', e => e.hidden));
+await p.screenshot({ path: '/tmp/tests/gotopos.png', clip: { x: 900, y: 0, width: 500, height: 160 } });
+await p.keyboard.type('12'); await p.keyboard.press('Enter'); await p.waitForTimeout(300);
+console.log('went', await p.evaluate(() => { const t = document.querySelector('.column-editor'); return t && t.value.slice(t.selectionStart, t.selectionStart + 3); }));
+console.log('errors', errs); await b.close();

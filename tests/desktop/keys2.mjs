@@ -1,0 +1,11 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+await p.goto('file:///tmp/v61/column_txt_reader_pwa/index.html');
+await p.setInputFiles('#file', { name: 'k.txt', mimeType: 'text/plain', buffer: Buffer.from(Array.from({length: 80}, (_, i) => `Line number ${i + 1} here`).join('\n')) });
+await p.waitForTimeout(600);
+const st = async l => console.log(l, await p.$eval('#font', e => e.value), '|', await p.$eval('#status', e => e.textContent), '|', (await p.$eval('#view-undo', e => e.title)).split('\n')[0], '|', await p.$eval('#view-redo', e => e.className + ' ' + e.getAttribute('title').slice(0,40)));
+await p.$eval('#larger', b => b.click()); await st('A+ immediately'); await p.waitForTimeout(900); await st('A+ later');
+await p.locator('#reader').focus();
+await p.$eval('#view-undo', b => b.click()); await st('undo now'); await p.waitForTimeout(900); await st('undo later');
+await b.close();

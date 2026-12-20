@@ -1,0 +1,15 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1288, height: 717 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => localStorage.clear()); await p.reload();
+await p.keyboard.press('Control+n'); await p.waitForTimeout(500);
+const info = () => p.evaluate(() => { const c = document.querySelector('#columns .column'); const h = c.querySelector('.resize-handle'); return { colLeft: Math.round(c.getBoundingClientRect().left), colRight: Math.round(c.getBoundingClientRect().right), handle: h && Math.round(h.getBoundingClientRect().left), editing: !!c.querySelector('textarea'), focus: document.activeElement.tagName }; });
+console.log('new', await info());
+await p.screenshot({ path: '/tmp/tests/newfile3a.png' });
+const cl = await p.locator('#columns .column-line').first().boundingBox(); await p.mouse.click(cl.x + 5, cl.y + 5); await p.waitForTimeout(200);
+await p.keyboard.type('Hello there, typing a line of text'); await p.waitForTimeout(300);
+console.log('typed', await info());
+await p.screenshot({ path: '/tmp/tests/newfile3b.png' });
+console.log('errors', errs); await b.close();

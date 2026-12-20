@@ -1,0 +1,33 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1288, height: 717 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => { localStorage.clear(); localStorage.setItem('column-txt-insert-headers', JSON.stringify([{id:'w4',text:'{fill:-} Chapter {n} {fill:-}'},{id:'w5',text:'{fill:═}\nHeading\n{fill:═}'}])); localStorage.setItem('column-txt-insert-header','w4'); });
+await p.reload();
+await p.keyboard.press('Control+n'); await p.waitForTimeout(400);
+const cl = await p.locator('#columns .column-line').first().boundingBox(); await p.mouse.click(cl.x + 5, cl.y + 5);
+await p.keyboard.type('first line'); await p.keyboard.press('Escape'); await p.waitForTimeout(300); await p.mouse.move(600, 600);
+const l0 = await p.locator('#columns .column-line').first().boundingBox();
+const open = async () => { await p.mouse.click(l0.x + 20, l0.y + 5, { button: 'right' }); await p.waitForTimeout(300); await p.click('#context-menu [data-action="header-settings"]'); await p.waitForTimeout(300); };
+const rows = () => p.evaluate(() => [...document.querySelectorAll('.ih-list .ih-text')].map(x => x.textContent));
+const store = () => p.evaluate(() => JSON.parse(localStorage.getItem('column-txt-insert-headers')).map(h => h.text));
+await open();
+await p.check('input[name="ih-fill"][value="count"]'); await p.fill('[data-ih="fill-count"]', '10');
+console.log('list', await rows()); console.log('store', await store());
+await p.locator('.ih-starts.ih-wide button').nth(2).click();
+console.log('box after preset', JSON.stringify(await p.inputValue('[data-ih="text"]')), 'sel', await p.evaluate(() => { const t = document.querySelector('[data-ih="text"]'); return t.value.slice(t.selectionStart, t.selectionEnd); }));
+await p.check('input[name="ih-fill"][value="width"]');
+console.log('box after width', JSON.stringify(await p.inputValue('[data-ih="text"]')), 'list', await rows());
+await p.check('input[name="ih-fill"][value="count"]'); await p.fill('[data-ih="fill-count"]', '8');
+// pick 2nd header: toggle should show width (its own)
+await p.locator('.ih-list input[value="w5"]').check();
+console.log('picked w5 mode', await p.evaluate(() => document.querySelector('input[name="ih-fill"]:checked').value));
+await p.locator('.ih-list input[value="w4"]').check();
+console.log('picked w4 mode', await p.evaluate(() => document.querySelector('input[name="ih-fill"]:checked').value), await p.inputValue('[data-ih="fill-count"]'));
+await p.click('[data-ih="insert"]'); await p.waitForTimeout(400); await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+console.log(await p.evaluate(() => [...document.querySelectorAll('#columns .column-line')].map(l => l.textContent)));
+// cancel restores
+await open(); await p.check('input[name="ih-fill"][value="width"]'); console.log('list w', await rows());
+await p.mouse.click(5, 700); await p.waitForTimeout(300); console.log('store after cancel', await store());
+console.log('errors', errs); await b.close();

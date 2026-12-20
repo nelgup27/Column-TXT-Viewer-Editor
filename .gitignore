@@ -1,0 +1,28 @@
+# Rust / Tauri build output
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
+# Generated desktop page (built from web/ by desktop/tools/make_desktop_page.py)
+desktop/dist/
+# Built binaries and packages
+*.exe
+*.dll
+*.msix
+*.msixbundle
+*.appx
+*.zip
+desktop/store-package/files/AppxManifest.xml
+# Signing material and secrets (never commit)
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+.env
+.env.*
+# Python / Node / OS clutter
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini

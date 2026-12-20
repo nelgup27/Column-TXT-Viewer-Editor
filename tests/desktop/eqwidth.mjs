@@ -1,0 +1,13 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+const lines = []; for (let i = 0; i < 80; i++) lines.push(i < 25 ? `Short ${i}` : i < 50 ? `A much longer line number ${i} with more words in it` : `Mid line ${i} here`);
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from(lines.join('\n')) });
+await p.waitForTimeout(500);
+const widths = () => p.$$eval('#columns > .column:not(.collapsed)', cs => cs.map(c => Math.round(c.getBoundingClientRect().width)));
+console.log('auto', await widths());
+const h = await p.locator('.resize-handle').nth(1).boundingBox(); await p.mouse.move(h.x+4,h.y+300); await p.mouse.down(); await p.mouse.move(h.x+120,h.y+300,{steps:4}); await p.mouse.up(); await p.waitForTimeout(300);
+console.log('col 2 resized', await widths());
+console.log('errors', errs); await b.close();

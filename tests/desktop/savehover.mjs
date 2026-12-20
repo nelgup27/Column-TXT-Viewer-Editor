@@ -1,0 +1,17 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.setInputFiles('#file', { name: 'f.txt', mimeType: 'text/plain', buffer: Buffer.from('hello\nworld') });
+await p.waitForTimeout(400);
+const shown = () => p.evaluate(() => document.body.classList.contains('bar-shown'));
+await p.mouse.move(600, 18); await p.mouse.move(610, 20); await p.waitForTimeout(400);
+const sb = await p.locator('#save').boundingBox();
+await p.mouse.move(sb.x + 10, sb.y + 10); await p.mouse.click(sb.x + 10, sb.y + 10, { button: 'right' }); await p.waitForTimeout(200);
+const mi = await p.locator('#save-menu [data-action="save-as"]').boundingBox();
+await p.mouse.move(mi.x + 20, mi.y + 10, { steps: 5 }); await p.waitForTimeout(1200);
+console.log('hovering Save as: bar shown', await shown(), 'menu open', await p.$eval('#save-menu', e => !e.hidden));
+await p.keyboard.press('Escape'); await p.mouse.move(600, 600, { steps: 3 }); await p.waitForTimeout(900);
+console.log('menu closed, pointer in text: bar shown', await shown());
+console.log('ww', await p.$eval('#word-wrap', e => e.textContent), errs); await b.close();

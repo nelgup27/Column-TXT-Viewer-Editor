@@ -1,0 +1,18 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => { localStorage.setItem('column-txt-insert-headers', JSON.stringify([{id:'a',text:'Chapter {n}'},{id:'b',text:'{fill:═}\nHeading\n{fill:═}'}])); localStorage.setItem('column-txt-insert-header','a'); });
+await p.reload();
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from('Alpha.\nBeta.') }); await p.waitForTimeout(400);
+const r = await p.locator('#columns .column-line', { hasText: 'Beta' }).first().boundingBox(); await p.mouse.click(r.x + 5, r.y + 5, { button: 'right' }); await p.waitForTimeout(200);
+await p.evaluate(() => { localStorage.removeItem('column-txt-insert-header'); });
+await p.click('#context-menu [data-action="insert-header"]'); await p.waitForTimeout(300);
+const lab = () => p.textContent('[data-ih="insert"]');
+console.log('initial', await lab());
+await p.locator('.ih-list input[value="b"]').check(); console.log('after pick b', await lab());
+await p.locator('.ih-list input[value="a"]').check(); console.log('after pick a', await lab());
+await p.click('.ih-list .hd-row:nth-child(2) .ih-def'); console.log('after default b', await lab());
+await p.screenshot({ path: '/tmp/tests/inshdr11.png', clip: { x: 380, y: 560, width: 640, height: 160 } });
+console.log('errors', errs); await b.close();

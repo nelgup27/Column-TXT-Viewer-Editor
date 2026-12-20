@@ -1,0 +1,13 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+const text = ['Intro text', '', '# One', 'body a', '', 'CHAPTER TWO', '', 'body b', '', '# Three', 'body c'].join('\n');
+await p.setInputFiles('#file', { name: 'h.md', mimeType: 'text/plain', buffer: Buffer.from(text) });
+await p.waitForTimeout(500);
+await p.locator('#tabs > *').first().click({ button: 'right' }); await p.waitForTimeout(200);
+console.log('menu', await p.$$eval('#tab-context > button', x => x.filter(e => getComputedStyle(e).display !== 'none').map(e => e.textContent)));
+await p.click('[data-action="auto-break"]'); await p.waitForTimeout(500);
+console.log('dialog hidden', await p.$eval('#header-dialog', e => e.hidden), '| columns', await p.$$eval('#columns .column', c => c.length), '|', await p.$eval('#status', e => e.textContent));
+console.log('errors', errs); await b.close();

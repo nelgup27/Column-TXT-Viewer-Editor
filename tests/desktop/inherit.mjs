@@ -1,0 +1,18 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+const lines = []; for (let i = 0; i < 12; i++) lines.push(`Long ${i} ` + 'word '.repeat(50)); for (let i = 0; i < 30; i++) lines.push(`After ${i}`);
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from(lines.join('\n')) });
+await p.waitForTimeout(500);
+const row = p.locator('#columns .column-line', { hasText: 'After 0' }); const rb = await row.boundingBox();
+await p.mouse.click(rb.x + 5, rb.y + 5, { button: 'right' }); await p.waitForTimeout(200);
+await p.click('#context-menu [data-action="break-line"]'); await p.waitForTimeout(400);
+const widths = () => p.$$eval('#columns > .column:not(.collapsed)', cs => cs.map(c => Math.round(c.getBoundingClientRect().width) + (c.classList.contains('manual-break') ? 'B' : '')));
+console.log('start', await widths());
+const h = await p.locator('.resize-handle').first().boundingBox(); await p.mouse.move(h.x+4,h.y+300); await p.mouse.down(); await p.mouse.move(h.x+150,h.y+300,{steps:4}); await p.mouse.up(); await p.waitForTimeout(300);
+console.log('col1 resized', await widths());
+await p.locator('.wrap-column-button').first().evaluate(e => e.click()); await p.waitForTimeout(300);
+console.log('col1 wrap on', await widths());
+console.log('errors', errs); await b.close();

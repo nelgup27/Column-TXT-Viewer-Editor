@@ -1,0 +1,16 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 }, deviceScaleFactor: 3 })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from('Alpha.\nBeta.') }); await p.waitForTimeout(400);
+for (const id of ['width','font','gap']) console.log(id, JSON.stringify(await p.$eval('#' + id, e => e.closest('label').title)));
+await p.$eval('#font', e => { e.value = '22'; e.dispatchEvent(new Event('input', { bubbles: true })); });
+console.log('font after', JSON.stringify(await p.$eval('#font', e => e.closest('label').title.split('\n')[0])));
+await p.mouse.move(600, 500); await p.mouse.move(600, 18); await p.mouse.move(610, 20); await p.waitForTimeout(400);
+const h = await p.locator('header').boundingBox(); const empty = await p.evaluate(({x,y,w,hh}) => { for (let X = x + w - 5; X > x; X -= 10) { const e = document.elementFromPoint(X, y + hh/2); if (e && e.tagName === 'HEADER') return X; } return null; }, { x: h.x, y: h.y, w: h.width, hh: h.height }); await p.mouse.click(empty, h.y + h.height / 2, { button: 'right' }); await p.waitForTimeout(300);
+console.log('opacity', JSON.stringify(await p.$eval('#bar-opacity', e => e.parentElement.title).catch(e => 'none ' + e.message)));
+await p.keyboard.press('Escape');
+const r = await p.locator('#columns .column-line', { hasText: 'Beta' }).first().boundingBox(); await p.mouse.move(600, 600); await p.waitForTimeout(400); await p.mouse.click(r.x + 5, r.y + 5, { button: 'right' }); await p.waitForTimeout(300);
+const m = await p.locator('#context-menu [data-action="insert-header"]').boundingBox(); await p.screenshot({ path: '/tmp/tests/hicon.png', clip: { x: m.x, y: m.y, width: 150, height: m.height } });
+console.log('errors', errs); await b.close();

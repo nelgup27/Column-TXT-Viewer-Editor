@@ -1,0 +1,16 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => document.body.classList.add('wco'));
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from('Alpha.\nBeta.') }); await p.waitForTimeout(400);
+await p.click('#app-title', { button: 'right' }); await p.waitForTimeout(200);
+console.log('menu', await p.evaluate(() => !document.getElementById('app-menu').hidden), await p.textContent('#app-menu'));
+await p.screenshot({ path: '/tmp/tests/about_menu.png', clip: { x: 0, y: 0, width: 600, height: 120 } });
+await p.click('#app-menu [data-action="about"]'); await p.waitForTimeout(300);
+console.log('about open', await p.evaluate(() => !document.getElementById('about-dialog').hidden), await p.textContent('.ab-version'));
+await p.screenshot({ path: '/tmp/tests/about.png' });
+await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+console.log('closed', await p.evaluate(() => document.getElementById('about-dialog').hidden));
+console.log('errors', errs); await b.close();
