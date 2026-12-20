@@ -20,10 +20,11 @@ SetCompressor /SOLID lzma
 !define UNKEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\ColumnTxtViewer"
 !define CAPKEY "Software\ColumnTxtViewer\Capabilities"
 
-Name "${APPNAME}"
+; "&" is a keyboard-shortcut marker in Windows dialogs, so dialogs get "&&".
+!define APPNAME_UI "Column TXT Viewer && Editor"
+Name "${APPNAME}" "${APPNAME_UI}"
 OutFile "${OUTFILE}"
-InstallDir "$LOCALAPPDATA\Programs\Column TXT Viewer"
-InstallDirRegKey HKCU "${UNKEY}" "InstallLocation"
+InstallDir "$LOCALAPPDATA\Programs\Column TXT Viewer and Editor"
 RequestExecutionLevel user
 BrandingText "${APPNAME} ${VERSION}"
 
@@ -38,7 +39,7 @@ VIAddVersionKey "LegalCopyright" "(c) 2026 nelgup27, MIT License"
 !define MUI_UNICON "..\src-tauri\icons\icon.ico"
 !define MUI_ABORTWARNING
 !define MUI_FINISHPAGE_RUN "$INSTDIR\${APPEXE}"
-!define MUI_FINISHPAGE_RUN_TEXT "Open ${APPNAME} now"
+!define MUI_FINISHPAGE_RUN_TEXT "Open ${APPNAME_UI} now"
 
 !insertmacro MUI_PAGE_WELCOME
 !insertmacro MUI_PAGE_LICENSE "..\..\LICENSE"
@@ -79,7 +80,7 @@ VIAddVersionKey "LegalCopyright" "(c) 2026 nelgup27, MIT License"
   DeleteRegValue HKCU "Software\Classes\${EXT}\OpenWithProgids" "${PROGID}"
 !macroend
 
-Section "${APPNAME} (required)" SecMain
+Section "${APPNAME_UI} (required)" SecMain
   SectionIn RO
   SetOutPath "$INSTDIR"
   File "/oname=${APPEXE}" "${EXE}"
