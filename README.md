@@ -80,20 +80,12 @@ please [open an issue](../../issues) if something doesn't work.
 
 | Folder | What it is |
 |---|---|
-| `web/` | The app itself: a single-page web app (`index.html`) plus an optional local Python helper (`server.py`) and Windows launcher that add native Open/Save dialogs, save in place, recent files and "Open with". See `web/README.txt`. |
 | `desktop/` | The desktop app for Windows (plus macOS and Linux betas), built with [Tauri 2](https://tauri.app). The Rust side (`src-tauri/src/main.rs`) does the helper's work; `tools/make_desktop_page.py` turns `web/index.html` into the desktop page. `installer/` makes the setup .exe and `store-package/` makes the Microsoft Store `.msix`. |
 | `store-pwa/` | `make_store_build.py`, which turns the web app into an installable PWA build for hosting or PWABuilder. |
 | `tests/` | Headless Playwright scripts used while developing features. They are working notes rather than a maintained test suite, and some expect paths from the build machine. |
 | `docs/` | Screenshots and Store listing images. |
 
 ## Running and building
-
-**Web version (any OS with Python 3 and a Chromium browser):**
-
-```sh
-cd web
-python server.py        # then open the address it prints
-```
 
 On Windows, double-click `web/Start Column TXT Viewer and Editor.bat` instead. You can
 also open `web/index.html` directly in a browser; open and save then use the browser's
