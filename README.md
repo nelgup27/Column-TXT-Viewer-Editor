@@ -34,9 +34,16 @@ Nothing is uploaded: files are read and written on your own computer.
 
 ## Download
 
-Get the Windows app from the [Releases](../../releases) page. Extract the zip and run
-`ColumnTxtViewer.exe` (keep `WebView2Loader.dll` next to it). Windows may show
-"Windows protected your PC" because the test build is not signed: click
+Get the Windows app from the [Releases](../../releases) page:
+
+- **Installer:** run `ColumnTxtViewer-<version>-setup.exe`. It installs for your user
+  only (no admin needed), adds a Start menu shortcut (and a desktop one if you tick it),
+  lists the app under **Open with** for text files, and can be removed from
+  **Settings → Apps**.
+- **Portable zip:** extract it and run `ColumnTxtViewer.exe` (keep `WebView2Loader.dll`
+  next to it).
+
+Windows may show "Windows protected your PC" because the builds are not signed: click
 **More info → Run anyway**.
 
 It needs Microsoft Edge WebView2, which is already part of Windows 10 and 11.
@@ -46,7 +53,7 @@ It needs Microsoft Edge WebView2, which is already part of Windows 10 and 11.
 | Folder | What it is |
 |---|---|
 | `web/` | The app itself: a single-page web app (`index.html`) plus an optional local Python helper (`server.py`) and Windows launcher that add native Open/Save dialogs, save in place, recent files and "Open with". See `web/README.txt`. |
-| `desktop/` | The Windows desktop app, built with [Tauri 2](https://tauri.app). The Rust side (`src-tauri/src/main.rs`) does the helper's work; `tools/make_desktop_page.py` turns `web/index.html` into the desktop page. `store-package/` makes the Microsoft Store `.msix`. |
+| `desktop/` | The Windows desktop app, built with [Tauri 2](https://tauri.app). The Rust side (`src-tauri/src/main.rs`) does the helper's work; `tools/make_desktop_page.py` turns `web/index.html` into the desktop page. `installer/` makes the setup .exe and `store-package/` makes the Microsoft Store `.msix`. |
 | `store-pwa/` | `make_store_build.py`, which turns the web app into an installable PWA build for hosting or PWABuilder. |
 | `tests/` | Headless Playwright scripts used while developing features. They are working notes rather than a maintained test suite, and some expect paths from the build machine. |
 | `docs/` | Screenshots and Store listing images. |
@@ -75,6 +82,15 @@ cargo build --release
 The exe is written to `desktop/src-tauri/target/release/ColumnTxtViewer.exe`.
 Release builds are cross-compiled from Linux with the `x86_64-pc-windows-gnu` target
 and `mingw-w64`.
+
+**Installer:** with [NSIS](https://nsis.sourceforge.io) 3 installed (`apt install nsis`
+works on Linux):
+
+```sh
+cd desktop/installer
+makensis -DVERSION=<version> -DEXE=<path>/ColumnTxtViewer.exe -DDLL=<path>/WebView2Loader.dll \
+         -DOUTFILE=ColumnTxtViewer-<version>-setup.exe installer.nsi
+```
 
 **Microsoft Store package:** copy the built exe and `WebView2Loader.dll` into
 `desktop/store-package/files/`, then run `Make Store package.bat` on Windows (needs
