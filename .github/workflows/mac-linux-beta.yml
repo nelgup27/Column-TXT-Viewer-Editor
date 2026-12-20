@@ -1,0 +1,89 @@
+# Builds the macOS and Linux beta versions of the desktop app.
+# - On a pull request or "Run workflow": the files are kept as downloadable artifacts on the run's page.
+# - When a Release is published: the files are also attached to that Release.
+name: Mac and Linux beta builds
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+  pull_request:
+    paths:
+      - "web/index.html"
+      - "desktop/**"
+      - ".github/workflows/mac-linux-beta.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    permissions:
+      contents: write # only used to attach files to a published Release
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: macOS (Apple Silicon + Intel)
+            os: macos-latest
+            rust_targets: aarch64-apple-darwin,x86_64-apple-darwin
+            tauri_args: --target universal-apple-darwin --bundles dmg
+          - name: Linux (x86_64)
+            os: ubuntu-22.04 # older base = runs on more distributions
+            rust_targets: ""
+            tauri_args: --bundles deb,appimage
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Linux build tools
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev librsvg2-dev patchelf build-essential file
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.rust_targets }}
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop/src-tauri
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Make the desktop page from web/
+        run: python3 desktop/tools/make_desktop_page.py web desktop/dist
+
+      - name: Build
+        working-directory: desktop/src-tauri
+        run: npx --yes @tauri-apps/cli@2 build --ci ${{ matrix.tauri_args }}
+
+      - name: Name the files
+        shell: bash
+        run: |
+          set -euo pipefail
+          ver=$(sed -n "s/.*const APP_VERSION = '\([^']*\)'.*/\1/p" web/index.html | head -1)
+          mkdir -p out
+          if [ "$RUNNER_OS" = "macOS" ]; then
+            cp desktop/src-tauri/target/universal-apple-darwin/release/bundle/dmg/*.dmg "out/ColumnTxtViewer-v${ver}-macos-universal-beta.dmg"
+          else
+            cp desktop/src-tauri/target/release/bundle/appimage/*.AppImage "out/ColumnTxtViewer-v${ver}-linux-x86_64-beta.AppImage"
+            cp desktop/src-tauri/target/release/bundle/deb/*.deb "out/ColumnTxtViewer-v${ver}-linux-amd64-beta.deb"
+          fi
+          ls -l out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: beta-${{ runner.os }}
+          path: out/*
+          if-no-files-found: error
+
+      - name: Attach to the Release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" out/* --clobber --repo "${{ github.repository }}"
