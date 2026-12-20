@@ -38,7 +38,7 @@ Nothing is uploaded: files are read and written on your own computer.
 
 | | |
 |---|---|
-| ![Editing with the control bar](docs/screenshots/2-editing-with-controls.png) | ![Right-click column breaks and headers](docs/screenshots/3-right-click-breaks-and-headers.png) |
+| ![Using the control bar](docs/screenshots/2-viewing-controls.png) | ![Right-click column breaks and headers](docs/screenshots/3-right-click-breaks-and-headers.png) |
 | ![Header menu](docs/screenshots/4-header-menu.png) | ![App-wide settings](docs/screenshots/5-app-wide-settings.png) |
 
 ## Download
