@@ -1,0 +1,354 @@
+0	Anuliuoti rodinio pakeitimą
+1	Pakartoti rodinio pakeitimą
+2	Atidaryti failus
+3	Naujas failas, atidaryti failą arba naujausi failai
+4	Naujos kortelės meniu
+5	Atidaryti TXT failą
+6	Atidaryti TXT failą
+7	Pradėti naują tuščią tekstinį failą
+8	Naujas
+9	Įrašyti (Ctrl+S)\nDešinysis spustelėjimas: Įrašyti kaip…
+10	Įrašyti
+11	Įrašyti kaip… (Ctrl+Shift+S)
+12	Įrašyti kaip
+13	Rasti… (Ctrl+F)
+14	Rasti
+15	Pakeisti… (Ctrl+Shift+F)
+16	Pakeisti
+17	Eiti į eilutę… (Ctrl+G)
+18	Eiti į eilutę
+19	Neįkeltas joks failas
+20	Didž. stulpelio plotis
+21	Šriftas
+22	Tarpas
+23	Įjungti arba išjungti žodžių laužymą visiems stulpeliams (kiekvieno stulpelio mygtukas ↩ turi pirmenybę)
+24	Bendras
+25	laužymas
+26	Išj.
+27	Mažinti šriftą (dešiniuoju spustelėjimu keičiamas žingsnis)
+28	Didinti šriftą (dešiniuoju spustelėjimu keičiamas žingsnis)
+29	Šrifto tipas
+30	Ieškoti antraščių tekste ir prie kiekvienos pridėti stulpelio lūžį (pasirinkite antraščių rūšis)
+31	Automatinis lūžis…
+32	Slėpti stulpelių numerius, skirtukus, mygtukus ir lūžių linijas, slinkties juostą ir apatinę informacijos juostą (Ctrl+Tab)
+33	Švarus rodinys: Išj.
+38	Visos programos nustatymai
+39	Skaitykite per stulpelius
+40	Atidarykite paprastą tekstinį failą mygtuku + viršuje (arba Ctrl+O) arba nuvilkite jį į langą. Tekstas teka žemyn kiekvienu stulpeliu ir tęsiasi kitame. Visi stulpeliai turi bendrą plotį, nustatomą pagal plačiausią tekstą, iki jūsų pasirinkto didžiausio pločio. Stulpelis, kurio dydį pakeičiate, išlaiko savo plotį.
+41	Rodinys niekada nekeičia jūsų failo.
+42	Teksto pakeitimai (rašymas, iškirpimas, įklijavimas, antraštės pridėjimas) yra vienintelis dalykas, kurį Įrašyti įrašo į failą, ir jie turi savo anuliavimą: Ctrl+Z / Ctrl+Y. Rodinio pakeitimai (stulpelių pločiai, stulpelių lūžiai, žodžių laužymas, šrifto tipas, šrifto dydis, tarpas) keičia tik tai, kaip failas rodomas. Jie turi atskirą anuliavimą, Ctrl+Shift+Z / Ctrl+Shift+Y, niekada neįrašomi į failą ir kiekvienam failui įsimenami tik programos duomenyse šiame kompiuteryje.
+43	Spustelėkite bet kur tekste, kad redaguotumėte tą stulpelį, tada spustelėkite kitur arba paspauskite Esc, kad baigtumėte. Dešiniuoju pelės mygtuku spustelėkite vietą, kad ten pradėtumėte naują stulpelį. Įrašykite mygtuku Įrašyti arba Ctrl+S.
+44	Vilkite bet kurio stulpelio dešinįjį kraštą, kad pakeistumėte jo dydį. Dešiniuoju pelės mygtuku spustelėkite stulpelio kraštą, kad atkurtumėte automatinį plotį arba pašalintumėte stulpelio lūžį. Storas kraštas žymi stulpelį, kurio dydį pakeitėte; brūkšninis kraštas žymi stulpelio lūžį. Žodžių laužymą įjunkite arba išjunkite įrankių juostoje. Suspauskite jutiklinį kilimėlį arba laikykite Ctrl ir slinkite, kad pakeistumėte šrifto dydį. Tarp stulpelių judėkite horizontalia slinkties juosta, Shift + pelės ratuku arba rodyklių kairėn ir dešinėn klavišais.
+45	Slenkami teksto stulpeliai
+46	Parengta
+47	Spustelėjimas: grąžinti šiam stulpeliui automatinį plotį\nLaikymas: grąžinti visiems stulpeliams automatinį plotį
+48	Atkurti stulpelio plotį
+49	Spustelėjimas: pašalinti stulpelio lūžį ties šia eilute\nLaikymas: pašalinti visus stulpelių lūžius
+50	Pašalinti stulpelio lūžį
+51	Įrašyti kaip…
+52	Iš naujo atidaryti paskutinės sesijos failus
+53	Naujas failas
+54	Atidaryti failą…
+55	Naujausi failai
+56	Atidaryti kita programa…
+57	Pervardyti…
+58	Atidaryti failo aplanką
+59	Iš naujo įkelti failą iš disko
+60	Pridėti stulpelio lūžį prie kiekvienos antraštės, naudojant numatytąsias antraščių rūšis (be dialogo)
+61	Automatinis lūžis
+62	Atkurti visus šio failo rodinio nustatymus
+63	Apie
+64	Uždaryti (Esc)
+65	Uždaryti
+66	Versija
+67	Skaito ir redaguoja paprastus tekstinius failus, išdėstytus stulpeliais kaip knygos puslapiai: tekstas teka žemyn vienu stulpeliu ir toliau į kitą, o jūs slenkate į šonus. Galite nustatyti stulpelių pločius, žodžių laužymą failui ar stulpeliui, pradėti naujus stulpelius bet kur (arba prie kiekvienos antraštės) ir pridėti savo antraščių.
+68	Viskas vyksta jūsų kompiuteryje. Programa veikia neprisijungus, o jūsų failai niekada neįkeliami.
+69	© 2026 Column TXT Viewer & Editor.
+70	Spartieji klavišai
+71	Tik būdingi šiai programai. Įprasti (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C ir t. t.) veikia, kaip tikitės.
+72	Stulpeliai ir antraštės (redaguojant stulpelį)
+73	Pradėti naują stulpelį ties žymekliu
+74	Pradėti naują stulpelį eilutės pradžioje
+75	Pridėti savo antraštę po šia eilute
+76	Pradėti naują stulpelį ir pridėti savo antraštę
+77	Baigti redaguoti stulpelį
+78	Rodinys
+79	Anuliuoti / pakartoti rodinio pakeitimą (pločiai, laužymas, lūžiai, dydžiai), atskirai nuo teksto anuliavimo
+80	Švarus rodinys įj. / išj.
+81	Pelė
+82	Dešiniuoju spustelėkite tekstą
+83	Stulpelių lūžiai, Pridėti antraštę, Antraščių meniu
+84	Dešiniuoju spustelėkite stulpelio liniją
+85	Atkurti plotį, pašalinti lūžį
+86	Vilkite stulpelio liniją
+87	Keisti stulpelio dydį
+88	Laikykite mygtuką ar meniu elementą
+89	Jo veiksmas „Laikymas“ (rodomas patarime)
+90	Dešiniuoju spustelėkite kortelę
+91	Atidaryti su, pervardyti, aplankas, įkelti iš naujo, automatinis lūžis, atkurti rodinį
+92	Dešiniuoju spustelėkite valdymo juostą
+93	Juostos ir slinkties juostos neskaidrumas
+94	Dešiniuoju spustelėkite A− / A+
+95	Šrifto dydžio žingsnis
+96	Įrašyti pakeitimus?
+97	Neįrašyti
+98	Atšaukti
+99	Pridėti antraštę
+100	Atšaukti: uždaryti ir anuliuoti pakeitimus (Esc)
+101	Pasirinkite vieną iš savo antraščių. Kontekstinio meniu „Pridėti antraštę“ tada iškart prideda ją po ta eilute (laikykite, kad ties antrašte pradėtumėte ir naują stulpelį). Čia bet kada grįšite per „Antraščių meniu…“ kontekstiniame meniu.
+102	Sukurti antraštę
+103	Pradėti nuo:
+104	Visas plotis:
+105	Kokio ilgio {fill} sekos
+106	Užpildo nustatymai:
+107	Stulpelio plotis
+108	Nustatyti skaičių
+109	Simbolių kiekvienoje {fill} sekoje
+110	Simbolių kiekvienoje užpildo sekoje
+111	simbolių kiekvienoje
+112	Kitos {n} antraštės numeris šiame faile:
+113	auto
+114	Palikite tuščią, kad numeracija tęstųsi nuo antraštės aukščiau. Vėlesnės antraštės tęsia nuo čia.
+115	Antraštės tekstas
+116	Įveskite antraštę arba pradėkite nuo vienos aukščiau. {n} tampa antraštės numeriu; {fill:=} kartoja = iki dabartinio stulpelio pločio, {fill:=:10} sukuria 10.
+117	Pridėti į sąrašą →
+118	Jūsų antraštės
+119	Išsaugoti pakeitimus ir uždaryti
+120	Įrašyti ir uždaryti
+121	Pridėti pasirinktą antraštę po eilute (ji tampa antrašte, kurią prideda „Pridėti antraštę“)
+122	Pridėti
+123	Pridėti stulpelių lūžius prie antraščių
+124	Pažymėkite eilučių rūšis, kurios laikomos antraštėmis. Kiekviena pradeda naują stulpelį.
+125	Žymėti viską
+126	Apibrėžti naują antraštės rūšį
+127	Pavadinimas
+128	Pavadinimas (nebūtina)
+129	Kaip atitikti
+130	Eilutė prasideda
+131	Eilutėje yra
+132	Visa eilutė yra
+133	Reguliarusis reiškinys
+134	Tekstas arba šablonas
+135	pvz. Serija, ***, Diena
+136	Skirti didžiąsias ir mažąsias raides
+137	Pridėti rūšį
+138	Pirmiausia pašalinti esamus šio failo stulpelių lūžius
+139	Pridėti lūžius
+140	Rodyti keitimą (Ctrl+Shift+F)
+141	Rodyti keitimą
+142	Ankstesnis atitikmuo (Shift+Enter)
+143	Ankstesnis atitikmuo
+144	Kitas atitikmuo (Enter)
+145	Kitas atitikmuo
+146	Pakeisti į
+147	Pakeisti šį atitikmenį (Enter)
+148	Pakeisti visus atitikmenis (Ctrl+Alt+Enter)
+149	Pakeisti viską
+150	Laužti stulpelį eilutės pradžioje
+151	Laužti stulpelį čia
+152	Kurkite, redaguokite ir rinkitės antraštes bei nustatykite kitą {n} numerį
+153	Antraščių meniu…
+154	Iškirpti
+155	Kopijuoti
+156	Įklijuoti
+157	Anuliuoti
+158	Pakartoti
+159	Žymėti viską
+160	one={n} simbolis|few={n} simboliai|many={n} simbolio|other={n} simbolių
+161	one={n} stulpelis|few={n} stulpeliai|many={n} stulpelio|other={n} stulpelių
+162	one={n} stulpelio lūžis|few={n} stulpelių lūžiai|many={n} stulpelių lūžio|other={n} stulpelių lūžių
+163	one=Pridėti {n} stulpelio lūžį|few=Pridėti {n} stulpelių lūžius|many=Pridėti {n} stulpelių lūžio|other=Pridėti {n} stulpelių lūžių
+164	one=Pašalinti {n} stulpelio lūžį|few=Pašalinti {n} stulpelių lūžius|many=Pašalinti {n} stulpelių lūžio|other=Pašalinti {n} stulpelių lūžių
+165	one=Pažymėtas {n} simbolis|few=Pažymėti {n} simboliai|many=Pažymėta {n} simbolio|other=Pažymėta {n} simbolių
+166	one=Pridėtas {n} stulpelio lūžis prie antraščių (seni lūžiai pašalinti)|few=Pridėti {n} stulpelių lūžiai prie antraščių (seni lūžiai pašalinti)|many=Pridėta {n} stulpelių lūžio prie antraščių (seni lūžiai pašalinti)|other=Pridėta {n} stulpelių lūžių prie antraščių (seni lūžiai pašalinti)
+167	one=Pridėtas {n} stulpelio lūžis prie antraščių|few=Pridėti {n} stulpelių lūžiai prie antraščių|many=Pridėta {n} stulpelių lūžio prie antraščių|other=Pridėta {n} stulpelių lūžių prie antraščių
+168	one=Rasta: {n}|other=Rasta: {n}
+169	one=Bus pridėtas {n} stulpelio lūžis vietoj esamų.|few=Bus pridėti {n} stulpelių lūžiai vietoj esamų.|many=Bus pridėta {n} stulpelių lūžio vietoj esamų.|other=Bus pridėta {n} stulpelių lūžių vietoj esamų.
+170	one=Bus pridėtas {n} stulpelio lūžis.|few=Bus pridėti {n} stulpelių lūžiai.|many=Bus pridėta {n} stulpelių lūžio.|other=Bus pridėta {n} stulpelių lūžių.
+171	one=Nepasirinkta antraščių; bus pašalintas {n} esamas lūžis.|few=Nepasirinkta antraščių; bus pašalinti {n} esami lūžiai.|many=Nepasirinkta antraščių; bus pašalinta {n} esamo lūžio.|other=Nepasirinkta antraščių; bus pašalinta {n} esamų lūžių.
+172	one=Iškirptas {n} simbolis|few=Iškirpti {n} simboliai|many=Iškirpta {n} simbolio|other=Iškirpta {n} simbolių
+173	one=Nukopijuotas {n} simbolis|few=Nukopijuoti {n} simboliai|many=Nukopijuota {n} simbolio|other=Nukopijuota {n} simbolių
+174	one=Įklijuotas {n} simbolis|few=Įklijuoti {n} simboliai|many=Įklijuota {n} simbolio|other=Įklijuota {n} simbolių
+175	one=Iš naujo atidarytas {n} paskutinės sesijos failas.|few=Iš naujo atidaryti {n} paskutinės sesijos failai.|many=Iš naujo atidaryta {n} paskutinės sesijos failo.|other=Iš naujo atidaryta {n} paskutinės sesijos failų.
+176	one=Pakeistas {n} atitikmuo (Ctrl+Z anuliuoja)|few=Pakeisti {n} atitikmenys (Ctrl+Z anuliuoja)|many=Pakeista {n} atitikmens (Ctrl+Z anuliuoja)|other=Pakeista {n} atitikmenų (Ctrl+Z anuliuoja)
+177	Vilkite, kad pakeistumėte šio stulpelio dydį
+178	Keisti {col} stulpelio dydį
+179	Spustelėjimas: grąžinti šiam stulpeliui automatinį plotį\nLaikymas: atkurti visus stulpelius
+180	Grąžinti {col} stulpeliui automatinį plotį
+181	Šiam stulpeliui žodžių laužymas įjungtas (spustelėkite, kad išjungtumėte)\nLaikymas: visi stulpeliai vėl laikosi įrankių juostos laužymo nustatymo
+182	Šiam stulpeliui žodžių laužymas išjungtas (spustelėkite, kad įjungtumėte)\nLaikymas: visi stulpeliai vėl laikosi įrankių juostos laužymo nustatymo
+183	Perjungti {col} stulpelio žodžių laužymą
+184	Žodžių laužymas atkurtas visiems stulpeliams (įj.)
+185	Žodžių laužymas atkurtas visiems stulpeliams (išj.)
+186	Spustelėjimas: pašalinti šį stulpelio lūžį\nLaikymas: pašalinti visus stulpelių lūžius
+187	Pašalinti stulpelio lūžį prieš {col} stulpelį
+188	{col} stulpelis paslėptas, nes jame tik tuščios eilutės
+189	Stulpeliai {cols} paslėpti, nes juose tik tuščios eilutės
+190	Vilkite, kad pakeistumėte šio stulpelio dydį.\nDešiniuoju spustelėkite parinktims.
+191	Žymiklis: {line} eilutė
+192	Žymeklis: {line} eilutė, {col} stulp.
+193	(paslėpta tuščių: {n})
+194	neįrašyti pakeitimai
+195	Šrifto dydis
+196	Tarpas tarp stulpelių
+197	Didž. stulpelio plotis
+198	Stulpelio žodžių laužymas
+199	Perkelti stulpelių lūžius
+200	Tik rodinio pakeitimai (šrifto dydis, šrifto tipas, tarpas, pločiai, žodžių laužymas, stulpelių lūžiai).\nTeksto redagavimui naudojami Ctrl+Z / Ctrl+Y.
+201	Anuliuoti rodinio pakeitimą: {what}
+202	Anuliuoti rodinio pakeitimą (nėra ką anuliuoti)
+203	Pakartoti rodinio pakeitimą: {what}
+204	Pakartoti rodinio pakeitimą (nėra ką pakartoti)
+205	Redaguoti {col} stulpelį
+206	Redaguojamas {col} stulpelis
+207	spustelėkite už ribų arba paspauskite Esc, kad baigtumėte · Ctrl+Enter laužia stulpelį čia · Ctrl+Shift+Enter laužia jį eilutės pradžioje · Alt+Enter prideda antraštę po šia eilute · Ctrl+Alt+Enter: laužti čia ir pridėti antraštę
+208	Eiti į eilutę (1–{max})
+209	Ctrl+C kopijuoti · Ctrl+X iškirpti · Delete šalina · rašykite, kad pakeistumėte
+210	pavadinimo juostos mygtukas ↶ anuliuoja
+211	Pirmas atitikmuo: {text}
+212	Šiame faile nėra tokios rūšies eilučių
+213	Jūsų antraščių rūšys
+214	(skirti didžiąsias ir mažąsias raides)
+215	(netinkamas)
+216	Su šiomis antraščių rūšimis naujų lūžių nėra.
+217	Antraštė
+218	Ctrl+Z anuliuoja
+219	ANTRAŠTĖ
+220	Skyrius
+221	Dalis
+222	Antraščių dar nėra: pridėkite vieną į sąrašą.
+223	Kiekviena {fill} seka yra {count} simbolių ilgio, nepriklausomai nuo stulpelio pločio. Rašoma {fill:-:{count}}.
+224	Atitinka tik to stulpelio, į kurį ją pridedate, plotį, išmatuotą pridėjimo metu. Vėliau dydis nekinta.
+225	„Pridėti antraštę“ dabar prideda: {header}
+226	Nepavyko įrašyti: {error}
+227	Atsisiųsta vietoj įrašymo vietoje, nes {reason}.
+228	{name} turi neįrašytų pakeitimų. Ar norite juos įrašyti prieš uždarydami?
+229	Šis failas turi neįrašytų pakeitimų. Ar norite juos įrašyti prieš uždarydami?
+230	Uždaryti {name}
+231	Šis failas buvo perkeltas, pervardytas arba ištrintas už programos ribų.\nNaudokite Įrašyti kaip, kad išsaugotumėte čia rodomą tekstą.
+232	{name} turi neįrašytų pakeitimų. Kita programa atidarys paskutinę įrašytą versiją. Tęsti?
+233	Ieškoma {name} jūsų kompiuteryje…
+234	Pasirinkite programą, kuria atidaryti {name}.
+235	Nepavyko parodyti Atidaryti su: {error}
+236	Iš naujo įkelti {name} iš disko? Neįrašyti pakeitimai bus pakeisti (Ctrl+Z juos grąžina).
+237	Nepavyko iš naujo įkelti {name}: {error}
+238	{name} jau naujausias
+239	{name} iš naujo įkeltas iš disko
+240	„{name}“ negali būti failo pavadinimas (jis negali būti tuščias ar turėti \ / : * ? " < > |).
+241	Nepavyko pervardyti {name}: {error}
+242	{old} pervardytas į {name}
+243	Nepavyko atidaryti aplanko: {error}
+244	šis failas
+245	Nepavyko atidaryti {name}: {error}
+246	Iš naujo atidaryti paskutinės sesijos failus ({n})
+247	Iš naujo atidaryta {ok} iš {total} failų; {failed} nepavyko atidaryti.
+248	nerasta
+249	Pašalinti iš naujausių failų
+250	Pašalinti {name} iš naujausių failų
+251	Nepavyko atidaryti to failo: {error}
+252	Nepavyko perskaityti {name}.
+253	Šrifto dydis {size}px
+254	Šrifto dydžio žingsnis: {size}px
+255	Didž. stulpelio plotis: {px} px ({pct} %)\nDidžiausias plotis, kokį gali turėti stulpelis. Stulpeliai, kurių dydį pakeitėte, išlaiko savo plotį.\nVilkite, kad pakeistumėte.
+256	Šrifto dydis: {px} px\nVilkite, kad pakeistumėte. Veikia ir Ctrl+ratukas arba suspaudimas jutikliniame kilimėlyje; dešiniuoju spustelėkite A− / A+, kad pasirinktumėte žingsnį.
+257	Tarpas tarp stulpelių: {px} px\nVilkite, kad pakeistumėte.
+258	Kalba
+259	Automatiškai (kompiuterio kalba)
+260	Nepavyko atidaryti failo: {error}
+261	{i} iš {total}
+262	Rezultatų nėra
+263	Pakeistas 1 atitikmuo
+264	Pločio būsena: pakeista jūsų
+265	Pločio būsena: bendras automatinis plotis
+266	Pločio būsena: toks pat plotis kaip stulpelio, iš kurio tęsiasi
+267	Lūžio būsena: stulpelio lūžis pradeda kitą stulpelį
+268	Lūžio būsena: lūžio nėra
+269	laužymas įj.
+270	laužymas išj.
+271	Laužymas įj.
+272	Laužymas išj.
+273	Nėra rodinio pakeitimo, kurį būtų galima anuliuoti
+274	Nėra rodinio pakeitimo, kurį būtų galima pakartoti
+275	Nėra ką anuliuoti
+276	Nėra ką pakartoti
+277	Pridėta antraštė ir ten pradėtas naujas stulpelis
+278	Pridėta antraštė
+279	Įrašyta
+280	{name} įrašytas
+281	{name} atsisiųstas
+282	{name} rodinio nustatymai atkurti į numatytuosius, stulpelių lūžiai pašalinti
+283	{name} rodinio nustatymai atkurti į numatytuosius
+284	Švarus rodinys: Įj.
+285	Visiems stulpeliams grąžintas automatinis plotis
+286	Eiti
+287	Šis stulpelis tuščias: ką nors jame parašykite prieš pradėdami naują stulpelį.
+288	Tai pati teksto pradžia: naujas stulpelis negali prasidėti prieš ją.
+289	Ši eilutė jau pradeda savo stulpelį: virš jos stulpelyje nėra ko atskirti.
+290	Virš šios vietos stulpelyje yra tik tuščia vieta: lūžis čia paliktų tuščią stulpelį.
+291	Stulpelio lūžis negali būti pačioje teksto pradžioje ar pabaigoje.
+292	Pridėti stulpelio lūžį
+293	Eilutės, pabrauktos === arba ---
+294	Eilutės, prasidedančios žodžiais Skyrius, Dalis, Poskyris, Knyga, Veiksmas, Scena, Prologas ir panašiais
+295	Numeruotos antraštės, pvz., „1. Įvadas“ arba „IV. Pabaiga“
+296	Trumpos eilutės VIEN DIDŽIOSIOMIS RAIDĖMIS
+297	Trumpos į pavadinimus panašios eilutės, stovinčios atskirai tarp tuščių eilučių
+298	Tuščios eilutės (stulpelis prasideda nuo pirmo teksto po kiekvienos tuščios eilutės)
+299	Nerasta antraščių, ties kuriomis laužyti.
+300	Pirmiausia atidarykite failą, tada ieškokite jame antraščių.
+301	Prasideda
+302	Yra
+303	Nieko nežymėti
+304	Įrašyti rūšį
+305	Įveskite tekstą ar šabloną, kurį turi antraštės eilutė.
+306	Šis reguliarusis reiškinys netinkamas.
+307	pvz. ^Diena \d+$
+308	Pašalinti visus stulpelių lūžius
+309	Visi stulpelių lūžiai pašalinti
+310	Pradėkite antraštę nuo šios. Linijos pritaikomos prie dabartinio stulpelio, į kurį ją pridedate, pločio ir vėliau išlaiko tą ilgį.
+311	Pradėkite antraštę nuo šios
+312	Pridėti antraštę
+313	Pirmiausia įveskite antraštę (arba pradėkite nuo vienos iš rūšių aukščiau).
+314	Įrašyti pakeitimus
+315	Antraščių meniu
+316	Pirmiausia sukurkite antraštę, tada ją pasirinkite.
+317	Dešiniuoju spustelėkite teksto eilutę, kad pasirinktumėte, kur prasidės naujas stulpelis
+318	Dešiniuoju spustelėkite teksto eilutę, kad pasirinktumėte, kur bus antraštė
+319	Spustelėjimas: pasirinkite arba sukurkite pridedamą antraštę (dar neturite numatytosios antraštės)
+320	Spustelėjimas: pridėti pasirinktą antraštę po šia eilute\nLaikymas: pradėti naują stulpelį ir ten pridėti antraštę\nAntraštę keiskite per Antraščių meniu… žemiau\nRašant: Alt+Enter prideda ją po žymeklio eilute, Ctrl+Alt+Enter ten taip pat pradeda naują stulpelį
+321	Iškarpinė čia nepasiekiama; naudokite Ctrl+C.
+322	Naršyklė neleido skaityti iškarpinės. Spustelėkite tekste ir paspauskite Ctrl+V.
+323	Iškarpinėje nėra teksto įklijuoti.
+332	Tekstinis failas
+334	Šis failas buvo pakeistas už programos ribų po to, kai jį atidarėte, įkėlėte iš naujo ar įrašėte.\nSpustelėkite piktogramą, kad įkeltumėte naują versiją (neįrašyti pakeitimai būtų pakeisti).
+335	Šis failas buvo pakeistas už programos ribų po to, kai jį atidarėte, įkėlėte iš naujo ar įrašėte.\nSpustelėkite piktogramą, kad įkeltumėte naują versiją.
+336	Neįrašyti pakeitimai
+337	Pasirinkite kitą programą šiam failui atidaryti („Atidaryti su“ sistemoje Windows)
+338	Pirmiausia įrašykite šį failą: jo dar nėra jūsų kompiuteryje
+339	Rodyti šį failą failų naršyklėje
+340	Programa nežino, kuriame aplanke yra šis failas
+341	Pervardyti šį failą diske
+342	Keisti pavadinimą, kuriuo bus įrašytas naujas failas
+343	Iš naujo perskaityti failą iš disko (gaunami kitose programose atlikti pakeitimai)
+344	Pirmiausia perjunkite į šią kortelę
+346	Šis failas dar neįrašytas jūsų kompiuteryje, todėl nėra ką įkelti iš naujo.
+347	Naujas failo pavadinimas
+350	Atkurti rodinio nustatymus
+351	nuvilkta
+355	Naujausių failų nėra
+356	Išvalyti naujausius failus
+357	Naujausi failai išvalyti.
+358	Nepavyko atidaryti to failo.
+359	Tekstiniai failai
+360	Nepavyko perskaityti to failo.
+362	Įj.
+363	Šrifto dydžio žingsnis A− / A+
+364	1 (numatytasis)
+365	Slinkties šuolio padėtis (nuo kairiojo krašto)
+366	Kur rodinys padeda stulpelio liniją, kai slenka už jus: kai rašymas ar lūžis klaviatūra pradeda naują stulpelį, kai anuliavimas ar pakartojimas perkelia žymeklį už ekrano ir kai atidaromas naujas failas.\n0 % = kairysis kraštas, 50 % = ekrano vidurys. Visos programos nustatymas.
+367	Valdymo juostos ir slinkties juostos neskaidrumas
+368	Kurkite, redaguokite ir rinkitės antraštes
+372	Slėpti keitimą
+373	Pirmiausia atidarykite failą.
+374	Atidaryti su
+375	{n} skyrius
+376	{n} dalis

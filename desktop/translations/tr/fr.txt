@@ -1,0 +1,352 @@
+0	Annuler la modification d’affichage
+1	Rétablir la modification d’affichage
+2	Ouvrir des fichiers
+3	Nouveau fichier, ouvrir un fichier ou fichiers récents
+4	Menu du nouvel onglet
+5	Ouvrir un fichier TXT
+6	Ouvrir un fichier TXT
+7	Créer un fichier texte vide
+8	Nouveau
+9	Enregistrer (Ctrl+S)\nClic droit : Enregistrer sous…
+10	Enregistrer
+11	Enregistrer sous… (Ctrl+Maj+S)
+12	Enregistrer sous
+13	Rechercher… (Ctrl+F)
+14	Rechercher
+15	Remplacer… (Ctrl+Maj+F)
+16	Remplacer
+17	Aller à la ligne… (Ctrl+G)
+18	Aller à la ligne
+19	Aucun fichier chargé
+20	Largeur max. des colonnes
+21	Police
+22	Espacement
+23	Activer ou désactiver le retour à la ligne pour toutes les colonnes (le bouton ↩ de chaque colonne a la priorité)
+24	Retour à la ligne
+25	global
+26	Non
+27	Réduire la taille de police (clic droit pour changer le pas)
+28	Augmenter la taille de police (clic droit pour changer le pas)
+29	Police de caractères
+30	Chercher les titres dans le texte et ajouter un saut de colonne à chacun (choisir les types de titres)
+31	Saut automatique…
+32	Masquer les numéros de colonne, les séparateurs, les boutons et les lignes de saut, la barre de défilement et la barre d’infos du bas (Ctrl+Tab)
+33	Vue épurée : Non
+38	Paramètres de l’application
+39	Lire en colonnes
+40	Ouvrez un fichier texte avec le bouton + en haut (ou Ctrl+O), ou faites-le glisser dans la fenêtre. Le texte descend chaque colonne puis continue dans la suivante. Toutes les colonnes partagent une largeur, fixée par le texte le plus large, jusqu’à la largeur maximale choisie. Une colonne que vous redimensionnez garde sa propre largeur.
+41	Votre affichage ne modifie jamais votre fichier.
+42	Les modifications du texte (saisie, couper, coller, ajout d’un titre) sont la seule chose qu’Enregistrer écrit dans le fichier, et elles ont leur propre annulation : Ctrl+Z / Ctrl+Y. Les modifications d’affichage (largeurs de colonne, sauts de colonne, retour à la ligne, police, taille de police, espacement) changent seulement la façon dont le fichier est affiché. Elles ont une annulation séparée, Ctrl+Maj+Z / Ctrl+Maj+Y, ne sont jamais enregistrées dans le fichier et sont mémorisées pour chaque fichier uniquement dans les données de l’application sur cet ordinateur.
+43	Cliquez n’importe où dans le texte pour modifier cette colonne, puis cliquez ailleurs ou appuyez sur Échap pour terminer. Faites un clic droit sur un endroit pour y commencer une nouvelle colonne. Enregistrez avec le bouton Enregistrer ou Ctrl+S.
+44	Faites glisser le bord droit d’une colonne pour la redimensionner. Un clic droit sur le bord d’une colonne rétablit la largeur automatique ou supprime un saut de colonne. Un bord épais indique une colonne que vous avez redimensionnée ; un bord en pointillés indique un saut de colonne. Activez ou désactivez le retour à la ligne dans la barre d’outils. Pincez le pavé tactile ou maintenez Ctrl et faites défiler pour changer la taille de police. Utilisez la barre de défilement horizontale, Maj + molette de la souris ou les flèches gauche et droite pour passer d’une colonne à l’autre.
+45	Colonnes de texte défilantes
+46	Prêt
+47	Clic : rétablir la largeur automatique de cette colonne\nMaintenir : rétablir la largeur automatique de toutes les colonnes
+48	Rétablir la largeur de colonne
+49	Clic : supprimer le saut de colonne à cette ligne\nMaintenir : supprimer tous les sauts de colonne
+50	Supprimer le saut de colonne
+51	Enregistrer sous…
+52	Rouvrir les fichiers de la dernière session
+53	Nouveau fichier
+54	Ouvrir un fichier…
+55	Fichiers récents
+56	Ouvrir avec une autre application…
+57	Renommer…
+58	Ouvrir le dossier contenant
+59	Recharger le fichier depuis le disque
+60	Ajouter un saut de colonne à chaque titre, avec les types de titres par défaut (sans boîte de dialogue)
+61	Saut automatique
+62	Rétablir tous les paramètres d’affichage de ce fichier
+63	À propos
+64	Fermer (Échap)
+65	Fermer
+66	Version
+67	Lit et modifie des fichiers texte brut disposés en colonnes, comme les pages d’un livre : le texte descend une colonne et continue dans la suivante, et vous le parcourez en défilant de côté. Vous pouvez régler la largeur des colonnes, le retour à la ligne par fichier ou par colonne, commencer de nouvelles colonnes où vous voulez (ou à chaque titre) et ajouter vos propres titres.
+68	Tout se passe sur votre ordinateur. L’application fonctionne hors ligne et vos fichiers ne sont jamais envoyés en ligne.
+69	© 2026 Column TXT Viewer & Editor.
+70	Raccourcis
+71	Seulement ceux propres à cette application. Les habituels (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C, etc.) fonctionnent comme prévu.
+72	Colonnes et titres (pendant la modification d’une colonne)
+73	Commencer une nouvelle colonne au curseur
+74	Commencer une nouvelle colonne au début de la ligne
+75	Ajouter votre titre sous cette ligne
+76	Commencer une nouvelle colonne et ajouter votre titre
+77	Terminer la modification de la colonne
+78	Affichage
+79	Annuler / rétablir une modification d’affichage (largeurs, retour à la ligne, sauts, tailles), séparément de l’annulation du texte
+80	Vue épurée oui / non
+81	Souris
+82	Clic droit sur le texte
+83	Sauts de colonne, Ajouter un titre, Menu des titres
+84	Clic droit sur une ligne de colonne
+85	Rétablir la largeur, supprimer un saut
+86	Faire glisser une ligne de colonne
+87	Redimensionner la colonne
+88	Maintenir un bouton ou un élément de menu
+89	Son action « Maintenir » (indiquée dans son info-bulle)
+90	Clic droit sur un onglet
+91	Ouvrir avec, renommer, dossier, recharger, saut automatique, rétablir l’affichage
+92	Clic droit sur la barre de commandes
+93	Opacité de la barre et de la barre de défilement
+94	Clic droit sur A− / A+
+95	Pas de la taille de police
+96	Enregistrer les modifications ?
+97	Ne pas enregistrer
+98	Annuler
+99	Ajouter un titre
+100	Annuler : fermer et annuler les modifications (Échap)
+101	Choisissez l’un de vos titres. « Ajouter un titre » dans le menu du clic droit l’ajoute alors directement sous cette ligne (maintenez-le pour commencer aussi une nouvelle colonne au titre). Revenez ici quand vous voulez avec « Menu des titres… » dans le menu du clic droit.
+102	Créer un titre
+103	Partir de :
+104	Pleine largeur :
+105	Longueur des séries {fill}
+106	Paramètres de remplissage :
+107	Largeur de colonne
+108	Nombre fixe
+109	Caractères dans chaque série {fill}
+110	Caractères dans chaque série de remplissage
+111	caractères chacune
+112	Numéro du prochain titre {n} dans ce fichier :
+113	auto
+114	Laissez vide pour continuer à compter à partir du titre au-dessus. Les titres suivants continuent à partir de celui-ci.
+115	Texte du titre
+116	Tapez le titre ou partez de l’un de ceux ci-dessus. {n} devient le numéro du titre ; {fill:=} répète = jusqu’à la largeur actuelle de la colonne, {fill:=:10} en met 10.
+117	Ajouter à la liste →
+118	Vos titres
+119	Garder vos modifications et fermer
+120	Enregistrer et fermer
+121	Ajouter le titre choisi sous la ligne (il devient le titre qu’ajoute « Ajouter un titre »)
+122	Ajouter
+123	Ajouter des sauts de colonne aux titres
+124	Cochez les types de lignes qui comptent comme titres. Chacun commence une nouvelle colonne.
+125	Tout sélectionner
+126	Définir un nouveau type de titre
+127	Nom
+128	Nom (facultatif)
+129	Mode de correspondance
+130	La ligne commence par
+131	La ligne contient
+132	La ligne entière est
+133	Expression régulière
+134	Texte ou motif
+135	p. ex. Épisode, ***, Jour
+136	Respecter la casse
+137	Ajouter le type
+138	Supprimer d’abord les sauts de colonne existants de ce fichier
+139	Ajouter les sauts
+140	Afficher le remplacement (Ctrl+Maj+F)
+141	Afficher le remplacement
+142	Résultat précédent (Maj+Entrée)
+143	Résultat précédent
+144	Résultat suivant (Entrée)
+145	Résultat suivant
+146	Remplacer par
+147	Remplacer ce résultat (Entrée)
+148	Remplacer tous les résultats (Ctrl+Alt+Entrée)
+149	Tout remplacer
+150	Couper la colonne au début de la ligne
+151	Couper la colonne ici
+152	Créez, modifiez et choisissez vos titres, et fixez le prochain numéro {n}
+153	Menu des titres…
+154	Couper
+155	Copier
+156	Coller
+157	Annuler
+158	Rétablir
+159	Tout sélectionner
+160	one={n} caractère|other={n} caractères
+161	one={n} colonne|other={n} colonnes
+162	one={n} saut de colonne|other={n} sauts de colonne
+163	one=Ajouter {n} saut de colonne|other=Ajouter {n} sauts de colonne
+164	one=Supprimer {n} saut de colonne|other=Supprimer {n} sauts de colonne
+165	one={n} caractère sélectionné|other={n} caractères sélectionnés
+166	one={n} saut de colonne ajouté aux titres (anciens sauts supprimés)|other={n} sauts de colonne ajoutés aux titres (anciens sauts supprimés)
+167	one={n} saut de colonne ajouté aux titres|other={n} sauts de colonne ajoutés aux titres
+168	one={n} trouvé|other={n} trouvés
+169	one={n} saut de colonne sera ajouté et remplacera ceux existants.|other={n} sauts de colonne seront ajoutés et remplaceront ceux existants.
+170	one={n} saut de colonne sera ajouté.|other={n} sauts de colonne seront ajoutés.
+171	one=Aucun titre sélectionné ; {n} saut existant sera supprimé.|other=Aucun titre sélectionné ; {n} sauts existants seront supprimés.
+172	one={n} caractère coupé|other={n} caractères coupés
+173	one={n} caractère copié|other={n} caractères copiés
+174	one={n} caractère collé|other={n} caractères collés
+175	one={n} fichier de la dernière session rouvert.|other={n} fichiers de la dernière session rouverts.
+176	one={n} résultat remplacé (Ctrl+Z annule)|other={n} résultats remplacés (Ctrl+Z annule)
+177	Faites glisser pour redimensionner cette colonne
+178	Redimensionner la colonne {col}
+179	Clic : rétablir la largeur automatique de cette colonne\nMaintenir : rétablir toutes les colonnes
+180	Rétablir la largeur automatique de la colonne {col}
+181	Le retour à la ligne est activé pour cette colonne (cliquez pour le désactiver)\nMaintenir : toutes les colonnes suivent à nouveau le réglage de retour à la ligne de la barre d’outils
+182	Le retour à la ligne est désactivé pour cette colonne (cliquez pour l’activer)\nMaintenir : toutes les colonnes suivent à nouveau le réglage de retour à la ligne de la barre d’outils
+183	Activer ou désactiver le retour à la ligne de la colonne {col}
+184	Retour à la ligne rétabli pour toutes les colonnes (activé)
+185	Retour à la ligne rétabli pour toutes les colonnes (désactivé)
+186	Clic : supprimer ce saut de colonne\nMaintenir : supprimer tous les sauts de colonne
+187	Supprimer le saut de colonne avant la colonne {col}
+188	La colonne {col} est masquée car elle ne contient que des lignes vides
+189	Les colonnes {cols} sont masquées car elles ne contiennent que des lignes vides
+190	Faites glisser pour redimensionner cette colonne.\nClic droit pour les options.
+191	Survol : ligne {line}
+192	Curseur : ligne {line}, col. {col}
+193	({n} vides masquées)
+194	modifications non enregistrées
+195	Taille de police
+196	Espacement des colonnes
+197	Largeur max. des colonnes
+198	Retour à la ligne de la colonne
+199	Déplacer les sauts de colonne
+200	Modifications d’affichage uniquement (police, type de police, espacement, largeurs, retour à la ligne, sauts de colonne).\nLes modifications du texte utilisent Ctrl+Z / Ctrl+Y.
+201	Annuler la modification d’affichage : {what}
+202	Annuler la modification d’affichage (rien à annuler)
+203	Rétablir la modification d’affichage : {what}
+204	Rétablir la modification d’affichage (rien à rétablir)
+205	Modifier la colonne {col}
+206	Modification de la colonne {col}
+207	cliquez à l’extérieur ou appuyez sur Échap pour terminer · Ctrl+Entrée coupe la colonne ici · Ctrl+Maj+Entrée la coupe au début de la ligne · Alt+Entrée ajoute un titre sous cette ligne · Ctrl+Alt+Entrée : couper ici et ajouter un titre
+208	Aller à la ligne (1–{max})
+209	Ctrl+C copier · Ctrl+X couper · Suppr supprime · tapez pour remplacer
+210	le bouton ↶ de la barre de titre annule
+211	Premier résultat : {text}
+212	Aucune ligne de ce type dans ce fichier
+213	Vos types de titres
+214	(respecter la casse)
+215	(non valide)
+216	Aucun nouveau saut avec ces types de titres.
+217	Titre
+218	Ctrl+Z annule
+219	TITRE
+220	Chapitre
+221	Partie
+222	Aucun titre pour l’instant : ajoutez-en un à la liste.
+223	Chaque série {fill} fait {count} caractères, quelle que soit la largeur de la colonne. S’écrit {fill:-:{count}}.
+224	Correspond seulement à la largeur de la colonne où vous l’ajoutez, mesurée au moment de l’ajout. Elle ne change pas ensuite.
+225	« Ajouter un titre » ajoute maintenant : {header}
+226	Impossible d’enregistrer : {error}
+227	Téléchargé au lieu d’être enregistré sur place parce que {reason}.
+228	{name} contient des modifications non enregistrées. Voulez-vous les enregistrer avant de fermer ?
+229	Ce fichier contient des modifications non enregistrées. Voulez-vous les enregistrer avant de fermer ?
+230	Fermer {name}
+231	Ce fichier a été déplacé, renommé ou supprimé en dehors de l’application.\nUtilisez Enregistrer sous pour garder le texte affiché ici.
+232	{name} contient des modifications non enregistrées. L’autre application ouvrira la dernière version enregistrée. Continuer ?
+233	Recherche de {name} sur votre ordinateur…
+234	Choisissez une application pour ouvrir {name}.
+235	Impossible d’afficher Ouvrir avec : {error}
+236	Recharger {name} depuis le disque ? Vos modifications non enregistrées seront remplacées (Ctrl+Z les récupère).
+237	Impossible de recharger {name} : {error}
+238	{name} est déjà à jour
+239	{name} rechargé depuis le disque
+240	« {name} » ne peut pas servir de nom de fichier (il ne peut pas être vide ni contenir \ / : * ? " < > |).
+241	Impossible de renommer {name} : {error}
+242	{old} renommé en {name}
+243	Impossible d’ouvrir le dossier : {error}
+244	ce fichier
+245	Impossible d’ouvrir {name} : {error}
+246	Rouvrir les fichiers de la dernière session ({n})
+247	{ok} fichiers sur {total} rouverts ; {failed} n’ont pas pu être ouverts.
+248	introuvable
+249	Retirer des fichiers récents
+250	Retirer {name} des fichiers récents
+251	Impossible d’ouvrir ce fichier : {error}
+252	Impossible de lire {name}.
+253	Taille de police {size} px
+254	Pas de la taille de police : {size} px
+255	Largeur max. des colonnes : {px} px ({pct} %)\nLa largeur maximale d’une colonne. Les colonnes que vous avez redimensionnées gardent leur propre largeur.\nFaites glisser pour modifier.
+256	Taille de police : {px} px\nFaites glisser pour modifier. Ctrl+molette ou un pincement du pavé tactile fonctionnent aussi ; clic droit sur A− / A+ pour choisir le pas.
+257	Espacement entre les colonnes : {px} px\nFaites glisser pour modifier.
+258	Langue
+259	Automatique (langue de l’ordinateur)
+260	Impossible d’ouvrir le fichier : {error}
+261	{i} sur {total}
+262	Aucun résultat
+263	1 résultat remplacé
+264	Largeur : redimensionnée par vous
+265	Largeur : largeur automatique partagée
+266	Largeur : même largeur que la colonne d’où le texte continue
+267	Saut : un saut de colonne commence la colonne suivante
+268	Saut : aucun saut
+269	retour à la ligne activé
+270	retour à la ligne désactivé
+271	Retour à la ligne activé
+272	Retour à la ligne désactivé
+273	Aucune modification d’affichage à annuler
+274	Aucune modification d’affichage à rétablir
+275	Rien à annuler
+276	Rien à rétablir
+277	Titre ajouté et nouvelle colonne commencée à cet endroit
+278	Titre ajouté
+279	Enregistré
+280	{name} enregistré
+281	{name} téléchargé
+282	Paramètres d’affichage de {name} rétablis par défaut et sauts de colonne supprimés
+283	Paramètres d’affichage de {name} rétablis par défaut
+284	Vue épurée : Oui
+285	Largeur automatique rétablie pour toutes les colonnes
+286	OK
+287	Cette colonne est vide : écrivez-y quelque chose avant de commencer une nouvelle colonne.
+288	C’est le tout début du texte : une nouvelle colonne ne peut pas commencer avant.
+289	Cette ligne commence déjà sa colonne : il n’y a rien au-dessus dans la colonne à séparer.
+290	Il n’y a que de l’espace vide au-dessus de ce point dans la colonne : un saut ici laisserait une colonne vide.
+291	Un saut de colonne ne peut pas se trouver tout au début ni tout à la fin du texte.
+292	Ajouter un saut de colonne
+293	Lignes soulignées par === ou ---
+294	Lignes commençant par Chapter, Part, Section, Book, Act, Scene, Prologue et des mots semblables
+295	Titres numérotés, comme « 1. Introduction » ou « IV. La fin »
+296	Lignes courtes EN MAJUSCULES
+297	Lignes courtes de type titre, seules entre des lignes vides
+298	Lignes vides (une colonne commence au premier texte après chaque ligne vide)
+299	Aucun titre trouvé où couper.
+300	Ouvrez d’abord un fichier, puis cherchez-y les titres.
+301	Commence par
+302	Contient
+303	Ne rien sélectionner
+304	Enregistrer le type
+305	Tapez le texte ou le motif d’une ligne de titre.
+306	Cette expression régulière n’est pas valide.
+307	p. ex. ^Jour \d+$
+308	Supprimer tous les sauts de colonne
+309	Tous les sauts de colonne ont été supprimés
+310	Commencez votre titre à partir de ceci. Les lignes prennent la largeur actuelle de la colonne où vous l’ajoutez et gardent ensuite cette longueur.
+311	Commencez votre titre à partir de ceci
+312	Ajouter le titre
+313	Tapez d’abord le titre (ou partez de l’un des types ci-dessus).
+314	Enregistrer les modifications
+315	Menu des titres
+316	Créez d’abord un titre, puis choisissez-le.
+317	Faites un clic droit sur une ligne de texte pour choisir où commence la nouvelle colonne
+318	Faites un clic droit sur une ligne de texte pour choisir où va le titre
+319	Clic : choisir ou créer le titre à ajouter (vous n’avez pas encore de titre par défaut)
+320	Clic : ajouter le titre choisi sous cette ligne\nMaintenir : commencer une nouvelle colonne et y ajouter le titre\nChangez le titre avec Menu des titres… ci-dessous\nPendant la saisie : Alt+Entrée l’ajoute sous la ligne du curseur, Ctrl+Alt+Entrée y commence aussi une nouvelle colonne
+321	Le presse-papiers n’est pas disponible ici ; utilisez plutôt Ctrl+C.
+322	Le navigateur n’a pas autorisé la lecture du presse-papiers. Cliquez dans le texte et appuyez plutôt sur Ctrl+V.
+323	Le presse-papiers ne contient pas de texte à coller.
+332	Fichier texte
+334	Ce fichier a été modifié en dehors de l’application depuis que vous l’avez ouvert, rechargé ou enregistré.\nCliquez sur cette icône pour charger la nouvelle version (vos modifications non enregistrées seraient remplacées).
+335	Ce fichier a été modifié en dehors de l’application depuis que vous l’avez ouvert, rechargé ou enregistré.\nCliquez sur cette icône pour charger la nouvelle version.
+336	Modifications non enregistrées
+337	Choisir un autre programme pour ouvrir ce fichier (« Ouvrir avec » de Windows)
+338	Enregistrez d’abord ce fichier : il n’est pas encore sur votre ordinateur
+339	Afficher ce fichier dans l’Explorateur de fichiers
+340	L’application ne sait pas dans quel dossier se trouve ce fichier
+341	Renommer ce fichier sur le disque
+342	Changer le nom sous lequel ce nouveau fichier sera enregistré
+343	Relire le fichier depuis le disque (prend en compte les modifications faites dans d’autres programmes)
+344	Passez d’abord à cet onglet
+346	Ce fichier n’est pas encore enregistré sur votre ordinateur, il n’y a donc rien à recharger.
+347	Nom du nouveau fichier
+350	Rétablir les paramètres d’affichage
+351	glissé ici
+355	Aucun fichier récent
+356	Effacer les fichiers récents
+357	Fichiers récents effacés.
+358	Impossible d’ouvrir ce fichier.
+359	Fichiers texte
+360	Impossible de lire ce fichier.
+362	Oui
+363	Pas de la taille de police pour A− / A+
+364	1 (par défaut)
+365	Position du saut de défilement (depuis le bord gauche)
+366	Où l’affichage place la ligne d’une colonne quand il défile pour vous : quand la saisie ou un saut au clavier commence une nouvelle colonne, quand annuler ou rétablir fait sortir le curseur de l’écran, et quand un nouveau fichier s’ouvre.\n0 % = le bord gauche, 50 % = le milieu de l’écran. Paramètre de toute l’application.
+367	Opacité de la barre de commandes et de la barre de défilement
+368	Créez, modifiez et choisissez vos titres
+372	Masquer le remplacement
+373	Ouvrez d’abord un fichier.
+374	Ouvrir avec

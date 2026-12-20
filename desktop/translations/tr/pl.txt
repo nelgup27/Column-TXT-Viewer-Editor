@@ -1,0 +1,354 @@
+0	Cofnij zmianę widoku
+1	Ponów zmianę widoku
+2	Otwórz pliki
+3	Nowy plik, otwórz plik lub ostatnie pliki
+4	Menu nowej karty
+5	Otwórz plik TXT
+6	Otwórz plik TXT
+7	Utwórz nowy, pusty plik tekstowy
+8	Nowy
+9	Zapisz (Ctrl+S)\nPrawy przycisk: Zapisz jako…
+10	Zapisz
+11	Zapisz jako… (Ctrl+Shift+S)
+12	Zapisz jako
+13	Znajdź… (Ctrl+F)
+14	Znajdź
+15	Zamień… (Ctrl+Shift+F)
+16	Zamień
+17	Przejdź do wiersza… (Ctrl+G)
+18	Przejdź do wiersza
+19	Nie wczytano pliku
+20	Maks. szerokość kolumny
+21	Czcionka
+22	Odstęp
+23	Włącz lub wyłącz zawijanie wierszy we wszystkich kolumnach (przycisk ↩ każdej kolumny ma pierwszeństwo)
+24	Globalne
+25	zawijanie wierszy
+26	Wył.
+27	Zmniejsz czcionkę (prawy przycisk zmienia krok)
+28	Powiększ czcionkę (prawy przycisk zmienia krok)
+29	Krój pisma
+30	Wyszukaj nagłówki w tekście i dodaj podział kolumny przy każdym (wybierz rodzaje nagłówków)
+31	Automatyczny podział…
+32	Ukryj numery kolumn, separatory, przyciski i linie podziału, pasek przewijania i dolny pasek informacji (Ctrl+Tab)
+33	Czysty widok: Wył.
+38	Ustawienia całej aplikacji
+39	Czytaj w kolumnach
+40	Otwórz plik tekstowy przyciskiem + u góry (lub Ctrl+O) albo przeciągnij go do okna. Tekst spływa w dół każdej kolumny i ciągnie się w następnej. Wszystkie kolumny mają jedną szerokość, ustaloną przez najszerszy tekst, do wybranej szerokości maksymalnej. Kolumna, której rozmiar zmienisz, zachowuje własną szerokość.
+41	Widok nigdy nie zmienia Twojego pliku.
+42	Zmiany tekstu (pisanie, wycinanie, wklejanie, dodawanie nagłówka) to jedyne, co Zapisz zapisuje do pliku, i mają własne cofanie: Ctrl+Z / Ctrl+Y. Zmiany widoku (szerokości kolumn, podziały kolumn, zawijanie wierszy, krój pisma, rozmiar czcionki, odstęp) zmieniają tylko sposób wyświetlania pliku. Mają osobne cofanie, Ctrl+Shift+Z / Ctrl+Shift+Y, nigdy nie są zapisywane w pliku i są zapamiętywane dla każdego pliku tylko we własnych danych aplikacji na tym komputerze.
+43	Kliknij w dowolnym miejscu tekstu, aby edytować tę kolumnę, a potem kliknij gdzie indziej lub naciśnij Esc, aby zakończyć. Kliknij prawym przyciskiem miejsce, aby zacząć tam nową kolumnę. Zapisz przyciskiem Zapisz lub Ctrl+S.
+44	Przeciągnij prawą krawędź kolumny, aby zmienić jej rozmiar. Kliknij prawym przyciskiem krawędź kolumny, aby przywrócić automatyczną szerokość lub usunąć podział kolumny. Gruba krawędź oznacza kolumnę, której rozmiar zmieniono; przerywana krawędź oznacza podział kolumny. Zawijanie wierszy przełączasz na pasku narzędzi. Zsuń palce na touchpadzie lub przytrzymaj Ctrl i przewiń, aby zmienić rozmiar czcionki. Między kolumnami przechodź poziomym paskiem przewijania, Shift + kółkiem myszy lub strzałkami w lewo i w prawo.
+45	Przewijane kolumny tekstu
+46	Gotowe
+47	Kliknięcie: przywróć tej kolumnie automatyczną szerokość\nPrzytrzymanie: przywróć wszystkim kolumnom automatyczną szerokość
+48	Resetuj szerokość kolumny
+49	Kliknięcie: usuń podział kolumny przy tej linii\nPrzytrzymanie: usuń wszystkie podziały kolumn
+50	Usuń podział kolumny
+51	Zapisz jako…
+52	Otwórz ponownie pliki z ostatniej sesji
+53	Nowy plik
+54	Otwórz plik…
+55	Ostatnie pliki
+56	Otwórz w innej aplikacji…
+57	Zmień nazwę…
+58	Otwórz folder zawierający
+59	Wczytaj plik ponownie z dysku
+60	Dodaj podział kolumny przy każdym nagłówku, z domyślnymi rodzajami nagłówków (bez okna)
+61	Automatyczny podział
+62	Resetuj wszystkie ustawienia widoku tego pliku
+63	Informacje
+64	Zamknij (Esc)
+65	Zamknij
+66	Wersja
+67	Czyta i edytuje zwykłe pliki tekstowe ułożone w kolumny, jak strony książki: tekst spływa w dół jednej kolumny i dalej do następnej, a Ty przewijasz go w bok. Możesz ustawiać szerokość kolumn, zawijanie wierszy dla pliku lub kolumny, zaczynać nowe kolumny gdzie chcesz (lub przy każdym nagłówku) i dodawać własne nagłówki.
+68	Wszystko dzieje się na Twoim komputerze. Aplikacja działa offline, a Twoje pliki nigdy nie są wysyłane.
+69	© 2026 Column TXT Viewer & Editor.
+70	Skróty
+71	Tylko te specyficzne dla tej aplikacji. Zwykłe (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C itd.) działają tak, jak się spodziewasz.
+72	Kolumny i nagłówki (podczas edycji kolumny)
+73	Zacznij nową kolumnę przy kursorze
+74	Zacznij nową kolumnę od początku wiersza
+75	Dodaj swój nagłówek pod tym wierszem
+76	Zacznij nową kolumnę i dodaj swój nagłówek
+77	Zakończ edycję kolumny
+78	Widok
+79	Cofnij / ponów zmianę widoku (szerokości, zawijanie, podziały, rozmiary), osobno od cofania tekstu
+80	Czysty widok wł. / wył.
+81	Mysz
+82	Prawy przycisk na tekście
+83	Podziały kolumn, Dodaj nagłówek, Menu nagłówków
+84	Prawy przycisk na linii kolumny
+85	Resetuj szerokość, usuń podział
+86	Przeciągnij linię kolumny
+87	Zmień rozmiar kolumny
+88	Przytrzymaj przycisk lub pozycję menu
+89	Jego działanie „Przytrzymanie” (opisane w podpowiedzi)
+90	Prawy przycisk na karcie
+91	Otwórz w, zmień nazwę, folder, wczytaj ponownie, automatyczny podział, resetuj widok
+92	Prawy przycisk na pasku sterowania
+93	Krycie paska i paska przewijania
+94	Prawy przycisk na A− / A+
+95	Krok rozmiaru czcionki
+96	Zapisać zmiany?
+97	Nie zapisuj
+98	Anuluj
+99	Dodaj nagłówek
+100	Anuluj: zamknij i cofnij zmiany (Esc)
+101	Wybierz jeden ze swoich nagłówków. „Dodaj nagłówek” w menu prawego przycisku od razu doda go pod tym wierszem (przytrzymaj, aby przy nagłówku zacząć też nową kolumnę). Wrócisz tu w każdej chwili przez „Menu nagłówków…” w menu prawego przycisku.
+102	Utwórz nagłówek
+103	Zacznij od:
+104	Pełna szerokość:
+105	Długość ciągów {fill}
+106	Ustawienia wypełnienia:
+107	Szerokość kolumny
+108	Stała liczba
+109	Znaki w każdym ciągu {fill}
+110	Znaki w każdym ciągu wypełnienia
+111	znaków w każdym
+112	Numer następnego nagłówka {n} w tym pliku:
+113	auto
+114	Zostaw puste, aby liczyć dalej od nagłówka powyżej. Kolejne nagłówki liczą dalej od tego.
+115	Tekst nagłówka
+116	Wpisz nagłówek lub zacznij od jednego z powyższych. {n} staje się numerem nagłówka; {fill:=} powtarza = do bieżącej szerokości kolumny, {fill:=:10} daje 10 znaków.
+117	Dodaj do listy →
+118	Twoje nagłówki
+119	Zachowaj zmiany i zamknij
+120	Zapisz i zamknij
+121	Dodaj wybrany nagłówek pod wierszem (stanie się nagłówkiem dodawanym przez „Dodaj nagłówek”)
+122	Dodaj
+123	Dodaj podziały kolumn przy nagłówkach
+124	Zaznacz rodzaje wierszy, które liczą się jako nagłówki. Każdy zaczyna nową kolumnę.
+125	Zaznacz wszystko
+126	Zdefiniuj nowy rodzaj nagłówka
+127	Nazwa
+128	Nazwa (opcjonalnie)
+129	Sposób dopasowania
+130	Wiersz zaczyna się od
+131	Wiersz zawiera
+132	Cały wiersz to
+133	Wyrażenie regularne
+134	Tekst lub wzorzec
+135	np. Odcinek, ***, Dzień
+136	Uwzględniaj wielkość liter
+137	Dodaj rodzaj
+138	Najpierw usuń istniejące podziały kolumn w tym pliku
+139	Dodaj podziały
+140	Pokaż zamianę (Ctrl+Shift+F)
+141	Pokaż zamianę
+142	Poprzednie dopasowanie (Shift+Enter)
+143	Poprzednie dopasowanie
+144	Następne dopasowanie (Enter)
+145	Następne dopasowanie
+146	Zamień na
+147	Zamień to dopasowanie (Enter)
+148	Zamień wszystkie dopasowania (Ctrl+Alt+Enter)
+149	Zamień wszystko
+150	Podziel kolumnę na początku wiersza
+151	Podziel kolumnę tutaj
+152	Twórz, edytuj i wybieraj nagłówki oraz ustaw następny numer {n}
+153	Menu nagłówków…
+154	Wytnij
+155	Kopiuj
+156	Wklej
+157	Cofnij
+158	Ponów
+159	Zaznacz wszystko
+160	one={n} znak|few={n} znaki|many={n} znaków|other={n} znaku
+161	one={n} kolumna|few={n} kolumny|many={n} kolumn|other={n} kolumny
+162	one={n} podział kolumny|few={n} podziały kolumn|many={n} podziałów kolumn|other={n} podziału kolumn
+163	one=Dodaj {n} podział kolumny|few=Dodaj {n} podziały kolumn|many=Dodaj {n} podziałów kolumn|other=Dodaj {n} podziału kolumn
+164	one=Usuń {n} podział kolumny|few=Usuń {n} podziały kolumn|many=Usuń {n} podziałów kolumn|other=Usuń {n} podziału kolumn
+165	one=Zaznaczono {n} znak|few=Zaznaczono {n} znaki|many=Zaznaczono {n} znaków|other=Zaznaczono {n} znaku
+166	one=Dodano {n} podział kolumny przy nagłówkach (stare podziały usunięte)|few=Dodano {n} podziały kolumn przy nagłówkach (stare podziały usunięte)|many=Dodano {n} podziałów kolumn przy nagłówkach (stare podziały usunięte)|other=Dodano {n} podziału kolumn przy nagłówkach (stare podziały usunięte)
+167	one=Dodano {n} podział kolumny przy nagłówkach|few=Dodano {n} podziały kolumn przy nagłówkach|many=Dodano {n} podziałów kolumn przy nagłówkach|other=Dodano {n} podziału kolumn przy nagłówkach
+168	one=Znaleziono: {n}|other=Znaleziono: {n}
+169	one=Zostanie dodany {n} podział kolumny w miejsce istniejących.|few=Zostaną dodane {n} podziały kolumn w miejsce istniejących.|many=Zostanie dodanych {n} podziałów kolumn w miejsce istniejących.|other=Zostanie dodane {n} podziału kolumn w miejsce istniejących.
+170	one=Zostanie dodany {n} podział kolumny.|few=Zostaną dodane {n} podziały kolumn.|many=Zostanie dodanych {n} podziałów kolumn.|other=Zostanie dodane {n} podziału kolumn.
+171	one=Nie zaznaczono nagłówków; zostanie usunięty {n} istniejący podział.|few=Nie zaznaczono nagłówków; zostaną usunięte {n} istniejące podziały.|many=Nie zaznaczono nagłówków; zostanie usuniętych {n} istniejących podziałów.|other=Nie zaznaczono nagłówków; zostanie usunięte {n} istniejącego podziału.
+172	one=Wycięto {n} znak|few=Wycięto {n} znaki|many=Wycięto {n} znaków|other=Wycięto {n} znaku
+173	one=Skopiowano {n} znak|few=Skopiowano {n} znaki|many=Skopiowano {n} znaków|other=Skopiowano {n} znaku
+174	one=Wklejono {n} znak|few=Wklejono {n} znaki|many=Wklejono {n} znaków|other=Wklejono {n} znaku
+175	one=Otwarto ponownie {n} plik z ostatniej sesji.|few=Otwarto ponownie {n} pliki z ostatniej sesji.|many=Otwarto ponownie {n} plików z ostatniej sesji.|other=Otwarto ponownie {n} pliku z ostatniej sesji.
+176	one=Zamieniono {n} dopasowanie (Ctrl+Z cofa)|few=Zamieniono {n} dopasowania (Ctrl+Z cofa)|many=Zamieniono {n} dopasowań (Ctrl+Z cofa)|other=Zamieniono {n} dopasowania (Ctrl+Z cofa)
+177	Przeciągnij, aby zmienić rozmiar tej kolumny
+178	Zmień rozmiar kolumny {col}
+179	Kliknięcie: przywróć tej kolumnie automatyczną szerokość\nPrzytrzymanie: przywróć wszystkim kolumnom
+180	Przywróć kolumnie {col} automatyczną szerokość
+181	Zawijanie wierszy jest włączone w tej kolumnie (kliknij, aby wyłączyć)\nPrzytrzymanie: wszystkie kolumny znów stosują ustawienie zawijania z paska narzędzi
+182	Zawijanie wierszy jest wyłączone w tej kolumnie (kliknij, aby włączyć)\nPrzytrzymanie: wszystkie kolumny znów stosują ustawienie zawijania z paska narzędzi
+183	Przełącz zawijanie wierszy w kolumnie {col}
+184	Zawijanie wierszy zresetowane we wszystkich kolumnach (wł.)
+185	Zawijanie wierszy zresetowane we wszystkich kolumnach (wył.)
+186	Kliknięcie: usuń ten podział kolumny\nPrzytrzymanie: usuń wszystkie podziały kolumn
+187	Usuń podział kolumny przed kolumną {col}
+188	Kolumna {col} jest ukryta, bo ma tylko puste wiersze
+189	Kolumny {cols} są ukryte, bo mają tylko puste wiersze
+190	Przeciągnij, aby zmienić rozmiar tej kolumny.\nPrawy przycisk: opcje.
+191	Wskaźnik: wiersz {line}
+192	Kursor: wiersz {line}, kol. {col}
+193	(ukryte puste: {n})
+194	niezapisane zmiany
+195	Rozmiar czcionki
+196	Odstęp między kolumnami
+197	Maks. szerokość kolumny
+198	Zawijanie wierszy kolumny
+199	Przenieś podziały kolumn
+200	Tylko zmiany widoku (czcionka, krój pisma, odstęp, szerokości, zawijanie wierszy, podziały kolumn).\nEdycje tekstu używają Ctrl+Z / Ctrl+Y.
+201	Cofnij zmianę widoku: {what}
+202	Cofnij zmianę widoku (nie ma czego cofnąć)
+203	Ponów zmianę widoku: {what}
+204	Ponów zmianę widoku (nie ma czego ponowić)
+205	Edytuj kolumnę {col}
+206	Edycja kolumny {col}
+207	kliknij poza nią lub naciśnij Esc, aby zakończyć · Ctrl+Enter dzieli kolumnę tutaj · Ctrl+Shift+Enter dzieli ją na początku wiersza · Alt+Enter dodaje nagłówek pod tym wierszem · Ctrl+Alt+Enter: podziel tutaj i dodaj nagłówek
+208	Przejdź do wiersza (1–{max})
+209	Ctrl+C kopiuje · Ctrl+X wycina · Delete usuwa · pisanie zastępuje
+210	przycisk ↶ na pasku tytułu cofa
+211	Pierwsze dopasowanie: {text}
+212	W tym pliku nie ma wierszy tego rodzaju
+213	Twoje rodzaje nagłówków
+214	(z uwzględnieniem wielkości liter)
+215	(nieprawidłowe)
+216	Te rodzaje nagłówków nie dają nowych podziałów.
+217	Nagłówek
+218	Ctrl+Z cofa
+219	NAGŁÓWEK
+220	Rozdział
+221	Część
+222	Brak nagłówków: dodaj jeden do listy.
+223	Każdy ciąg {fill} ma {count} znaków, niezależnie od szerokości kolumny. Zapisuje się go jako {fill:-:{count}}.
+224	Pasuje tylko do szerokości kolumny, do której go dodajesz, zmierzonej przy dodawaniu. Później nie zmienia rozmiaru.
+225	„Dodaj nagłówek” dodaje teraz: {header}
+226	Nie można zapisać: {error}
+227	Pobrano zamiast zapisać na miejscu, ponieważ {reason}.
+228	Plik {name} ma niezapisane zmiany. Czy zapisać je przed zamknięciem?
+229	Ten plik ma niezapisane zmiany. Czy zapisać je przed zamknięciem?
+230	Zamknij {name}
+231	Ten plik został przeniesiony, przemianowany lub usunięty poza aplikacją.\nUżyj Zapisz jako, aby zachować pokazany tu tekst.
+232	Plik {name} ma niezapisane zmiany. Inna aplikacja otworzy ostatnią zapisaną wersję. Kontynuować?
+233	Szukanie {name} na Twoim komputerze…
+234	Wybierz aplikację do otwarcia {name}.
+235	Nie można pokazać „Otwórz za pomocą”: {error}
+236	Wczytać ponownie {name} z dysku? Niezapisane zmiany zostaną zastąpione (Ctrl+Z je przywróci).
+237	Nie można ponownie wczytać {name}: {error}
+238	{name} jest już aktualny
+239	Wczytano ponownie {name} z dysku
+240	„{name}” nie może być nazwą pliku (nie może być pusta ani zawierać \ / : * ? " < > |).
+241	Nie można zmienić nazwy {name}: {error}
+242	Zmieniono nazwę {old} na {name}
+243	Nie można otworzyć folderu: {error}
+244	ten plik
+245	Nie można otworzyć {name}: {error}
+246	Otwórz ponownie pliki z ostatniej sesji ({n})
+247	Otwarto ponownie {ok} z {total} plików; nie udało się otworzyć: {failed}.
+248	nie znaleziono
+249	Usuń z ostatnich plików
+250	Usuń {name} z ostatnich plików
+251	Nie można otworzyć tego pliku: {error}
+252	Nie można odczytać {name}.
+253	Rozmiar czcionki {size}px
+254	Krok rozmiaru czcionki: {size}px
+255	Maks. szerokość kolumny: {px} px ({pct}%)\nNajwiększa szerokość kolumny. Kolumny, których rozmiar zmieniono, zachowują własną szerokość.\nPrzeciągnij, aby zmienić.
+256	Rozmiar czcionki: {px} px\nPrzeciągnij, aby zmienić. Działa też Ctrl+kółko lub gest szczypania na touchpadzie; prawy przycisk na A− / A+ wybiera krok.
+257	Odstęp między kolumnami: {px} px\nPrzeciągnij, aby zmienić.
+258	Język
+259	Automatycznie (język komputera)
+260	Nie można otworzyć pliku: {error}
+261	{i} z {total}
+262	Brak wyników
+263	Zamieniono 1 dopasowanie
+264	Szerokość: zmieniona przez Ciebie
+265	Szerokość: wspólna automatyczna
+266	Szerokość: taka jak kolumny, z której przechodzi tekst
+267	Podział: podział kolumny zaczyna następną kolumnę
+268	Podział: brak podziału
+269	zawijanie wierszy wł.
+270	zawijanie wierszy wył.
+271	Zawijanie wierszy wł.
+272	Zawijanie wierszy wył.
+273	Brak zmiany widoku do cofnięcia
+274	Brak zmiany widoku do ponowienia
+275	Nie ma czego cofnąć
+276	Nie ma czego ponowić
+277	Dodano nagłówek i zaczęto tam nową kolumnę
+278	Dodano nagłówek
+279	Zapisano
+280	Zapisano {name}
+281	Pobrano {name}
+282	Zresetowano ustawienia widoku {name} do domyślnych i usunięto podziały kolumn
+283	Zresetowano ustawienia widoku {name} do domyślnych
+284	Czysty widok: Wł.
+285	Przywrócono wszystkim kolumnom automatyczną szerokość
+286	Przejdź
+287	Ta kolumna jest pusta: wpisz w niej coś, zanim zaczniesz nową kolumnę.
+288	To sam początek tekstu: nowa kolumna nie może zacząć się wcześniej.
+289	Ten wiersz już zaczyna swoją kolumnę: powyżej w kolumnie nie ma czego oddzielić.
+290	Powyżej tego miejsca w kolumnie jest tylko pusta przestrzeń: podział tutaj zostawiłby pustą kolumnę.
+291	Podział kolumny nie może być na samym początku ani na samym końcu tekstu.
+292	Dodaj podział kolumny
+293	Wiersze podkreślone === lub ---
+294	Wiersze zaczynające się od Chapter, Part, Section, Book, Act, Scene, Prologue i podobnych słów
+295	Numerowane nagłówki, np. „1. Wstęp” lub „IV. Koniec”
+296	Krótkie wiersze WIELKIMI LITERAMI
+297	Krótkie wiersze jak tytuły, stojące samotnie między pustymi wierszami
+298	Puste wiersze (kolumna zaczyna się od pierwszego tekstu po każdym pustym wierszu)
+299	Nie znaleziono nagłówków do podziału.
+300	Najpierw otwórz plik, a potem wyszukaj w nim nagłówki.
+301	Zaczyna się od
+302	Zawiera
+303	Odznacz wszystko
+304	Zapisz rodzaj
+305	Wpisz tekst lub wzorzec wiersza nagłówka.
+306	To wyrażenie regularne jest nieprawidłowe.
+307	np. ^Dzień \d+$
+308	Usuń wszystkie podziały kolumn
+309	Usunięto wszystkie podziały kolumn
+310	Zacznij od tego swój nagłówek. Linie dopasowują się do bieżącej szerokości kolumny, do której go dodajesz, i potem zachowują tę długość.
+311	Zacznij od tego swój nagłówek
+312	Dodaj nagłówek
+313	Najpierw wpisz nagłówek (lub zacznij od jednego z rodzajów powyżej).
+314	Zapisz zmiany
+315	Menu nagłówków
+316	Najpierw utwórz nagłówek, a potem go wybierz.
+317	Kliknij prawym przyciskiem wiersz tekstu, aby wybrać, gdzie zacznie się nowa kolumna
+318	Kliknij prawym przyciskiem wiersz tekstu, aby wybrać, gdzie trafi nagłówek
+319	Kliknięcie: wybierz lub utwórz nagłówek do dodania (nie masz jeszcze domyślnego nagłówka)
+320	Kliknięcie: dodaj wybrany nagłówek pod tym wierszem\nPrzytrzymanie: zacznij nową kolumnę i dodaj tam nagłówek\nZmień nagłówek przez Menu nagłówków… poniżej\nPodczas pisania: Alt+Enter dodaje go pod wierszem kursora, Ctrl+Alt+Enter zaczyna tam też nową kolumnę
+321	Schowek nie jest tu dostępny; użyj Ctrl+C.
+322	Przeglądarka nie pozwoliła odczytać schowka. Kliknij w tekst i naciśnij Ctrl+V.
+323	Schowek nie zawiera tekstu do wklejenia.
+332	Plik tekstowy
+334	Ten plik zmieniono poza aplikacją od czasu, gdy go otworzono, wczytano ponownie lub zapisano.\nKliknij tę ikonę, aby wczytać nową wersję (niezapisane zmiany zostałyby zastąpione).
+335	Ten plik zmieniono poza aplikacją od czasu, gdy go otworzono, wczytano ponownie lub zapisano.\nKliknij tę ikonę, aby wczytać nową wersję.
+336	Niezapisane zmiany
+337	Wybierz inny program do otwarcia tego pliku („Otwórz za pomocą” Windows)
+338	Najpierw zapisz ten plik: nie ma go jeszcze na Twoim komputerze
+339	Pokaż ten plik w Eksploratorze plików
+340	Aplikacja nie wie, w którym folderze jest ten plik
+341	Zmień nazwę tego pliku na dysku
+342	Zmień nazwę, pod którą zostanie zapisany ten nowy plik
+343	Odczytaj plik ponownie z dysku (uwzględnia zmiany z innych programów)
+344	Najpierw przełącz na tę kartę
+346	Ten plik nie jest jeszcze zapisany na Twoim komputerze, więc nie ma czego wczytać ponownie.
+347	Nazwa nowego pliku
+350	Resetuj ustawienia widoku
+351	przeciągnięty
+355	Brak ostatnich plików
+356	Wyczyść ostatnie pliki
+357	Wyczyszczono ostatnie pliki.
+358	Nie można otworzyć tego pliku.
+359	Pliki tekstowe
+360	Nie można odczytać tego pliku.
+362	Wł.
+363	Krok rozmiaru czcionki dla A− / A+
+364	1 (domyślnie)
+365	Pozycja skoku przewijania (od lewej krawędzi)
+366	Gdzie widok ustawia linię kolumny, gdy przewija za Ciebie: gdy pisanie lub podział z klawiatury zaczyna nową kolumnę, gdy cofanie lub ponawianie wyprowadza kursor poza ekran i gdy otwiera się nowy plik.\n0% = lewa krawędź, 50% = środek ekranu. Ustawienie całej aplikacji.
+367	Krycie paska sterowania i paska przewijania
+368	Twórz, edytuj i wybieraj nagłówki
+372	Ukryj zamianę
+373	Najpierw otwórz plik.
+374	Otwórz za pomocą
+375	Rozdział {n}
+376	Część {n}

@@ -1,0 +1,354 @@
+0	Hoàn tác thay đổi hiển thị
+1	Làm lại thay đổi hiển thị
+2	Mở tệp
+3	Tệp mới, mở tệp hoặc tệp gần đây
+4	Menu tab mới
+5	Mở một tệp TXT
+6	Mở tệp TXT
+7	Bắt đầu một tệp văn bản mới, trống
+8	Mới
+9	Lưu (Ctrl+S)\nNhấp chuột phải: Lưu thành…
+10	Lưu
+11	Lưu thành… (Ctrl+Shift+S)
+12	Lưu thành
+13	Tìm… (Ctrl+F)
+14	Tìm
+15	Thay thế… (Ctrl+Shift+F)
+16	Thay thế
+17	Đi tới dòng… (Ctrl+G)
+18	Đi tới dòng
+19	Chưa tải tệp nào
+20	Độ rộng cột tối đa
+21	Cỡ chữ
+22	Khoảng cách
+23	Bật hoặc tắt ngắt dòng cho mọi cột (nút ↩ riêng của mỗi cột được ưu tiên)
+24	Ngắt dòng
+25	toàn cục
+26	Tắt
+27	Giảm cỡ chữ (nhấp chuột phải để đổi bước)
+28	Tăng cỡ chữ (nhấp chuột phải để đổi bước)
+29	Kiểu chữ
+30	Quét văn bản để tìm tiêu đề và thêm ngắt cột tại mỗi tiêu đề (chọn loại tiêu đề)
+31	Tự động ngắt…
+32	Ẩn số cột, đường phân cách, nút và đường ngắt, thanh cuộn và thanh thông tin dưới cùng (Ctrl+Tab)
+33	Chế độ gọn: Tắt
+38	Cài đặt toàn ứng dụng
+39	Đọc qua các cột
+40	Mở một tệp văn bản thuần bằng nút + ở trên cùng (hoặc Ctrl+O), hoặc kéo tệp vào cửa sổ. Văn bản chảy xuống từng cột rồi tiếp tục sang cột kế tiếp. Mọi cột dùng chung một độ rộng, theo văn bản rộng nhất, tối đa bằng độ rộng bạn đã chọn. Cột bạn đổi kích thước sẽ giữ độ rộng riêng.
+41	Cách hiển thị không bao giờ thay đổi tệp của bạn.
+42	Thay đổi văn bản (gõ, cắt, dán, thêm tiêu đề) là thứ duy nhất mà Lưu ghi vào tệp, và chúng có hoàn tác riêng: Ctrl+Z / Ctrl+Y. Thay đổi hiển thị (độ rộng cột, ngắt cột, ngắt dòng, kiểu chữ, cỡ chữ, khoảng cách) chỉ thay đổi cách tệp được hiển thị. Chúng có hoàn tác riêng, Ctrl+Shift+Z / Ctrl+Shift+Y, không bao giờ được lưu vào tệp và chỉ được ghi nhớ cho từng tệp trong dữ liệu riêng của ứng dụng trên máy tính này.
+43	Nhấp vào bất kỳ đâu trong văn bản để chỉnh sửa cột đó, rồi nhấp ra chỗ khác hoặc nhấn Esc để kết thúc. Nhấp chuột phải vào một vị trí để bắt đầu cột mới tại đó. Lưu bằng nút Lưu hoặc Ctrl+S.
+44	Kéo cạnh phải của bất kỳ cột nào để đổi kích thước. Nhấp chuột phải vào cạnh cột để khôi phục độ rộng tự động hoặc xóa ngắt cột. Cạnh dày đánh dấu cột bạn đã đổi kích thước; cạnh nét đứt đánh dấu ngắt cột. Bật/tắt ngắt dòng trên thanh công cụ. Chụm bàn di chuột hoặc giữ Ctrl và cuộn để đổi cỡ chữ. Dùng thanh cuộn ngang, Shift + con lăn chuột hoặc phím mũi tên trái và phải để di chuyển giữa các cột.
+45	Các cột văn bản có thể cuộn
+46	Sẵn sàng
+47	Nhấp: đặt lại cột này về độ rộng tự động\nGiữ: đặt lại mọi cột về độ rộng tự động
+48	Đặt lại độ rộng cột
+49	Nhấp: xóa ngắt cột tại dòng này\nGiữ: xóa mọi ngắt cột
+50	Xóa ngắt cột
+51	Lưu thành…
+52	Mở lại các tệp từ phiên trước
+53	Tệp mới
+54	Mở tệp…
+55	Tệp gần đây
+56	Mở bằng ứng dụng khác…
+57	Đổi tên…
+58	Mở thư mục chứa tệp
+59	Tải lại tệp từ ổ đĩa
+60	Thêm ngắt cột tại mọi tiêu đề, dùng các loại tiêu đề mặc định (không có hộp thoại)
+61	Tự động ngắt
+62	Đặt lại mọi cài đặt hiển thị của tệp này
+63	Giới thiệu
+64	Đóng (Esc)
+65	Đóng
+66	Phiên bản
+67	Đọc và chỉnh sửa tệp văn bản thuần được bố trí theo cột, như các trang sách: văn bản chảy xuống một cột rồi sang cột tiếp theo, và bạn cuộn ngang để đọc. Bạn có thể đặt độ rộng cột, ngắt dòng cho từng tệp hoặc từng cột, bắt đầu cột mới ở bất kỳ đâu (hoặc tại mọi tiêu đề) và thêm tiêu đề của riêng bạn.
+68	Mọi thứ diễn ra trên máy tính của bạn. Ứng dụng hoạt động ngoại tuyến và tệp của bạn không bao giờ bị tải lên.
+69	© 2026 Column TXT Viewer & Editor.
+70	Phím tắt
+71	Chỉ những phím tắt riêng của ứng dụng này. Các phím tắt thông thường (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C, v.v.) hoạt động như bạn mong đợi.
+72	Cột và tiêu đề (khi đang chỉnh sửa một cột)
+73	Bắt đầu cột mới tại con trỏ
+74	Bắt đầu cột mới ở đầu dòng
+75	Thêm tiêu đề của bạn bên dưới dòng này
+76	Bắt đầu cột mới và thêm tiêu đề của bạn
+77	Kết thúc chỉnh sửa cột
+78	Hiển thị
+79	Hoàn tác / làm lại thay đổi hiển thị (độ rộng, ngắt dòng, ngắt cột, kích thước), tách biệt với hoàn tác văn bản
+80	Bật / tắt chế độ gọn
+81	Chuột
+82	Nhấp chuột phải vào văn bản
+83	Ngắt cột, Thêm tiêu đề, Menu tiêu đề
+84	Nhấp chuột phải vào đường cột
+85	Đặt lại độ rộng, xóa ngắt
+86	Kéo đường cột
+87	Đổi kích thước cột
+88	Giữ một nút hoặc mục menu
+89	Hành động "Giữ" của nó (hiện trong chú giải)
+90	Nhấp chuột phải vào tab
+91	Mở bằng, đổi tên, thư mục, tải lại, tự động ngắt, đặt lại hiển thị
+92	Nhấp chuột phải vào thanh điều khiển
+93	Độ mờ của thanh và thanh cuộn
+94	Nhấp chuột phải vào A− / A+
+95	Bước cỡ chữ
+96	Lưu thay đổi?
+97	Không lưu
+98	Hủy
+99	Thêm tiêu đề
+100	Hủy: đóng và hoàn tác thay đổi (Esc)
+101	Chọn một trong các tiêu đề của bạn. Khi đó "Thêm tiêu đề" trong menu chuột phải sẽ thêm ngay nó bên dưới dòng đó (giữ để đồng thời bắt đầu cột mới tại tiêu đề). Quay lại đây bất cứ lúc nào bằng "Menu tiêu đề…" trong menu chuột phải.
+102	Tạo tiêu đề
+103	Bắt đầu từ:
+104	Toàn chiều rộng:
+105	Độ dài của chuỗi {fill}
+106	Cài đặt điền:
+107	Độ rộng cột
+108	Đặt số lượng
+109	Số ký tự trong mỗi chuỗi {fill}
+110	Số ký tự trong mỗi chuỗi điền
+111	ký tự mỗi chuỗi
+112	Số cho tiêu đề {n} tiếp theo trong tệp này:
+113	tự động
+114	Để trống để đếm tiếp từ tiêu đề phía trên. Các tiêu đề sau sẽ đếm tiếp từ số này.
+115	Văn bản tiêu đề
+116	Gõ tiêu đề, hoặc bắt đầu từ một mẫu ở trên. {n} trở thành số của tiêu đề; {fill:=} lặp = đến hết độ rộng cột hiện tại, {fill:=:10} tạo 10 ký tự.
+117	Thêm vào danh sách →
+118	Tiêu đề của bạn
+119	Giữ thay đổi và đóng
+120	Lưu & Đóng
+121	Thêm tiêu đề đã chọn bên dưới dòng (nó trở thành tiêu đề mà "Thêm tiêu đề" sẽ thêm)
+122	Thêm
+123	Thêm ngắt cột tại tiêu đề
+124	Đánh dấu các loại dòng được tính là tiêu đề. Mỗi tiêu đề bắt đầu một cột mới.
+125	Chọn tất cả
+126	Định nghĩa loại tiêu đề mới
+127	Tên
+128	Tên (tùy chọn)
+129	Cách so khớp
+130	Dòng bắt đầu bằng
+131	Dòng chứa
+132	Cả dòng là
+133	Biểu thức chính quy
+134	Văn bản hoặc mẫu
+135	vd: Tập, ***, Ngày
+136	Phân biệt hoa thường
+137	Thêm loại
+138	Xóa các ngắt cột hiện có của tệp này trước
+139	Thêm ngắt
+140	Hiện thay thế (Ctrl+Shift+F)
+141	Hiện thay thế
+142	Kết quả trước (Shift+Enter)
+143	Kết quả trước
+144	Kết quả tiếp (Enter)
+145	Kết quả tiếp
+146	Thay bằng
+147	Thay kết quả này (Enter)
+148	Thay mọi kết quả (Ctrl+Alt+Enter)
+149	Thay tất cả
+150	Ngắt cột ở đầu dòng
+151	Ngắt cột tại đây
+152	Tạo, sửa và chọn tiêu đề của bạn, và đặt số {n} tiếp theo
+153	Menu tiêu đề…
+154	Cắt
+155	Sao chép
+156	Dán
+157	Hoàn tác
+158	Làm lại
+159	Chọn tất cả
+160	other={n} ký tự
+161	other={n} cột
+162	other={n} ngắt cột
+163	other=Thêm {n} ngắt cột
+164	other=Xóa {n} ngắt cột
+165	other=Đã chọn {n} ký tự
+166	other=Đã thêm {n} ngắt cột tại tiêu đề (đã xóa ngắt cũ)
+167	other=Đã thêm {n} ngắt cột tại tiêu đề
+168	other=Tìm thấy {n}
+169	other=Sẽ thêm {n} ngắt cột, thay cho các ngắt hiện có.
+170	other=Sẽ thêm {n} ngắt cột.
+171	other=Chưa chọn tiêu đề nào; {n} ngắt hiện có sẽ bị xóa.
+172	other=Đã cắt {n} ký tự
+173	other=Đã sao chép {n} ký tự
+174	other=Đã dán {n} ký tự
+175	other=Đã mở lại {n} tệp từ phiên trước.
+176	other=Đã thay {n} kết quả (Ctrl+Z để hoàn tác)
+177	Kéo để đổi kích thước cột này
+178	Đổi kích thước cột {col}
+179	Nhấp: đặt lại cột này về độ rộng tự động\nGiữ: đặt lại mọi cột
+180	Đặt lại cột {col} về độ rộng tự động
+181	Ngắt dòng đang bật cho cột này (nhấp để tắt)\nGiữ: mọi cột lại theo cài đặt Ngắt dòng trên thanh công cụ
+182	Ngắt dòng đang tắt cho cột này (nhấp để bật)\nGiữ: mọi cột lại theo cài đặt Ngắt dòng trên thanh công cụ
+183	Bật/tắt ngắt dòng cho cột {col}
+184	Đã đặt lại ngắt dòng cho mọi cột (bật)
+185	Đã đặt lại ngắt dòng cho mọi cột (tắt)
+186	Nhấp: xóa ngắt cột này\nGiữ: xóa mọi ngắt cột
+187	Xóa ngắt cột trước cột {col}
+188	Cột {col} bị ẩn vì chỉ có dòng trống
+189	Các cột {cols} bị ẩn vì chỉ có dòng trống
+190	Kéo để đổi kích thước cột này.\nNhấp chuột phải để xem tùy chọn.
+191	Di chuột: dòng {line}
+192	Con trỏ: dòng {line}, cột {col}
+193	({n} cột trống bị ẩn)
+194	thay đổi chưa lưu
+195	Cỡ chữ
+196	Khoảng cách cột
+197	Độ rộng cột tối đa
+198	Ngắt dòng cột
+199	Di chuyển ngắt cột
+200	Chỉ thay đổi hiển thị (cỡ chữ, kiểu chữ, khoảng cách, độ rộng, ngắt dòng, ngắt cột).\nChỉnh sửa văn bản dùng Ctrl+Z / Ctrl+Y.
+201	Hoàn tác thay đổi hiển thị: {what}
+202	Hoàn tác thay đổi hiển thị (không có gì để hoàn tác)
+203	Làm lại thay đổi hiển thị: {what}
+204	Làm lại thay đổi hiển thị (không có gì để làm lại)
+205	Sửa cột {col}
+206	Đang sửa cột {col}
+207	nhấp ra ngoài hoặc nhấn Esc để kết thúc · Ctrl+Enter ngắt cột tại đây · Ctrl+Shift+Enter ngắt ở đầu dòng · Alt+Enter thêm tiêu đề bên dưới dòng này · Ctrl+Alt+Enter: ngắt tại đây và thêm tiêu đề
+208	Đi tới dòng (1–{max})
+209	Ctrl+C sao chép · Ctrl+X cắt · Delete xóa · gõ để thay thế
+210	nút ↶ trên thanh tiêu đề để hoàn tác
+211	Kết quả đầu tiên: {text}
+212	Không có dòng nào thuộc loại này trong tệp
+213	Loại tiêu đề của bạn
+214	(phân biệt hoa thường)
+215	(không hợp lệ)
+216	Không có ngắt mới với các loại tiêu đề này.
+217	Tiêu đề
+218	Ctrl+Z để hoàn tác
+219	TIÊU ĐỀ
+220	Chương
+221	Phần
+222	Chưa có tiêu đề: hãy thêm một tiêu đề vào danh sách.
+223	Mỗi chuỗi {fill} dài {count} ký tự, bất kể độ rộng cột. Viết là {fill:-:{count}}.
+224	Chỉ khớp với độ rộng của cột bạn thêm vào, đo tại thời điểm thêm. Sau này sẽ không đổi kích thước.
+225	"Thêm tiêu đề" giờ sẽ thêm: {header}
+226	Không thể lưu: {error}
+227	Đã tải xuống thay vì lưu tại chỗ vì {reason}.
+228	{name} có thay đổi chưa lưu. Bạn có muốn lưu trước khi đóng?
+229	Tệp này có thay đổi chưa lưu. Bạn có muốn lưu trước khi đóng?
+230	Đóng {name}
+231	Tệp này đã bị di chuyển, đổi tên hoặc xóa bên ngoài ứng dụng.\nDùng Lưu thành để giữ văn bản đang hiển thị ở đây.
+232	{name} có thay đổi chưa lưu. Ứng dụng kia sẽ mở phiên bản đã lưu gần nhất. Tiếp tục?
+233	Đang tìm {name} trên máy tính của bạn…
+234	Chọn ứng dụng để mở {name}.
+235	Không thể hiển thị Mở bằng: {error}
+236	Tải lại {name} từ ổ đĩa? Các thay đổi chưa lưu sẽ bị thay thế (Ctrl+Z để lấy lại).
+237	Không thể tải lại {name}: {error}
+238	{name} đã là bản mới nhất
+239	Đã tải lại {name} từ ổ đĩa
+240	"{name}" không dùng được làm tên tệp (không được để trống hoặc chứa \ / : * ? " < > |).
+241	Không thể đổi tên {name}: {error}
+242	Đã đổi tên {old} thành {name}
+243	Không thể mở thư mục: {error}
+244	tệp này
+245	Không thể mở {name}: {error}
+246	Mở lại các tệp từ phiên trước ({n})
+247	Đã mở lại {ok}/{total} tệp; {failed} tệp không mở được.
+248	không tìm thấy
+249	Xóa khỏi tệp gần đây
+250	Xóa {name} khỏi tệp gần đây
+251	Không thể mở tệp đó: {error}
+252	Không thể đọc {name}.
+253	Cỡ chữ {size}px
+254	Bước cỡ chữ: {size}px
+255	Độ rộng cột tối đa: {px} px ({pct}%)\nĐộ rộng lớn nhất mà một cột có thể có. Các cột bạn đã đổi kích thước giữ độ rộng riêng.\nKéo để thay đổi.
+256	Cỡ chữ: {px} px\nKéo để thay đổi. Ctrl+con lăn hoặc chụm bàn di chuột cũng được; nhấp chuột phải vào A− / A+ để chọn bước.
+257	Khoảng cách giữa các cột: {px} px\nKéo để thay đổi.
+258	Ngôn ngữ
+259	Tự động (ngôn ngữ của máy tính)
+260	Không thể mở tệp: {error}
+261	{i}/{total}
+262	Không có kết quả
+263	Đã thay 1 kết quả
+264	Trạng thái độ rộng: Do bạn đổi kích thước
+265	Trạng thái độ rộng: Độ rộng tự động dùng chung
+266	Trạng thái độ rộng: Cùng độ rộng với cột mà nó nối tiếp
+267	Trạng thái ngắt: Một ngắt cột bắt đầu cột tiếp theo
+268	Trạng thái ngắt: Không có ngắt
+269	ngắt dòng bật
+270	ngắt dòng tắt
+271	Ngắt dòng bật
+272	Ngắt dòng tắt
+273	Không có thay đổi hiển thị để hoàn tác
+274	Không có thay đổi hiển thị để làm lại
+275	Không có gì để hoàn tác
+276	Không có gì để làm lại
+277	Đã thêm tiêu đề và bắt đầu cột mới tại đó
+278	Đã thêm tiêu đề
+279	Đã lưu
+280	Đã lưu {name}
+281	Đã tải xuống {name}
+282	Đã đặt lại cài đặt hiển thị của {name} về mặc định và xóa ngắt cột
+283	Đã đặt lại cài đặt hiển thị của {name} về mặc định
+284	Chế độ gọn: Bật
+285	Đã đặt lại mọi cột về độ rộng tự động
+286	Đi
+287	Cột này trống: hãy gõ gì đó vào trước khi bắt đầu cột mới.
+288	Đây là đầu văn bản: cột mới không thể bắt đầu trước đó.
+289	Dòng này đã bắt đầu cột của nó: không có gì phía trên trong cột để tách ra.
+290	Phía trên điểm này trong cột chỉ có khoảng trống: ngắt tại đây sẽ để lại một cột trống.
+291	Ngắt cột không thể nằm ở ngay đầu hoặc cuối văn bản.
+292	Thêm ngắt cột
+293	Dòng được gạch dưới bằng === hoặc ---
+294	Dòng bắt đầu bằng Chương, Phần, Mục, Quyển, Hồi, Cảnh, Mở đầu và các từ tương tự
+295	Tiêu đề đánh số, như "1. Giới thiệu" hoặc "IV. Kết thúc"
+296	Dòng ngắn VIẾT HOA TOÀN BỘ
+297	Dòng ngắn giống tiêu đề đứng riêng giữa các dòng trống
+298	Dòng trống (một cột bắt đầu tại văn bản đầu tiên sau mỗi dòng trống)
+299	Không tìm thấy tiêu đề nào để ngắt.
+300	Hãy mở một tệp trước, rồi quét tìm tiêu đề.
+301	Bắt đầu bằng
+302	Chứa
+303	Bỏ chọn tất cả
+304	Lưu loại
+305	Gõ văn bản hoặc mẫu mà dòng tiêu đề có.
+306	Biểu thức chính quy đó không hợp lệ.
+307	vd: ^Ngày \d+$
+308	Xóa mọi ngắt cột
+309	Đã xóa mọi ngắt cột
+310	Bắt đầu tiêu đề từ mẫu này. Các đường kẻ được đặt theo độ rộng hiện tại của cột bạn thêm vào, và giữ nguyên độ dài đó về sau.
+311	Bắt đầu tiêu đề từ mẫu này
+312	Thêm tiêu đề
+313	Hãy gõ tiêu đề trước (hoặc bắt đầu từ một loại ở trên).
+314	Lưu thay đổi
+315	Menu tiêu đề
+316	Hãy tạo tiêu đề trước, rồi chọn nó.
+317	Nhấp chuột phải vào một dòng văn bản để chọn nơi cột mới bắt đầu
+318	Nhấp chuột phải vào một dòng văn bản để chọn nơi đặt tiêu đề
+319	Nhấp: chọn hoặc tạo tiêu đề để thêm (bạn chưa có tiêu đề mặc định)
+320	Nhấp: thêm tiêu đề đã chọn bên dưới dòng này\nGiữ: bắt đầu cột mới và thêm tiêu đề tại đó\nĐổi tiêu đề bằng Menu tiêu đề… bên dưới\nKhi đang gõ: Alt+Enter thêm nó bên dưới dòng của con trỏ, Ctrl+Alt+Enter đồng thời bắt đầu cột mới tại đó
+321	Bảng nhớ tạm không khả dụng ở đây; hãy dùng Ctrl+C.
+322	Trình duyệt không cho phép đọc bảng nhớ tạm. Hãy nhấp vào văn bản và nhấn Ctrl+V.
+323	Bảng nhớ tạm không có văn bản để dán.
+332	Tệp văn bản
+334	Tệp này đã bị thay đổi bên ngoài ứng dụng kể từ khi bạn mở, tải lại hoặc lưu nó.\nNhấp vào biểu tượng này để tải phiên bản mới (các thay đổi chưa lưu sẽ bị thay thế).
+335	Tệp này đã bị thay đổi bên ngoài ứng dụng kể từ khi bạn mở, tải lại hoặc lưu nó.\nNhấp vào biểu tượng này để tải phiên bản mới.
+336	Thay đổi chưa lưu
+337	Chọn chương trình khác để mở tệp này ("Mở bằng" của Windows)
+338	Hãy lưu tệp này trước: tệp chưa có trên máy tính của bạn
+339	Hiện tệp này trong File Explorer
+340	Ứng dụng không biết tệp này nằm trong thư mục nào
+341	Đổi tên tệp này trên ổ đĩa
+342	Đổi tên mà tệp mới này sẽ được lưu
+343	Đọc lại tệp từ ổ đĩa (lấy các thay đổi từ chương trình khác)
+344	Hãy chuyển sang tab này trước
+346	Tệp này chưa được lưu trên máy tính của bạn nên không có gì để tải lại.
+347	Tên tệp mới
+350	Đặt lại cài đặt hiển thị
+351	được kéo vào
+355	Không có tệp gần đây
+356	Xóa danh sách tệp gần đây
+357	Đã xóa danh sách tệp gần đây.
+358	Không thể mở tệp đó.
+359	Tệp văn bản
+360	Không thể đọc tệp đó.
+362	Bật
+363	Bước cỡ chữ cho A− / A+
+364	1 (mặc định)
+365	Vị trí nhảy cuộn (tính từ cạnh trái)
+366	Nơi màn hình đặt đường của một cột khi tự cuộn cho bạn: khi gõ hoặc ngắt bằng bàn phím bắt đầu cột mới, khi hoàn tác hoặc làm lại đưa con trỏ ra ngoài màn hình, và khi mở tệp mới.\n0% = cạnh trái, 50% = giữa màn hình. Cài đặt toàn ứng dụng.
+367	Độ mờ của thanh điều khiển và thanh cuộn
+368	Tạo, sửa và chọn tiêu đề của bạn
+372	Ẩn thay thế
+373	Hãy mở một tệp trước.
+374	Mở bằng
+375	Chương {n}
+376	Phần {n}

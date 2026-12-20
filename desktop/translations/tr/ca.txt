@@ -1,0 +1,354 @@
+0	Desfés el canvi de visualització
+1	Refés el canvi de visualització
+2	Obre fitxers
+3	Fitxer nou, obre un fitxer o fitxers recents
+4	Menú de pestanya nova
+5	Obre un fitxer TXT
+6	Obre un fitxer TXT
+7	Comença un fitxer de text nou i buit
+8	Nou
+9	Desa (Ctrl+S)\nClic dret: Desa com a…
+10	Desa
+11	Desa com a… (Ctrl+Shift+S)
+12	Desa com a
+13	Cerca… (Ctrl+F)
+14	Cerca
+15	Substitueix… (Ctrl+Shift+F)
+16	Substitueix
+17	Ves a la línia… (Ctrl+G)
+18	Ves a la línia
+19	No hi ha cap fitxer carregat
+20	Amplada màx. de columna
+21	Lletra
+22	Espai
+23	Activa o desactiva l'ajust de línia a totes les columnes (el botó ↩ de cada columna té prioritat)
+24	Ajust de línia
+25	global
+26	No
+27	Redueix la mida de la lletra (clic dret per canviar el pas)
+28	Augmenta la mida de la lletra (clic dret per canviar el pas)
+29	Tipus de lletra
+30	Cerca encapçalaments al text i afegeix un salt de columna a cadascun (tria quins tipus d'encapçalament)
+31	Salt automàtic…
+32	Amaga els números de columna, els separadors, els botons i les línies de salt, la barra de desplaçament i la barra d'informació inferior (Ctrl+Tab)
+33	Vista neta: No
+38	Configuració de tota l'aplicació
+39	Llegeix a través de columnes
+40	Obre un fitxer de text pla amb el botó + de dalt (o Ctrl+O), o arrossega'n un a la finestra. El text baixa per cada columna i continua a la següent. Totes les columnes comparteixen una amplada, fixada pel text més ample, fins a l'amplada màxima que hagis triat. Una columna que redimensionis manté la seva pròpia amplada.
+41	La visualització no canvia mai el fitxer.
+42	Els canvis de text (escriure, retallar, enganxar, afegir un encapçalament) són l'únic que Desa escriu al fitxer, i tenen el seu propi desfer: Ctrl+Z / Ctrl+Y. Els canvis de visualització (amplades de columna, salts de columna, ajust de línia, tipus de lletra, mida de la lletra, espai) només canvien com es mostra el fitxer. Tenen un desfer a part, Ctrl+Shift+Z / Ctrl+Shift+Y, no es desen mai al fitxer i es recorden per a cada fitxer només a les dades pròpies de l'aplicació en aquest ordinador.
+43	Fes clic a qualsevol lloc del text per editar aquella columna; després fes clic en un altre lloc o prem Esc per acabar. Fes clic dret en un punt per començar-hi una columna nova. Desa amb el botó Desa o Ctrl+S.
+44	Arrossega la vora dreta de qualsevol columna per redimensionar-la. Fes clic dret a la vora d'una columna per restaurar l'amplada automàtica o eliminar un salt de columna. Una vora gruixuda marca una columna que has redimensionat; una vora discontínua marca un salt de columna. Activa o desactiva l'ajust de línia a la barra d'eines. Pessiga el ratolí tàctil o mantén premut Ctrl i desplaça per canviar la mida de la lletra. Fes servir la barra de desplaçament horitzontal, Maj + roda del ratolí o les tecles de fletxa esquerra i dreta per moure't entre columnes.
+45	Columnes de text desplaçables
+46	A punt
+47	Clic: restableix aquesta columna a l'amplada automàtica\nMantén premut: restableix totes les columnes a l'amplada automàtica
+48	Restableix l'amplada de la columna
+49	Clic: elimina el salt de columna d'aquesta línia\nMantén premut: elimina tots els salts de columna
+50	Elimina el salt de columna
+51	Desa com a…
+52	Torna a obrir els fitxers de l'última sessió
+53	Fitxer nou
+54	Obre un fitxer…
+55	Fitxers recents
+56	Obre amb una altra aplicació…
+57	Canvia el nom…
+58	Obre la carpeta que el conté
+59	Torna a carregar el fitxer des del disc
+60	Afegeix un salt de columna a cada encapçalament, amb els tipus d'encapçalament predeterminats (sense diàleg)
+61	Salt automàtic
+62	Restableix tota la configuració de visualització d'aquest fitxer
+63	Quant a
+64	Tanca (Esc)
+65	Tanca
+66	Versió
+67	Llegeix i edita fitxers de text pla disposats en columnes, com les pàgines d'un llibre: el text baixa per una columna i continua a la següent, i et desplaces de costat. Pots definir amplades de columna, l'ajust de línia per fitxer o per columna, començar columnes noves on vulguis (o a cada encapçalament) i afegir els teus propis encapçalaments.
+68	Tot passa al teu ordinador. L'aplicació funciona sense connexió i els teus fitxers no es pugen mai.
+69	© 2026 Column TXT Viewer & Editor.
+70	Dreceres
+71	Només les pròpies d'aquesta aplicació. Les habituals (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C, etc.) funcionen com esperes.
+72	Columnes i encapçalaments (mentre edites una columna)
+73	Comença una columna nova al cursor
+74	Comença una columna nova a l'inici de la línia
+75	Afegeix el teu encapçalament sota aquesta línia
+76	Comença una columna nova i afegeix el teu encapçalament
+77	Acaba d'editar la columna
+78	Visualització
+79	Desfés / refés un canvi de visualització (amplades, ajust, salts, mides), a part del desfer del text
+80	Vista neta sí / no
+81	Ratolí
+82	Clic dret al text
+83	Salts de columna, Afegeix un encapçalament, Menú d'encapçalaments
+84	Clic dret a una línia de columna
+85	Restableix l'amplada, elimina un salt
+86	Arrossega una línia de columna
+87	Redimensiona la columna
+88	Mantén premut un botó o un element de menú
+89	La seva acció «Mantén premut» (es mostra a l'indicador)
+90	Clic dret a una pestanya
+91	Obre amb, canvia el nom, carpeta, torna a carregar, salt automàtic, restableix la visualització
+92	Clic dret a la barra de control
+93	Opacitat de la barra i de la barra de desplaçament
+94	Clic dret a A− / A+
+95	Pas de la mida de la lletra
+96	Vols desar els canvis?
+97	No desis
+98	Cancel·la
+99	Afegeix un encapçalament
+100	Cancel·la: tanca i desfà els canvis (Esc)
+101	Tria un dels teus encapçalaments. «Afegeix un encapçalament» al menú del clic dret l'afegirà llavors directament sota aquella línia (mantén-lo premut per començar també una columna nova a l'encapçalament). Torna aquí quan vulguis amb «Menú d'encapçalaments…» al menú del clic dret.
+102	Crea un encapçalament
+103	Comença des de:
+104	Amplada completa:
+105	Llargada de les sèries {fill}
+106	Configuració d'emplenament:
+107	Amplada de columna
+108	Defineix el nombre
+109	Caràcters a cada sèrie {fill}
+110	Caràcters a cada sèrie d'emplenament
+111	caràcters cadascuna
+112	Número del següent encapçalament {n} en aquest fitxer:
+113	auto
+114	Deixa-ho buit per continuar comptant des de l'encapçalament de sobre. Els encapçalaments posteriors continuaran a partir d'aquí.
+115	Text de l'encapçalament
+116	Escriu l'encapçalament o comença des d'un dels de dalt. {n} es converteix en el número de l'encapçalament; {fill:=} repeteix = fins a l'amplada de la columna actual, {fill:=:10} en fa 10.
+117	Afegeix a la llista →
+118	Els teus encapçalaments
+119	Conserva els canvis i tanca
+120	Desa i tanca
+121	Afegeix l'encapçalament triat sota la línia (passa a ser l'encapçalament que afegeix «Afegeix un encapçalament»)
+122	Afegeix
+123	Afegeix salts de columna als encapçalaments
+124	Marca els tipus de línia que compten com a encapçalaments. Cadascun comença una columna nova.
+125	Selecciona-ho tot
+126	Defineix un tipus d'encapçalament nou
+127	Nom
+128	Nom (opcional)
+129	Com coincideix
+130	La línia comença amb
+131	La línia conté
+132	La línia sencera és
+133	Expressió regular
+134	Text o patró
+135	p. ex. Episodi, ***, Dia
+136	Distingeix majúscules i minúscules
+137	Afegeix el tipus
+138	Elimina primer els salts de columna existents d'aquest fitxer
+139	Afegeix salts
+140	Mostra la substitució (Ctrl+Shift+F)
+141	Mostra la substitució
+142	Coincidència anterior (Shift+Enter)
+143	Coincidència anterior
+144	Coincidència següent (Enter)
+145	Coincidència següent
+146	Substitueix per
+147	Substitueix aquesta coincidència (Enter)
+148	Substitueix totes les coincidències (Ctrl+Alt+Enter)
+149	Substitueix-ho tot
+150	Salt de columna a l'inici de la línia
+151	Salt de columna aquí
+152	Crea, edita i tria els teus encapçalaments, i defineix el següent número {n}
+153	Menú d'encapçalaments…
+154	Retalla
+155	Copia
+156	Enganxa
+157	Desfés
+158	Refés
+159	Selecciona-ho tot
+160	one={n} caràcter|other={n} caràcters
+161	one={n} columna|other={n} columnes
+162	one={n} salt de columna|other={n} salts de columna
+163	one=Afegeix {n} salt de columna|other=Afegeix {n} salts de columna
+164	one=Elimina {n} salt de columna|other=Elimina {n} salts de columna
+165	one={n} caràcter seleccionat|other={n} caràcters seleccionats
+166	one=S'ha afegit {n} salt de columna als encapçalaments (s'han eliminat els salts antics)|other=S'han afegit {n} salts de columna als encapçalaments (s'han eliminat els salts antics)
+167	one=S'ha afegit {n} salt de columna als encapçalaments|other=S'han afegit {n} salts de columna als encapçalaments
+168	one={n} trobat|other={n} trobats
+169	one=S'afegirà {n} salt de columna, que substituirà els existents.|other=S'afegiran {n} salts de columna, que substituiran els existents.
+170	one=S'afegirà {n} salt de columna.|other=S'afegiran {n} salts de columna.
+171	one=No hi ha encapçalaments seleccionats; s'eliminarà {n} salt existent.|other=No hi ha encapçalaments seleccionats; s'eliminaran {n} salts existents.
+172	one=S'ha retallat {n} caràcter|other=S'han retallat {n} caràcters
+173	one=S'ha copiat {n} caràcter|other=S'han copiat {n} caràcters
+174	one=S'ha enganxat {n} caràcter|other=S'han enganxat {n} caràcters
+175	one=S'ha tornat a obrir {n} fitxer de l'última sessió.|other=S'han tornat a obrir {n} fitxers de l'última sessió.
+176	one=S'ha substituït {n} coincidència (Ctrl+Z ho desfà)|other=S'han substituït {n} coincidències (Ctrl+Z ho desfà)
+177	Arrossega per redimensionar aquesta columna
+178	Redimensiona la columna {col}
+179	Clic: restableix aquesta columna a l'amplada automàtica\nMantén premut: restableix totes les columnes
+180	Restableix la columna {col} a l'amplada automàtica
+181	L'ajust de línia està activat en aquesta columna (fes clic per desactivar-lo)\nMantén premut: totes les columnes tornen a seguir l'ajust de línia de la barra d'eines
+182	L'ajust de línia està desactivat en aquesta columna (fes clic per activar-lo)\nMantén premut: totes les columnes tornen a seguir l'ajust de línia de la barra d'eines
+183	Commuta l'ajust de línia de la columna {col}
+184	Ajust de línia restablert a totes les columnes (sí)
+185	Ajust de línia restablert a totes les columnes (no)
+186	Clic: elimina aquest salt de columna\nMantén premut: elimina tots els salts de columna
+187	Elimina el salt de columna abans de la columna {col}
+188	La columna {col} està amagada perquè només té línies buides
+189	Les columnes {cols} estan amagades perquè només tenen línies buides
+190	Arrossega per redimensionar aquesta columna.\nClic dret per a opcions.
+191	Punter: línia {line}
+192	Cursor: línia {line}, col. {col}
+193	({n} buides amagades)
+194	canvis sense desar
+195	Mida de la lletra
+196	Espai entre columnes
+197	Amplada màx. de columna
+198	Ajust de línia de la columna
+199	Mou els salts de columna
+200	Només canvis de visualització (mida, tipus de lletra, espai, amplades, ajust de línia, salts de columna).\nLes edicions de text fan servir Ctrl+Z / Ctrl+Y.
+201	Desfés el canvi de visualització: {what}
+202	Desfés el canvi de visualització (no hi ha res a desfer)
+203	Refés el canvi de visualització: {what}
+204	Refés el canvi de visualització (no hi ha res a refer)
+205	Edita la columna {col}
+206	S'està editant la columna {col}
+207	fes clic fora o prem Esc per acabar · Ctrl+Enter fa un salt de columna aquí · Ctrl+Shift+Enter el fa a l'inici de la línia · Alt+Enter afegeix un encapçalament sota aquesta línia · Ctrl+Alt+Enter: salt aquí i afegeix un encapçalament
+208	Ves a la línia (1–{max})
+209	Ctrl+C copia · Ctrl+X retalla · Supr elimina · escriu per substituir
+210	el botó ↶ de la barra de títol ho desfà
+211	Primera coincidència: {text}
+212	No hi ha línies d'aquest tipus en aquest fitxer
+213	Els teus tipus d'encapçalament
+214	(distingeix majúscules i minúscules)
+215	(no vàlid)
+216	No hi ha salts nous amb aquests tipus d'encapçalament.
+217	Encapçalament
+218	Ctrl+Z ho desfà
+219	ENCAPÇALAMENT
+220	Capítol
+221	Part
+222	Encara no hi ha encapçalaments: afegeix-ne un a la llista.
+223	Cada sèrie {fill} té {count} caràcters, sigui quina sigui l'amplada de la columna. S'escriu {fill:-:{count}}.
+224	Només s'ajusta a l'amplada de la columna on l'afegeixes, mesurada en afegir-lo. No canvia de mida després.
+225	«Afegeix un encapçalament» ara afegeix: {header}
+226	No s'ha pogut desar: {error}
+227	S'ha baixat en lloc de desar-se al lloc perquè {reason}.
+228	{name} té canvis sense desar. Vols desar-los abans de tancar?
+229	Aquest fitxer té canvis sense desar. Vols desar-los abans de tancar?
+230	Tanca {name}
+231	Aquest fitxer s'ha mogut, s'ha canviat de nom o s'ha suprimit fora de l'aplicació.\nFes servir Desa com a per conservar el text que es mostra aquí.
+232	{name} té canvis sense desar. L'altra aplicació obrirà l'última versió desada. Vols continuar?
+233	S'està cercant {name} a l'ordinador…
+234	Tria una aplicació per obrir {name}.
+235	No s'ha pogut mostrar Obre amb: {error}
+236	Vols tornar a carregar {name} des del disc? Els canvis sense desar se substituiran (Ctrl+Z els recupera).
+237	No s'ha pogut tornar a carregar {name}: {error}
+238	{name} ja està actualitzat
+239	S'ha tornat a carregar {name} des del disc
+240	«{name}» no es pot fer servir com a nom de fitxer (no pot ser buit ni contenir \ / : * ? " < > |).
+241	No s'ha pogut canviar el nom de {name}: {error}
+242	S'ha canviat el nom de {old} a {name}
+243	No s'ha pogut obrir la carpeta: {error}
+244	aquest fitxer
+245	No s'ha pogut obrir {name}: {error}
+246	Torna a obrir els fitxers de l'última sessió ({n})
+247	S'han tornat a obrir {ok} de {total} fitxers; {failed} no s'han pogut obrir.
+248	no trobat
+249	Elimina dels fitxers recents
+250	Elimina {name} dels fitxers recents
+251	No s'ha pogut obrir aquest fitxer: {error}
+252	No s'ha pogut llegir {name}.
+253	Mida de la lletra {size}px
+254	Pas de la mida de la lletra: {size}px
+255	Amplada màx. de columna: {px} px ({pct}%)\nL'amplada més gran que pot tenir una columna. Les columnes que has redimensionat mantenen la seva amplada.\nArrossega per canviar-la.
+256	Mida de la lletra: {px} px\nArrossega per canviar-la. També funciona Ctrl+roda o pessigar el ratolí tàctil; clic dret a A− / A+ per triar el pas.
+257	Espai entre columnes: {px} px\nArrossega per canviar-lo.
+258	Idioma
+259	Automàtic (idioma de l'ordinador)
+260	No s'ha pogut obrir el fitxer: {error}
+261	{i} de {total}
+262	Cap resultat
+263	S'ha substituït 1 coincidència
+264	Estat de l'amplada: redimensionada per tu
+265	Estat de l'amplada: amplada automàtica compartida
+266	Estat de l'amplada: la mateixa amplada que la columna de la qual continua
+267	Estat del salt: un salt de columna comença la columna següent
+268	Estat del salt: sense salt
+269	ajust de línia sí
+270	ajust de línia no
+271	Ajust de línia sí
+272	Ajust de línia no
+273	No hi ha cap canvi de visualització per desfer
+274	No hi ha cap canvi de visualització per refer
+275	No hi ha res a desfer
+276	No hi ha res a refer
+277	S'ha afegit un encapçalament i s'hi ha començat una columna nova
+278	S'ha afegit un encapçalament
+279	Desat
+280	S'ha desat {name}
+281	S'ha baixat {name}
+282	La configuració de visualització de {name} s'ha restablert als valors predeterminats i s'han eliminat els salts de columna
+283	La configuració de visualització de {name} s'ha restablert als valors predeterminats
+284	Vista neta: Sí
+285	Totes les columnes s'han restablert a l'amplada automàtica
+286	Ves-hi
+287	Aquesta columna és buida: escriu-hi alguna cosa abans de començar una columna nova.
+288	Aquest és l'inici del text: una columna nova no pot començar abans.
+289	Aquesta línia ja comença la seva columna: no hi ha res a sobre a la columna per separar.
+290	Només hi ha espai buit sobre aquest punt de la columna: un salt aquí deixaria una columna buida.
+291	Un salt de columna no pot anar al principi ni al final del text.
+292	Afegeix un salt de columna
+293	Línies subratllades amb === o ---
+294	Línies que comencen amb Capítol, Part, Secció, Llibre, Acte, Escena, Pròleg i paraules similars
+295	Encapçalaments numerats, com ara «1. Introducció» o «IV. El final»
+296	Línies curtes TOT EN MAJÚSCULES
+297	Línies curtes com a títols, soles entre línies buides
+298	Línies buides (una columna comença al primer text després de cada línia buida)
+299	No s'han trobat encapçalaments on fer salts.
+300	Obre primer un fitxer i després cerca-hi encapçalaments.
+301	Comença amb
+302	Conté
+303	No en seleccionis cap
+304	Desa el tipus
+305	Escriu el text o el patró que té una línia d'encapçalament.
+306	Aquesta expressió regular no és vàlida.
+307	p. ex. ^Dia \d+$
+308	Elimina tots els salts de columna
+309	S'han eliminat tots els salts de columna
+310	Comença el teu encapçalament a partir d'aquest. Les línies s'ajusten a l'amplada actual de la columna on l'afegeixes i mantenen aquesta llargada després.
+311	Comença el teu encapçalament a partir d'aquest
+312	Afegeix un encapçalament
+313	Escriu primer l'encapçalament (o comença des d'un dels tipus de dalt).
+314	Desa els canvis
+315	Menú d'encapçalaments
+316	Crea primer un encapçalament i després tria'l.
+317	Fes clic dret en una línia de text per triar on comença la columna nova
+318	Fes clic dret en una línia de text per triar on va l'encapçalament
+319	Clic: tria o crea l'encapçalament que vols afegir (encara no tens cap encapçalament predeterminat)
+320	Clic: afegeix l'encapçalament triat sota aquesta línia\nMantén premut: comença una columna nova i hi afegeix l'encapçalament\nCanvia l'encapçalament amb Menú d'encapçalaments… a sota\nMentre escrius: Alt+Enter l'afegeix sota la línia del cursor, Ctrl+Alt+Enter també hi comença una columna nova
+321	El porta-retalls no està disponible aquí; fes servir Ctrl+C.
+322	El navegador no ha permès llegir el porta-retalls. Fes clic al text i prem Ctrl+V.
+323	El porta-retalls no té text per enganxar.
+332	Fitxer de text
+334	Aquest fitxer s'ha canviat fora de l'aplicació des que el vas obrir, tornar a carregar o desar.\nFes clic a la icona per carregar la versió nova (els canvis sense desar se substituirien).
+335	Aquest fitxer s'ha canviat fora de l'aplicació des que el vas obrir, tornar a carregar o desar.\nFes clic a la icona per carregar la versió nova.
+336	Canvis sense desar
+337	Tria un altre programa per obrir aquest fitxer («Obre amb» del Windows)
+338	Desa primer aquest fitxer: encara no és al teu ordinador
+339	Mostra aquest fitxer a l'Explorador de fitxers
+340	L'aplicació no sap a quina carpeta és aquest fitxer
+341	Canvia el nom d'aquest fitxer al disc
+342	Canvia el nom amb què es desarà aquest fitxer nou
+343	Torna a llegir el fitxer des del disc (agafa els canvis fets en altres programes)
+344	Canvia primer a aquesta pestanya
+346	Aquest fitxer encara no està desat a l'ordinador, així que no hi ha res a tornar a carregar.
+347	Nom de fitxer nou
+350	Restableix la configuració de visualització
+351	arrossegat
+355	No hi ha fitxers recents
+356	Esborra els fitxers recents
+357	S'han esborrat els fitxers recents.
+358	No s'ha pogut obrir aquest fitxer.
+359	Fitxers de text
+360	No s'ha pogut llegir aquest fitxer.
+362	Sí
+363	Pas de la mida de la lletra per a A− / A+
+364	1 (predeterminat)
+365	Posició del salt de desplaçament (des de la vora esquerra)
+366	On col·loca la vista la línia d'una columna quan es desplaça per tu: quan escriure o un salt amb el teclat comença una columna nova, quan desfer o refer mou el cursor fora de la pantalla i quan s'obre un fitxer nou.\n0% = la vora esquerra, 50% = el centre de la pantalla. Configuració de tota l'aplicació.
+367	Opacitat de la barra de control i de la barra de desplaçament
+368	Crea, edita i tria els teus encapçalaments
+372	Amaga la substitució
+373	Obre primer un fitxer.
+374	Obre amb
+375	Capítol {n}
+376	Part {n}

@@ -1,0 +1,354 @@
+0	Urungkan perubahan tampilan
+1	Ulangi perubahan tampilan
+2	Buka file
+3	File baru, buka file, atau file terbaru
+4	Menu tab baru
+5	Buka file TXT
+6	Buka file TXT
+7	Mulai file teks baru yang kosong
+8	Baru
+9	Simpan (Ctrl+S)\nKlik kanan: Simpan sebagai…
+10	Simpan
+11	Simpan sebagai… (Ctrl+Shift+S)
+12	Simpan sebagai
+13	Cari… (Ctrl+F)
+14	Cari
+15	Ganti… (Ctrl+Shift+F)
+16	Ganti
+17	Buka baris… (Ctrl+G)
+18	Buka baris
+19	Tidak ada file yang dimuat
+20	Lebar Kolom Maks
+21	Ukuran
+22	Jarak
+23	Aktifkan atau nonaktifkan bungkus kata untuk semua kolom (tombol ↩ milik tiap kolom lebih diutamakan)
+24	Bungkus kata
+25	global
+26	Mati
+27	Perkecil ukuran font (klik kanan untuk mengubah langkahnya)
+28	Perbesar ukuran font (klik kanan untuk mengubah langkahnya)
+29	Jenis huruf
+30	Pindai teks untuk mencari judul dan tambahkan pemisah kolom di setiap judul (pilih jenis judulnya)
+31	Pemisah otomatis…
+32	Sembunyikan nomor kolom, pembatas, tombol dan garis pemisah, bilah gulir, serta bilah info bawah (Ctrl+Tab)
+33	Tampilan bersih: Mati
+38	Pengaturan Seluruh Aplikasi
+39	Baca melintasi kolom
+40	Buka file teks biasa dengan tombol + di atas (atau Ctrl+O), atau seret file ke jendela. Teks mengalir ke bawah di setiap kolom, lalu berlanjut ke kolom berikutnya. Semua kolom berbagi satu lebar, ditentukan oleh teks terlebar, hingga lebar maksimum pilihan Anda. Kolom yang Anda ubah ukurannya mempertahankan lebarnya sendiri.
+41	Tampilan Anda tidak pernah mengubah file Anda.
+42	Perubahan teks (mengetik, memotong, menempel, menambahkan judul) adalah satu-satunya yang ditulis Simpan ke file, dan memiliki urungkan sendiri: Ctrl+Z / Ctrl+Y. Perubahan tampilan (lebar kolom, pemisah kolom, bungkus kata, jenis huruf, ukuran font, jarak) hanya mengubah cara file ditampilkan. Perubahan ini punya urungkan terpisah, Ctrl+Shift+Z / Ctrl+Shift+Y, tidak pernah disimpan ke file, dan diingat untuk setiap file hanya di data aplikasi sendiri di komputer ini.
+43	Klik di mana saja dalam teks untuk mengedit kolom itu, lalu klik di tempat lain atau tekan Esc untuk selesai. Klik kanan pada suatu titik untuk memulai kolom baru di sana. Simpan dengan tombol Simpan atau Ctrl+S.
+44	Seret tepi kanan kolom mana pun untuk mengubah ukurannya. Klik kanan tepi kolom untuk mengembalikan lebar otomatis atau menghapus pemisah kolom. Tepi tebal menandai kolom yang Anda ubah ukurannya; tepi putus-putus menandai pemisah kolom. Aktifkan atau nonaktifkan bungkus kata di bilah alat. Cubit touchpad atau tahan Ctrl dan gulir untuk mengubah ukuran font. Gunakan bilah gulir horizontal, Shift + roda mouse, atau tombol panah kiri dan kanan untuk berpindah antar kolom.
+45	Kolom teks yang dapat digulir
+46	Siap
+47	Klik: atur ulang kolom ini ke lebar otomatis\nTahan: atur ulang semua kolom ke lebar otomatis
+48	Atur ulang lebar kolom
+49	Klik: hapus pemisah kolom di baris ini\nTahan: hapus semua pemisah kolom
+50	Hapus pemisah kolom
+51	Simpan sebagai…
+52	Buka kembali file dari sesi terakhir
+53	File baru
+54	Buka file…
+55	File terbaru
+56	Buka dengan aplikasi lain…
+57	Ganti nama…
+58	Buka folder berisi file
+59	Muat ulang file dari disk
+60	Tambahkan pemisah kolom di setiap judul, menggunakan jenis judul bawaan (tanpa dialog)
+61	Pemisah otomatis
+62	Atur ulang semua pengaturan tampilan untuk file ini
+63	Tentang
+64	Tutup (Esc)
+65	Tutup
+66	Versi
+67	Membaca dan mengedit file teks biasa yang ditata dalam kolom, seperti halaman buku: teks mengalir ke bawah di satu kolom lalu ke kolom berikutnya, dan Anda menggulir ke samping. Anda dapat mengatur lebar kolom, bungkus kata per file atau per kolom, memulai kolom baru di mana saja (atau di setiap judul), dan menambahkan judul Anda sendiri.
+68	Semuanya terjadi di komputer Anda. Aplikasi bekerja secara offline dan file Anda tidak pernah diunggah.
+69	© 2026 Column TXT Viewer & Editor.
+70	Pintasan
+71	Hanya yang khusus untuk aplikasi ini. Pintasan biasa (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C, dan seterusnya) bekerja seperti yang Anda harapkan.
+72	Kolom dan judul (saat mengedit kolom)
+73	Mulai kolom baru di kursor
+74	Mulai kolom baru di awal baris
+75	Tambahkan judul Anda di bawah baris ini
+76	Mulai kolom baru dan tambahkan judul Anda
+77	Selesai mengedit kolom
+78	Tampilan
+79	Urungkan / ulangi perubahan tampilan (lebar, bungkus, pemisah, ukuran), terpisah dari urungkan teks
+80	Tampilan bersih aktif / mati
+81	Mouse
+82	Klik kanan teks
+83	Pemisah kolom, Tambah judul, Menu judul
+84	Klik kanan garis kolom
+85	Atur ulang lebar, hapus pemisah
+86	Seret garis kolom
+87	Ubah ukuran kolom
+88	Tahan tombol atau item menu
+89	Tindakan "Tahan"-nya (ditampilkan di tooltip)
+90	Klik kanan tab
+91	Buka dengan, ganti nama, folder, muat ulang, pemisah otomatis, atur ulang tampilan
+92	Klik kanan bilah kontrol
+93	Opasitas bilah dan bilah gulir
+94	Klik kanan A− / A+
+95	Langkah ukuran font
+96	Simpan perubahan?
+97	Jangan simpan
+98	Batal
+99	Tambah judul
+100	Batal: tutup dan urungkan perubahan (Esc)
+101	Pilih salah satu judul Anda. "Tambah judul" di menu klik kanan lalu langsung menambahkannya di bawah baris itu (tahan untuk juga memulai kolom baru di judul tersebut). Kembali ke sini kapan saja dengan "Menu judul…" di menu klik kanan.
+102	Buat judul
+103	Mulai dari:
+104	Lebar penuh:
+105	Panjang rangkaian {fill}
+106	Pengaturan isian:
+107	Lebar kolom
+108	Atur jumlah
+109	Karakter di setiap rangkaian {fill}
+110	Karakter di setiap rangkaian isian
+111	karakter masing-masing
+112	Nomor untuk judul {n} berikutnya di file ini:
+113	otomatis
+114	Biarkan kosong untuk melanjutkan hitungan dari judul di atas. Judul berikutnya melanjutkan hitungan dari sini.
+115	Teks judul
+116	Ketik judul, atau mulai dari salah satu di atas. {n} menjadi nomor judul; {fill:=} mengulang = sampai lebar kolom saat ini, {fill:=:10} membuat 10 buah.
+117	Tambahkan ke daftar →
+118	Judul Anda
+119	Simpan perubahan Anda dan tutup
+120	Simpan & Tutup
+121	Tambahkan judul yang dipilih di bawah baris (menjadi judul yang ditambahkan oleh "Tambah judul")
+122	Tambah
+123	Tambahkan pemisah kolom di judul
+124	Centang jenis baris yang dihitung sebagai judul. Masing-masing memulai kolom baru.
+125	Pilih semua
+126	Tentukan jenis judul baru
+127	Nama
+128	Nama (opsional)
+129	Cara mencocokkan
+130	Baris diawali dengan
+131	Baris berisi
+132	Seluruh baris adalah
+133	Ekspresi reguler
+134	Teks atau pola
+135	mis. Episode, ***, Hari
+136	Cocokkan huruf besar/kecil
+137	Tambah jenis
+138	Hapus dulu pemisah kolom yang ada di file ini
+139	Tambah pemisah
+140	Tampilkan ganti (Ctrl+Shift+F)
+141	Tampilkan ganti
+142	Kecocokan sebelumnya (Shift+Enter)
+143	Kecocokan sebelumnya
+144	Kecocokan berikutnya (Enter)
+145	Kecocokan berikutnya
+146	Ganti dengan
+147	Ganti kecocokan ini (Enter)
+148	Ganti semua kecocokan (Ctrl+Alt+Enter)
+149	Ganti semua
+150	Pisahkan kolom di awal baris
+151	Pisahkan kolom di sini
+152	Buat, edit, dan pilih judul Anda, dan atur nomor {n} berikutnya
+153	Menu judul…
+154	Potong
+155	Salin
+156	Tempel
+157	Urungkan
+158	Ulangi
+159	Pilih Semua
+160	other={n} karakter
+161	other={n} kolom
+162	other={n} pemisah kolom
+163	other=Tambah {n} pemisah kolom
+164	other=Hapus {n} pemisah kolom
+165	other={n} karakter dipilih
+166	other=Menambahkan {n} pemisah kolom di judul (pemisah lama dihapus)
+167	other=Menambahkan {n} pemisah kolom di judul
+168	other={n} ditemukan
+169	other={n} pemisah kolom akan ditambahkan, menggantikan yang ada.
+170	other={n} pemisah kolom akan ditambahkan.
+171	other=Tidak ada judul dipilih; {n} pemisah yang ada akan dihapus.
+172	other=Memotong {n} karakter
+173	other=Menyalin {n} karakter
+174	other=Menempel {n} karakter
+175	other=Membuka kembali {n} file dari sesi terakhir.
+176	other=Mengganti {n} kecocokan (Ctrl+Z mengurungkan)
+177	Seret untuk mengubah ukuran kolom ini
+178	Ubah ukuran kolom {col}
+179	Klik: atur ulang kolom ini ke lebar otomatis\nTahan: atur ulang semua kolom
+180	Atur ulang kolom {col} ke lebar otomatis
+181	Bungkus kata aktif untuk kolom ini (klik untuk menonaktifkan)\nTahan: semua kolom kembali mengikuti pengaturan Bungkus kata di bilah alat
+182	Bungkus kata mati untuk kolom ini (klik untuk mengaktifkan)\nTahan: semua kolom kembali mengikuti pengaturan Bungkus kata di bilah alat
+183	Alihkan bungkus kata untuk kolom {col}
+184	Bungkus kata diatur ulang untuk semua kolom (aktif)
+185	Bungkus kata diatur ulang untuk semua kolom (mati)
+186	Klik: hapus pemisah kolom ini\nTahan: hapus semua pemisah kolom
+187	Hapus pemisah kolom sebelum kolom {col}
+188	Kolom {col} disembunyikan karena hanya berisi baris kosong
+189	Kolom {cols} disembunyikan karena hanya berisi baris kosong
+190	Seret untuk mengubah ukuran kolom ini.\nKlik kanan untuk opsi.
+191	Penunjuk: baris {line}
+192	Kursor: baris {line}, kol {col}
+193	({n} kosong disembunyikan)
+194	perubahan belum disimpan
+195	Ukuran font
+196	Jarak kolom
+197	Lebar kolom maks
+198	Bungkus kata kolom
+199	Pindahkan pemisah kolom
+200	Hanya perubahan tampilan (ukuran font, jenis huruf, jarak, lebar, bungkus kata, pemisah kolom).\nEdit teks menggunakan Ctrl+Z / Ctrl+Y.
+201	Urungkan perubahan tampilan: {what}
+202	Urungkan perubahan tampilan (tidak ada yang bisa diurungkan)
+203	Ulangi perubahan tampilan: {what}
+204	Ulangi perubahan tampilan (tidak ada yang bisa diulangi)
+205	Edit kolom {col}
+206	Mengedit kolom {col}
+207	klik di luar atau tekan Esc untuk selesai · Ctrl+Enter memisahkan kolom di sini · Ctrl+Shift+Enter memisahkannya di awal baris · Alt+Enter menambahkan judul di bawah baris ini · Ctrl+Alt+Enter: pisahkan di sini dan tambah judul
+208	Buka baris (1–{max})
+209	Ctrl+C salin · Ctrl+X potong · Delete menghapus · ketik untuk mengganti
+210	tombol ↶ di bilah judul mengurungkan
+211	Kecocokan pertama: {text}
+212	Tidak ada baris jenis ini di file ini
+213	Jenis judul Anda
+214	(cocokkan huruf besar/kecil)
+215	(tidak valid)
+216	Tidak ada pemisah baru dengan jenis judul ini.
+217	Judul
+218	Ctrl+Z mengurungkan
+219	JUDUL
+220	Bab
+221	Bagian
+222	Belum ada judul: tambahkan satu ke daftar.
+223	Setiap rangkaian {fill} panjangnya {count} karakter, berapa pun lebar kolomnya. Ditulis sebagai {fill:-:{count}}.
+224	Hanya menyesuaikan lebar kolom tempat Anda menambahkannya, diukur saat Anda menambahkannya. Ukurannya tidak berubah nanti.
+225	"Tambah judul" sekarang menambahkan: {header}
+226	Tidak dapat menyimpan: {error}
+227	Diunduh alih-alih disimpan di tempat karena {reason}.
+228	{name} memiliki perubahan yang belum disimpan. Simpan sebelum menutup?
+229	File ini memiliki perubahan yang belum disimpan. Simpan sebelum menutup?
+230	Tutup {name}
+231	File ini dipindahkan, diganti namanya, atau dihapus di luar aplikasi.\nGunakan Simpan sebagai untuk menyimpan teks yang ditampilkan di sini.
+232	{name} memiliki perubahan yang belum disimpan. Aplikasi lain akan membuka versi terakhir yang disimpan. Lanjutkan?
+233	Mencari {name} di komputer Anda…
+234	Pilih aplikasi untuk membuka {name}.
+235	Tidak dapat menampilkan Buka dengan: {error}
+236	Muat ulang {name} dari disk? Perubahan yang belum disimpan akan diganti (Ctrl+Z mengembalikannya).
+237	Tidak dapat memuat ulang {name}: {error}
+238	{name} sudah terbaru
+239	{name} dimuat ulang dari disk
+240	"{name}" tidak dapat digunakan sebagai nama file (tidak boleh kosong atau berisi \ / : * ? " < > |).
+241	Tidak dapat mengganti nama {name}: {error}
+242	{old} diganti namanya menjadi {name}
+243	Tidak dapat membuka folder: {error}
+244	file ini
+245	Tidak dapat membuka {name}: {error}
+246	Buka kembali file dari sesi terakhir ({n})
+247	Membuka kembali {ok} dari {total} file; {failed} tidak dapat dibuka.
+248	tidak ditemukan
+249	Hapus dari file terbaru
+250	Hapus {name} dari file terbaru
+251	Tidak dapat membuka file itu: {error}
+252	Tidak dapat membaca {name}.
+253	Ukuran font {size}px
+254	Langkah ukuran font: {size}px
+255	Lebar Kolom Maks: {px} px ({pct}%)\nLebar terbesar yang bisa dimiliki kolom. Kolom yang Anda ubah ukurannya mempertahankan lebarnya sendiri.\nSeret untuk mengubah.
+256	Ukuran font: {px} px\nSeret untuk mengubah. Ctrl+roda atau cubit touchpad juga bisa; klik kanan A− / A+ untuk memilih ukuran langkah.
+257	Jarak antar kolom: {px} px\nSeret untuk mengubah.
+258	Bahasa
+259	Otomatis (bahasa komputer)
+260	Tidak dapat membuka file: {error}
+261	{i} dari {total}
+262	Tidak ada hasil
+263	Mengganti 1 kecocokan
+264	Status lebar: Diubah oleh Anda
+265	Status lebar: Lebar otomatis bersama
+266	Status lebar: Lebar sama dengan kolom asal lanjutannya
+267	Status pemisah: Pemisah kolom memulai kolom berikutnya
+268	Status pemisah: Tidak ada pemisah
+269	bungkus kata aktif
+270	bungkus kata mati
+271	Bungkus kata aktif
+272	Bungkus kata mati
+273	Tidak ada perubahan tampilan untuk diurungkan
+274	Tidak ada perubahan tampilan untuk diulangi
+275	Tidak ada yang bisa diurungkan
+276	Tidak ada yang bisa diulangi
+277	Menambahkan judul dan memulai kolom baru di sana
+278	Menambahkan judul
+279	Tersimpan
+280	{name} disimpan
+281	{name} diunduh
+282	Pengaturan tampilan {name} dikembalikan ke bawaan dan pemisah kolom dihapus
+283	Pengaturan tampilan {name} dikembalikan ke bawaan
+284	Tampilan bersih: Aktif
+285	Semua kolom diatur ulang ke lebar otomatis
+286	Buka
+287	Kolom ini kosong: ketik sesuatu di dalamnya sebelum memulai kolom baru.
+288	Ini adalah awal teks: kolom baru tidak bisa dimulai sebelumnya.
+289	Baris ini sudah memulai kolomnya: tidak ada apa pun di atasnya dalam kolom untuk dipisahkan.
+290	Hanya ada ruang kosong di atas titik ini dalam kolom: memisahkan di sini akan menyisakan kolom kosong.
+291	Pemisah kolom tidak boleh berada di awal atau akhir teks.
+292	Tambah pemisah kolom
+293	Baris yang digarisbawahi dengan === atau ---
+294	Baris yang diawali dengan Bab, Bagian, Seksi, Buku, Babak, Adegan, Prolog, dan kata serupa
+295	Judul bernomor, seperti "1. Pendahuluan" atau "IV. Akhir"
+296	Baris pendek HURUF KAPITAL SEMUA
+297	Baris pendek mirip judul yang berdiri sendiri di antara baris kosong
+298	Baris kosong (kolom dimulai pada teks pertama setelah setiap baris kosong)
+299	Tidak ditemukan judul untuk dipisahkan.
+300	Buka file dulu, lalu pindai judulnya.
+301	Diawali dengan
+302	Berisi
+303	Jangan pilih apa pun
+304	Simpan jenis
+305	Ketik teks atau pola yang dimiliki baris judul.
+306	Ekspresi reguler itu tidak valid.
+307	mis. ^Hari \d+$
+308	Hapus semua pemisah kolom
+309	Semua pemisah kolom dihapus
+310	Mulai judul Anda dari ini. Garisnya disesuaikan dengan lebar kolom saat ini tempat Anda menambahkannya, dan mempertahankan panjang itu setelahnya.
+311	Mulai judul Anda dari ini
+312	Tambah Judul
+313	Ketik judulnya dulu (atau mulai dari salah satu jenis di atas).
+314	Simpan perubahan
+315	Menu judul
+316	Buat judul dulu, lalu pilih.
+317	Klik kanan pada baris teks untuk memilih tempat kolom baru dimulai
+318	Klik kanan pada baris teks untuk memilih tempat judul diletakkan
+319	Klik: pilih atau buat judul yang akan ditambahkan (Anda belum punya judul bawaan)
+320	Klik: tambahkan judul pilihan Anda di bawah baris ini\nTahan: mulai kolom baru dan tambahkan judul di sana\nUbah judul dengan Menu judul… di bawah\nSaat mengetik: Alt+Enter menambahkannya di bawah baris kursor, Ctrl+Alt+Enter juga memulai kolom baru di sana
+321	Papan klip tidak tersedia di sini; gunakan Ctrl+C sebagai gantinya.
+322	Browser tidak mengizinkan membaca papan klip. Klik ke dalam teks dan tekan Ctrl+V sebagai gantinya.
+323	Papan klip tidak berisi teks untuk ditempel.
+332	File teks
+334	File ini diubah di luar aplikasi sejak Anda membuka, memuat ulang, atau menyimpannya.\nKlik ikon ini untuk memuat versi baru (perubahan yang belum disimpan akan diganti).
+335	File ini diubah di luar aplikasi sejak Anda membuka, memuat ulang, atau menyimpannya.\nKlik ikon ini untuk memuat versi baru.
+336	Perubahan belum disimpan
+337	Pilih program lain untuk membuka file ini (Windows "Buka dengan")
+338	Simpan file ini dulu: file belum ada di komputer Anda
+339	Tampilkan file ini di File Explorer
+340	Aplikasi tidak tahu file ini ada di folder mana
+341	Ganti nama file ini di disk
+342	Ubah nama yang akan dipakai untuk menyimpan file baru ini
+343	Baca ulang file dari disk (mengambil perubahan dari program lain)
+344	Beralih ke tab ini dulu
+346	File ini belum disimpan di komputer Anda, jadi tidak ada yang bisa dimuat ulang.
+347	Nama file baru
+350	Atur ulang pengaturan tampilan
+351	diseret masuk
+355	Tidak ada file terbaru
+356	Hapus daftar file terbaru
+357	Daftar file terbaru dihapus.
+358	Tidak dapat membuka file itu.
+359	File teks
+360	Tidak dapat membaca file itu.
+362	Aktif
+363	Langkah ukuran font untuk A− / A+
+364	1 (bawaan)
+365	Posisi lompatan gulir (dari tepi kiri)
+366	Tempat tampilan meletakkan garis kolom saat menggulir untuk Anda: saat mengetik atau pemisah dari keyboard memulai kolom baru, saat urungkan atau ulangi memindahkan kursor keluar layar, dan saat file baru dibuka.\n0% = tepi kiri, 50% = tengah layar. Pengaturan seluruh aplikasi.
+367	Opasitas bilah kontrol dan bilah gulir
+368	Buat, edit, dan pilih judul Anda
+372	Sembunyikan ganti
+373	Buka file dulu.
+374	Buka dengan
+375	Bab {n}
+376	Bagian {n}

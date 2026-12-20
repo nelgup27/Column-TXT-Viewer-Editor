@@ -24,6 +24,8 @@ Nothing is uploaded: files are read and written on your own computer.
   never saved into your file.
 - **Tabs** for several files, recent files, reopen last session, drag-and-drop, find,
   and go to line.
+- **In your language.** The interface follows your system language (45 languages, picked
+  automatically or chosen under App-Wide Settings → Language).
 - Dark theme, Consolas by default, and a clean view (Ctrl+Tab) that hides column numbers,
   dividers and the info bar.
 

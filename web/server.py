@@ -13,7 +13,7 @@ import sys
 import threading
 import urllib.parse
 
-VERSION = "2026.12.18-181"  # must match launch.ps1 and the app page
+VERSION = "2026.12.18-184"  # must match launch.ps1 and the app page
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8765
 ROOT = os.path.dirname(os.path.abspath(__file__))
 ORIGINS = {f"http://127.0.0.1:{PORT}", f"http://localhost:{PORT}"}

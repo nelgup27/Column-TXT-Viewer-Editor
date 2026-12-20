@@ -1,0 +1,352 @@
+0	Ansichtsänderung rückgängig machen
+1	Ansichtsänderung wiederholen
+2	Dateien öffnen
+3	Neue Datei, Datei öffnen oder zuletzt verwendete Dateien
+4	Menü für neuen Tab
+5	TXT-Datei öffnen
+6	TXT-Datei öffnen
+7	Neue, leere Textdatei beginnen
+8	Neu
+9	Speichern (Strg+S)\nRechtsklick: Speichern unter…
+10	Speichern
+11	Speichern unter… (Strg+Umschalt+S)
+12	Speichern unter
+13	Suchen… (Strg+F)
+14	Suchen
+15	Ersetzen… (Strg+Umschalt+F)
+16	Ersetzen
+17	Gehe zu Zeile… (Strg+G)
+18	Gehe zu Zeile
+19	Keine Datei geladen
+20	Max. Spaltenbreite
+21	Schrift
+22	Abstand
+23	Zeilenumbruch für alle Spalten ein- oder ausschalten (die eigene ↩-Taste einer Spalte hat Vorrang)
+24	Globaler
+25	Zeilenumbruch
+26	Aus
+27	Schrift verkleinern (Rechtsklick ändert die Schrittweite)
+28	Schrift vergrößern (Rechtsklick ändert die Schrittweite)
+29	Schriftart
+30	Text nach Überschriften durchsuchen und bei jeder einen Spaltenumbruch einfügen (Arten von Überschriften auswählen)
+31	Auto-Umbruch…
+32	Spaltennummern, Trennlinien, Schaltflächen und Umbruchlinien, die Bildlaufleiste und die untere Infoleiste ausblenden (Strg+Tab)
+33	Klare Ansicht: Aus
+38	App-weite Einstellungen
+39	Über Spalten hinweg lesen
+40	Öffne eine Textdatei mit der Schaltfläche + oben (oder Strg+O) oder ziehe sie ins Fenster. Der Text fließt jede Spalte hinunter und geht in der nächsten weiter. Alle Spalten teilen sich eine Breite, die sich nach dem breitesten Text richtet, bis zur gewählten maximalen Breite. Eine Spalte, deren Größe du änderst, behält ihre eigene Breite.
+41	Deine Ansicht ändert nie deine Datei.
+42	Textänderungen (Tippen, Ausschneiden, Einfügen, Hinzufügen einer Überschrift) sind das Einzige, was Speichern in die Datei schreibt, und sie haben ihr eigenes Rückgängig: Strg+Z / Strg+Y. Ansichtsänderungen (Spaltenbreiten, Spaltenumbrüche, Zeilenumbruch, Schriftart, Schriftgröße, Abstand) ändern nur, wie die Datei angezeigt wird. Sie haben ein eigenes Rückgängig, Strg+Umschalt+Z / Strg+Umschalt+Y, werden nie in die Datei gespeichert und nur in den eigenen Daten der App auf diesem Computer für jede Datei gemerkt.
+43	Klicke irgendwo in den Text, um diese Spalte zu bearbeiten, und klicke dann woandershin oder drücke Esc, um fertig zu werden. Rechtsklick auf eine Stelle beginnt dort eine neue Spalte. Speichere mit der Schaltfläche Speichern oder Strg+S.
+44	Ziehe den rechten Rand einer Spalte, um ihre Größe zu ändern. Rechtsklick auf einen Spaltenrand stellt die automatische Breite wieder her oder entfernt einen Spaltenumbruch. Ein dicker Rand markiert eine Spalte, deren Größe du geändert hast; ein gestrichelter Rand markiert einen Spaltenumbruch. Schalte den Zeilenumbruch in der Symbolleiste um. Spreize zwei Finger auf dem Touchpad oder halte Strg und scrolle, um die Schriftgröße zu ändern. Verwende die horizontale Bildlaufleiste, Umschalt + Mausrad oder die Pfeiltasten links und rechts, um zwischen Spalten zu wechseln.
+45	Scrollbare Textspalten
+46	Bereit
+47	Klick: diese Spalte auf automatische Breite zurücksetzen\nHalten: alle Spalten auf automatische Breite zurücksetzen
+48	Spaltenbreite zurücksetzen
+49	Klick: den Spaltenumbruch an dieser Linie entfernen\nHalten: alle Spaltenumbrüche entfernen
+50	Spaltenumbruch entfernen
+51	Speichern unter…
+52	Dateien der letzten Sitzung wieder öffnen
+53	Neue Datei
+54	Datei öffnen…
+55	Zuletzt verwendete Dateien
+56	Mit anderer App öffnen…
+57	Umbenennen…
+58	Enthaltenden Ordner öffnen
+59	Datei neu von der Festplatte laden
+60	Bei jeder Überschrift einen Spaltenumbruch einfügen, mit den Standard-Überschriftsarten (ohne Dialog)
+61	Auto-Umbruch
+62	Alle Ansichtseinstellungen für diese Datei zurücksetzen
+63	Über
+64	Schließen (Esc)
+65	Schließen
+66	Version
+67	Liest und bearbeitet reine Textdateien in Spalten, wie die Seiten eines Buches: Der Text fließt eine Spalte hinunter und weiter in die nächste, und du scrollst seitwärts hindurch. Du kannst Spaltenbreiten festlegen, den Zeilenumbruch pro Datei oder pro Spalte einstellen, neue Spalten beginnen, wo du willst (oder bei jeder Überschrift), und eigene Überschriften hinzufügen.
+68	Alles geschieht auf deinem Computer. Die App funktioniert offline, und deine Dateien werden nie hochgeladen.
+69	© 2026 Column TXT Viewer & Editor.
+70	Tastenkürzel
+71	Nur die, die es nur in dieser App gibt. Die üblichen (Strg+S, Strg+O, Strg+F, Strg+Z, Strg+C usw.) funktionieren wie gewohnt.
+72	Spalten und Überschriften (beim Bearbeiten einer Spalte)
+73	Neue Spalte am Cursor beginnen
+74	Neue Spalte am Zeilenanfang beginnen
+75	Deine Überschrift unter dieser Zeile hinzufügen
+76	Neue Spalte beginnen und deine Überschrift hinzufügen
+77	Bearbeiten der Spalte beenden
+78	Ansicht
+79	Ansichtsänderung rückgängig machen / wiederholen (Breiten, Umbruch, Spaltenumbrüche, Größen), getrennt vom Text-Rückgängig
+80	Klare Ansicht ein / aus
+81	Maus
+82	Rechtsklick auf Text
+83	Spaltenumbrüche, Überschrift hinzufügen, Überschriften-Menü
+84	Rechtsklick auf eine Spaltenlinie
+85	Breite zurücksetzen, Umbruch entfernen
+86	Eine Spaltenlinie ziehen
+87	Spaltengröße ändern
+88	Eine Schaltfläche oder einen Menüeintrag halten
+89	Ihre „Halten“-Aktion (steht in ihrem Tooltip)
+90	Rechtsklick auf einen Tab
+91	Öffnen mit, umbenennen, Ordner, neu laden, Auto-Umbruch, Ansicht zurücksetzen
+92	Rechtsklick auf die Steuerleiste
+93	Deckkraft von Leiste und Bildlaufleiste
+94	Rechtsklick auf A− / A+
+95	Schrittweite der Schriftgröße
+96	Änderungen speichern?
+97	Nicht speichern
+98	Abbrechen
+99	Überschrift hinzufügen
+100	Abbrechen: schließen und Änderungen verwerfen (Esc)
+101	Wähle eine deiner Überschriften. „Überschrift hinzufügen“ im Rechtsklick-Menü fügt sie dann sofort unter dieser Zeile ein (halten, um an der Überschrift auch eine neue Spalte zu beginnen). Komm jederzeit über „Überschriften-Menü…“ im Rechtsklick-Menü hierher zurück.
+102	Überschrift erstellen
+103	Beginnen mit:
+104	Volle Breite:
+105	Wie lang {fill}-Folgen sind
+106	Füll-Einstellungen:
+107	Spaltenbreite
+108	Feste Anzahl
+109	Zeichen in jeder {fill}-Folge
+110	Zeichen in jeder Füllfolge
+111	Zeichen je Folge
+112	Nummer für die nächste {n}-Überschrift in dieser Datei:
+113	auto
+114	Leer lassen, um ab der Überschrift darüber weiterzuzählen. Spätere Überschriften zählen ab dieser weiter.
+115	Überschriftstext
+116	Tippe die Überschrift oder beginne mit einer von oben. {n} wird zur Nummer der Überschrift; {fill:=} wiederholt = bis zur aktuellen Spaltenbreite, {fill:=:10} ergibt 10 davon.
+117	Zur Liste hinzufügen →
+118	Deine Überschriften
+119	Änderungen behalten und schließen
+120	Speichern & Schließen
+121	Die gewählte Überschrift unter der Zeile einfügen (sie wird zur Überschrift, die „Überschrift hinzufügen“ einfügt)
+122	Hinzufügen
+123	Spaltenumbrüche bei Überschriften einfügen
+124	Hake die Arten von Zeilen an, die als Überschriften zählen. Jede beginnt eine neue Spalte.
+125	Alle auswählen
+126	Neue Überschriftsart festlegen
+127	Name
+128	Name (optional)
+129	Wie verglichen wird
+130	Zeile beginnt mit
+131	Zeile enthält
+132	Ganze Zeile ist
+133	Regulärer Ausdruck
+134	Text oder Muster
+135	z. B. Folge, ***, Tag
+136	Groß-/Kleinschreibung beachten
+137	Art hinzufügen
+138	Vorhandene Spaltenumbrüche dieser Datei zuerst entfernen
+139	Umbrüche einfügen
+140	Ersetzen anzeigen (Strg+Umschalt+F)
+141	Ersetzen anzeigen
+142	Vorheriger Treffer (Umschalt+Enter)
+143	Vorheriger Treffer
+144	Nächster Treffer (Enter)
+145	Nächster Treffer
+146	Ersetzen durch
+147	Diesen Treffer ersetzen (Enter)
+148	Alle Treffer ersetzen (Strg+Alt+Enter)
+149	Alle ersetzen
+150	Spalte am Zeilenanfang umbrechen
+151	Spalte hier umbrechen
+152	Überschriften erstellen, bearbeiten und auswählen und die nächste {n}-Nummer festlegen
+153	Überschriften-Menü…
+154	Ausschneiden
+155	Kopieren
+156	Einfügen
+157	Rückgängig
+158	Wiederholen
+159	Alles auswählen
+160	one={n} Zeichen|other={n} Zeichen
+161	one={n} Spalte|other={n} Spalten
+162	one={n} Spaltenumbruch|other={n} Spaltenumbrüche
+163	one={n} Spaltenumbruch hinzufügen|other={n} Spaltenumbrüche hinzufügen
+164	one={n} Spaltenumbruch entfernen|other={n} Spaltenumbrüche entfernen
+165	one={n} Zeichen ausgewählt|other={n} Zeichen ausgewählt
+166	one={n} Spaltenumbruch bei Überschriften eingefügt (alte Umbrüche entfernt)|other={n} Spaltenumbrüche bei Überschriften eingefügt (alte Umbrüche entfernt)
+167	one={n} Spaltenumbruch bei Überschriften eingefügt|other={n} Spaltenumbrüche bei Überschriften eingefügt
+168	one={n} gefunden|other={n} gefunden
+169	one={n} Spaltenumbruch wird eingefügt und ersetzt die vorhandenen.|other={n} Spaltenumbrüche werden eingefügt und ersetzen die vorhandenen.
+170	one={n} Spaltenumbruch wird eingefügt.|other={n} Spaltenumbrüche werden eingefügt.
+171	one=Keine Überschriften ausgewählt; {n} vorhandener Umbruch wird entfernt.|other=Keine Überschriften ausgewählt; {n} vorhandene Umbrüche werden entfernt.
+172	one={n} Zeichen ausgeschnitten|other={n} Zeichen ausgeschnitten
+173	one={n} Zeichen kopiert|other={n} Zeichen kopiert
+174	one={n} Zeichen eingefügt|other={n} Zeichen eingefügt
+175	one={n} Datei der letzten Sitzung wieder geöffnet.|other={n} Dateien der letzten Sitzung wieder geöffnet.
+176	one={n} Treffer ersetzt (Strg+Z macht es rückgängig)|other={n} Treffer ersetzt (Strg+Z macht es rückgängig)
+177	Ziehen, um die Spaltengröße zu ändern
+178	Größe von Spalte {col} ändern
+179	Klick: diese Spalte auf automatische Breite zurücksetzen\nHalten: alle Spalten zurücksetzen
+180	Spalte {col} auf automatische Breite zurücksetzen
+181	Zeilenumbruch ist für diese Spalte an (klicken zum Ausschalten)\nHalten: alle Spalten folgen wieder der Zeilenumbruch-Einstellung der Symbolleiste
+182	Zeilenumbruch ist für diese Spalte aus (klicken zum Einschalten)\nHalten: alle Spalten folgen wieder der Zeilenumbruch-Einstellung der Symbolleiste
+183	Zeilenumbruch für Spalte {col} umschalten
+184	Zeilenumbruch für alle Spalten zurückgesetzt (an)
+185	Zeilenumbruch für alle Spalten zurückgesetzt (aus)
+186	Klick: diesen Spaltenumbruch entfernen\nHalten: alle Spaltenumbrüche entfernen
+187	Den Spaltenumbruch vor Spalte {col} entfernen
+188	Spalte {col} ist ausgeblendet, weil sie nur leere Zeilen enthält
+189	Spalten {cols} sind ausgeblendet, weil sie nur leere Zeilen enthalten
+190	Ziehen, um die Spaltengröße zu ändern.\nRechtsklick für Optionen.
+191	Maus über: Zeile {line}
+192	Cursor: Zeile {line}, Spalte {col}
+193	({n} leere ausgeblendet)
+194	ungespeicherte Änderungen
+195	Schriftgröße
+196	Spaltenabstand
+197	Max. Spaltenbreite
+198	Zeilenumbruch der Spalte
+199	Spaltenumbrüche verschieben
+200	Nur Ansichtsänderungen (Schrift, Schriftart, Abstand, Breiten, Zeilenumbruch, Spaltenumbrüche).\nTextänderungen verwenden Strg+Z / Strg+Y.
+201	Ansichtsänderung rückgängig: {what}
+202	Ansichtsänderung rückgängig (nichts rückgängig zu machen)
+203	Ansichtsänderung wiederholen: {what}
+204	Ansichtsänderung wiederholen (nichts zu wiederholen)
+205	Spalte {col} bearbeiten
+206	Spalte {col} wird bearbeitet
+207	zum Beenden außerhalb klicken oder Esc drücken · Strg+Enter bricht die Spalte hier um · Strg+Umschalt+Enter bricht sie am Zeilenanfang um · Alt+Enter fügt unter dieser Zeile eine Überschrift ein · Strg+Alt+Enter: hier umbrechen und Überschrift einfügen
+208	Gehe zu Zeile (1–{max})
+209	Strg+C kopieren · Strg+X ausschneiden · Entf löscht · tippen ersetzt
+210	die Taste ↶ in der Titelleiste macht es rückgängig
+211	Erster Treffer: {text}
+212	Keine Zeilen dieser Art in dieser Datei
+213	Deine Überschriftsarten
+214	(Groß-/Kleinschreibung beachten)
+215	(ungültig)
+216	Keine neuen Umbrüche mit diesen Überschriftsarten.
+217	Überschrift
+218	Strg+Z macht es rückgängig
+219	ÜBERSCHRIFT
+220	Kapitel
+221	Teil
+222	Noch keine Überschriften: füge eine zur Liste hinzu.
+223	Jede {fill}-Folge ist {count} Zeichen lang, unabhängig von der Spaltenbreite. Geschrieben als {fill:-:{count}}.
+224	Passt nur zur Breite der Spalte, in die du sie einfügst, gemessen beim Einfügen. Sie ändert ihre Größe später nicht.
+225	„Überschrift hinzufügen“ fügt jetzt ein: {header}
+226	Speichern fehlgeschlagen: {error}
+227	Heruntergeladen statt an Ort und Stelle gespeichert, weil {reason}.
+228	{name} hat ungespeicherte Änderungen. Möchtest du sie vor dem Schließen speichern?
+229	Diese Datei hat ungespeicherte Änderungen. Möchtest du sie vor dem Schließen speichern?
+230	{name} schließen
+231	Diese Datei wurde außerhalb der App verschoben, umbenannt oder gelöscht.\nVerwende Speichern unter, um den hier angezeigten Text zu behalten.
+232	{name} hat ungespeicherte Änderungen. Die andere App öffnet die zuletzt gespeicherte Version. Fortfahren?
+233	{name} wird auf deinem Computer gesucht…
+234	Wähle eine App, um {name} zu öffnen.
+235	„Öffnen mit“ konnte nicht angezeigt werden: {error}
+236	{name} neu von der Festplatte laden? Deine ungespeicherten Änderungen werden ersetzt (Strg+Z holt sie zurück).
+237	{name} konnte nicht neu geladen werden: {error}
+238	{name} ist bereits aktuell
+239	{name} neu von der Festplatte geladen
+240	„{name}“ kann nicht als Dateiname verwendet werden (er darf nicht leer sein und keine \ / : * ? " < > | enthalten).
+241	{name} konnte nicht umbenannt werden: {error}
+242	{old} in {name} umbenannt
+243	Der Ordner konnte nicht geöffnet werden: {error}
+244	diese Datei
+245	{name} konnte nicht geöffnet werden: {error}
+246	Dateien der letzten Sitzung wieder öffnen ({n})
+247	{ok} von {total} Dateien wieder geöffnet; {failed} konnten nicht geöffnet werden.
+248	nicht gefunden
+249	Aus zuletzt verwendeten Dateien entfernen
+250	{name} aus zuletzt verwendeten Dateien entfernen
+251	Diese Datei konnte nicht geöffnet werden: {error}
+252	{name} konnte nicht gelesen werden.
+253	Schriftgröße {size}px
+254	Schrittweite der Schriftgröße: {size}px
+255	Max. Spaltenbreite: {px} px ({pct} %)\nDie größte Breite, die eine Spalte haben kann. Spalten, deren Größe du geändert hast, behalten ihre eigene Breite.\nZum Ändern ziehen.
+256	Schriftgröße: {px} px\nZum Ändern ziehen. Strg+Mausrad oder Spreizen auf dem Touchpad funktioniert auch; Rechtsklick auf A− / A+ wählt die Schrittweite.
+257	Abstand zwischen Spalten: {px} px\nZum Ändern ziehen.
+258	Sprache
+259	Automatisch (Sprache des Computers)
+260	Die Datei konnte nicht geöffnet werden: {error}
+261	{i} von {total}
+262	Keine Ergebnisse
+263	1 Treffer ersetzt
+264	Breitenstatus: Von dir geändert
+265	Breitenstatus: Gemeinsame automatische Breite
+266	Breitenstatus: Gleiche Breite wie die Spalte, aus der der Text umbricht
+267	Umbruchstatus: Ein Spaltenumbruch beginnt die nächste Spalte
+268	Umbruchstatus: Kein Umbruch
+269	Zeilenumbruch an
+270	Zeilenumbruch aus
+271	Zeilenumbruch an
+272	Zeilenumbruch aus
+273	Keine Ansichtsänderung zum Rückgängigmachen
+274	Keine Ansichtsänderung zum Wiederholen
+275	Nichts rückgängig zu machen
+276	Nichts zu wiederholen
+277	Überschrift hinzugefügt und dort eine neue Spalte begonnen
+278	Überschrift hinzugefügt
+279	Gespeichert
+280	{name} gespeichert
+281	{name} heruntergeladen
+282	Ansichtseinstellungen für {name} auf die Standardwerte zurückgesetzt und Spaltenumbrüche entfernt
+283	Ansichtseinstellungen für {name} auf die Standardwerte zurückgesetzt
+284	Klare Ansicht: An
+285	Alle Spalten auf automatische Breite zurückgesetzt
+286	Los
+287	Diese Spalte ist leer: Schreibe etwas hinein, bevor du eine neue Spalte beginnst.
+288	Das ist der Anfang des Textes: Davor kann keine neue Spalte beginnen.
+289	Diese Zeile beginnt bereits ihre Spalte: Darüber gibt es in der Spalte nichts abzutrennen.
+290	Über dieser Stelle ist in der Spalte nur leerer Raum: Ein Umbruch hier würde eine leere Spalte hinterlassen.
+291	Ein Spaltenumbruch kann nicht ganz am Anfang oder Ende des Textes stehen.
+292	Spaltenumbruch einfügen
+293	Mit === oder --- unterstrichene Zeilen
+294	Zeilen, die mit Chapter, Part, Section, Book, Act, Scene, Prologue und ähnlichen Wörtern beginnen
+295	Nummerierte Überschriften wie „1. Einleitung“ oder „IV. Das Ende“
+296	Kurze Zeilen in GROSSBUCHSTABEN
+297	Kurze, titelartige Zeilen, die allein zwischen Leerzeilen stehen
+298	Leerzeilen (eine Spalte beginnt beim ersten Text nach jeder Leerzeile)
+299	Keine Überschriften für Umbrüche gefunden.
+300	Öffne zuerst eine Datei und durchsuche sie dann nach Überschriften.
+301	Beginnt mit
+302	Enthält
+303	Keine auswählen
+304	Art speichern
+305	Gib den Text oder das Muster ein, das eine Überschriftszeile hat.
+306	Dieser reguläre Ausdruck ist ungültig.
+307	z. B. ^Tag \d+$
+308	Alle Spaltenumbrüche entfernen
+309	Alle Spaltenumbrüche entfernt
+310	Beginne deine Überschrift hiermit. Die Linien werden auf die aktuelle Breite der Spalte gebracht, in die du sie einfügst, und behalten diese Länge danach.
+311	Beginne deine Überschrift hiermit
+312	Überschrift hinzufügen
+313	Gib zuerst die Überschrift ein (oder beginne mit einer der Arten oben).
+314	Änderungen speichern
+315	Überschriften-Menü
+316	Erstelle zuerst eine Überschrift und wähle sie dann.
+317	Rechtsklicke auf eine Textzeile, um zu wählen, wo die neue Spalte beginnt
+318	Rechtsklicke auf eine Textzeile, um zu wählen, wohin die Überschrift kommt
+319	Klick: die einzufügende Überschrift wählen oder erstellen (du hast noch keine Standard-Überschrift)
+320	Klick: deine gewählte Überschrift unter dieser Zeile einfügen\nHalten: eine neue Spalte beginnen und die Überschrift dort einfügen\nÄndere die Überschrift unten mit Überschriften-Menü…\nBeim Tippen: Alt+Enter fügt sie unter der Zeile des Cursors ein, Strg+Alt+Enter beginnt dort auch eine neue Spalte
+321	Die Zwischenablage ist hier nicht verfügbar; verwende stattdessen Strg+C.
+322	Der Browser hat das Lesen der Zwischenablage nicht erlaubt. Klicke in den Text und drücke stattdessen Strg+V.
+323	Die Zwischenablage enthält keinen Text zum Einfügen.
+332	Textdatei
+334	Diese Datei wurde außerhalb der App geändert, seit du sie geöffnet, neu geladen oder gespeichert hast.\nKlicke auf dieses Symbol, um die neue Version zu laden (deine ungespeicherten Änderungen würden ersetzt).
+335	Diese Datei wurde außerhalb der App geändert, seit du sie geöffnet, neu geladen oder gespeichert hast.\nKlicke auf dieses Symbol, um die neue Version zu laden.
+336	Ungespeicherte Änderungen
+337	Ein anderes Programm zum Öffnen dieser Datei wählen (Windows „Öffnen mit“)
+338	Speichere diese Datei zuerst: Sie ist noch nicht auf deinem Computer
+339	Diese Datei im Datei-Explorer anzeigen
+340	Die App weiß nicht, in welchem Ordner diese Datei liegt
+341	Diese Datei auf der Festplatte umbenennen
+342	Den Namen ändern, unter dem diese neue Datei gespeichert wird
+343	Die Datei erneut von der Festplatte lesen (übernimmt Änderungen aus anderen Programmen)
+344	Wechsle zuerst zu diesem Tab
+346	Diese Datei ist noch nicht auf deinem Computer gespeichert, daher gibt es nichts neu zu laden.
+347	Neuer Dateiname
+350	Ansichtseinstellungen zurücksetzen
+351	hineingezogen
+355	Keine zuletzt verwendeten Dateien
+356	Liste der zuletzt verwendeten Dateien leeren
+357	Liste der zuletzt verwendeten Dateien geleert.
+358	Diese Datei konnte nicht geöffnet werden.
+359	Textdateien
+360	Diese Datei konnte nicht gelesen werden.
+362	An
+363	Schrittweite der Schriftgröße für A− / A+
+364	1 (Standard)
+365	Position des Scroll-Sprungs (vom linken Rand)
+366	Wo die Ansicht die Linie einer Spalte hinsetzt, wenn sie für dich scrollt: wenn Tippen oder ein Umbruch per Tastatur eine neue Spalte beginnt, wenn Rückgängig oder Wiederholen den Cursor aus dem Bild bewegt und wenn eine neue Datei geöffnet wird.\n0 % = der linke Rand, 50 % = die Bildschirmmitte. App-weite Einstellung.
+367	Deckkraft von Steuerleiste und Bildlaufleiste
+368	Überschriften erstellen, bearbeiten und auswählen
+372	Ersetzen ausblenden
+373	Öffne zuerst eine Datei.
+374	Öffnen mit

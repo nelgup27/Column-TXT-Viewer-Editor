@@ -1,0 +1,354 @@
+0	Ångra vyändring
+1	Gör om vyändring
+2	Öppna filer
+3	Ny fil, öppna en fil eller senaste filer
+4	Meny för ny flik
+5	Öppna en TXT-fil
+6	Öppna TXT-fil
+7	Starta en ny, tom textfil
+8	Ny
+9	Spara (Ctrl+S)\nHögerklicka: Spara som…
+10	Spara
+11	Spara som… (Ctrl+Shift+S)
+12	Spara som
+13	Sök… (Ctrl+F)
+14	Sök
+15	Ersätt… (Ctrl+Shift+F)
+16	Ersätt
+17	Gå till rad… (Ctrl+G)
+18	Gå till rad
+19	Ingen fil inläst
+20	Max kolumnbredd
+21	Teckenstorlek
+22	Mellanrum
+23	Slå på eller av radbrytning för alla kolumner (varje kolumns egen ↩-knapp går före)
+24	Global
+25	radbrytning
+26	Av
+27	Minska teckenstorleken (högerklicka för att ändra steget)
+28	Öka teckenstorleken (högerklicka för att ändra steget)
+29	Typsnitt
+30	Sök igenom texten efter rubriker och lägg till en kolumnbrytning vid var och en (välj vilka sorters rubriker)
+31	Automatisk brytning…
+32	Dölj kolumnnummer, avdelare, knappar och brytlinjer, rullningslisten och infofältet längst ned (Ctrl+Tab)
+33	Ren vy: av
+38	Inställningar för hela appen
+39	Läs över kolumner
+40	Öppna en textfil med +-knappen högst upp (eller Ctrl+O), eller dra en till fönstret. Texten flödar nedåt i varje kolumn och fortsätter sedan i nästa. Alla kolumner delar en bredd, satt av den bredaste texten, upp till din valda maxbredd. En kolumn som du ändrar storlek på behåller sin egen bredd.
+41	Din vy ändrar aldrig din fil.
+42	Textändringar (skriva, klippa ut, klistra in, lägga till en rubrik) är det enda som Spara skriver till filen, och de har sin egen ångra: Ctrl+Z / Ctrl+Y. Vyändringar (kolumnbredder, kolumnbrytningar, radbrytning, typsnitt, teckenstorlek, mellanrum) ändrar bara hur filen visas. De har en separat ångra, Ctrl+Shift+Z / Ctrl+Shift+Y, sparas aldrig i filen och kommer ihåg per fil bara i appens egna data på den här datorn.
+43	Klicka var som helst i texten för att redigera den kolumnen, klicka sedan någon annanstans eller tryck på Esc för att avsluta. Högerklicka på ett ställe för att starta en ny kolumn där. Spara med knappen Spara eller Ctrl+S.
+44	Dra i högerkanten på en kolumn för att ändra storlek. Högerklicka på en kolumnkant för att återställa automatisk bredd eller ta bort en kolumnbrytning. En tjock kant markerar en kolumn du har ändrat storlek på; en streckad kant markerar en kolumnbrytning. Slå på eller av radbrytning i verktygsfältet. Nyp på pekplattan eller håll ned Ctrl och rulla för att ändra teckenstorleken. Använd den vågräta rullningslisten, Shift + mushjul eller vänster- och högerpilen för att flytta mellan kolumner.
+45	Rullningsbara textkolumner
+46	Klar
+47	Klicka: återställ den här kolumnen till automatisk bredd\nHåll ned: återställ alla kolumner till automatisk bredd
+48	Återställ kolumnbredd
+49	Klicka: ta bort kolumnbrytningen vid den här raden\nHåll ned: ta bort alla kolumnbrytningar
+50	Ta bort kolumnbrytning
+51	Spara som…
+52	Öppna filer från förra sessionen igen
+53	Ny fil
+54	Öppna fil…
+55	Senaste filer
+56	Öppna med en annan app…
+57	Byt namn…
+58	Öppna mappen som innehåller filen
+59	Läs in filen från disken igen
+60	Lägg till en kolumnbrytning vid varje rubrik, med standardrubriktyperna (ingen dialogruta)
+61	Automatisk brytning
+62	Återställ alla vyinställningar för den här filen
+63	Om
+64	Stäng (Esc)
+65	Stäng
+66	Version
+67	Läser och redigerar oformaterade textfiler i kolumner, som sidorna i en bok: texten flödar nedåt i en kolumn och vidare in i nästa, och du rullar i sidled genom den. Du kan ställa in kolumnbredder, radbrytning per fil eller per kolumn, starta nya kolumner var du vill (eller vid varje rubrik) och lägga till egna rubriker.
+68	Allt sker på din dator. Appen fungerar offline och dina filer laddas aldrig upp.
+69	© 2026 Column TXT Viewer & Editor.
+70	Kortkommandon
+71	Bara de som är speciella för den här appen. De vanliga (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C och så vidare) fungerar som du förväntar dig.
+72	Kolumner och rubriker (när du redigerar en kolumn)
+73	Starta en ny kolumn vid markören
+74	Starta en ny kolumn i början av raden
+75	Lägg till din rubrik under den här raden
+76	Starta en ny kolumn och lägg till din rubrik
+77	Avsluta redigeringen av kolumnen
+78	Vy
+79	Ångra / gör om en vyändring (bredder, radbrytning, brytningar, storlekar), separat från textångra
+80	Ren vy på / av
+81	Mus
+82	Högerklicka på text
+83	Kolumnbrytningar, Lägg till rubrik, Rubrikmeny
+84	Högerklicka på en kolumnlinje
+85	Återställ bredd, ta bort en brytning
+86	Dra en kolumnlinje
+87	Ändra kolumnens storlek
+88	Håll ned en knapp eller ett menyalternativ
+89	Dess "Håll ned"-åtgärd (visas i knappbeskrivningen)
+90	Högerklicka på en flik
+91	Öppna med, byt namn, mapp, läs in igen, automatisk brytning, återställ vy
+92	Högerklicka på kontrollfältet
+93	Opacitet för fält och rullningslist
+94	Högerklicka på A− / A+
+95	Steg för teckenstorlek
+96	Spara ändringar?
+97	Spara inte
+98	Avbryt
+99	Lägg till rubrik
+100	Avbryt: stäng och ångra ändringar (Esc)
+101	Välj en av dina rubriker. "Lägg till rubrik" i högerklicksmenyn lägger sedan till den under den raden direkt (håll ned den för att också starta en ny kolumn vid rubriken). Kom tillbaka hit när som helst med "Rubrikmeny…" i högerklicksmenyn.
+102	Skapa en rubrik
+103	Börja från:
+104	Full bredd:
+105	Hur långa {fill}-följder är
+106	Fyllningsinställningar:
+107	Kolumnbredd
+108	Ange antal
+109	Tecken i varje {fill}-följd
+110	Tecken i varje fyllnadsföljd
+111	tecken var
+112	Nummer för nästa {n}-rubrik i den här filen:
+113	auto
+114	Lämna tomt för att räkna vidare från rubriken ovanför. Senare rubriker räknar vidare från den.
+115	Rubriktext
+116	Skriv rubriken eller börja från en ovan. {n} blir rubrikens nummer; {fill:=} upprepar = upp till aktuell kolumns bredd, {fill:=:10} gör 10 stycken.
+117	Lägg till i listan →
+118	Dina rubriker
+119	Behåll dina ändringar och stäng
+120	Spara och stäng
+121	Lägg till den valda rubriken under raden (den blir rubriken som "Lägg till rubrik" lägger till)
+122	Lägg till
+123	Lägg till kolumnbrytningar vid rubriker
+124	Markera vilka sorters rader som räknas som rubriker. Var och en startar en ny kolumn.
+125	Markera alla
+126	Definiera en ny rubriktyp
+127	Namn
+128	Namn (valfritt)
+129	Hur det matchas
+130	Raden börjar med
+131	Raden innehåller
+132	Hela raden är
+133	Reguljärt uttryck
+134	Text eller mönster
+135	t.ex. Avsnitt, ***, Dag
+136	Matcha versaler/gemener
+137	Lägg till typ
+138	Ta först bort den här filens befintliga kolumnbrytningar
+139	Lägg till brytningar
+140	Visa ersätt (Ctrl+Shift+F)
+141	Visa ersätt
+142	Föregående träff (Shift+Enter)
+143	Föregående träff
+144	Nästa träff (Enter)
+145	Nästa träff
+146	Ersätt med
+147	Ersätt den här träffen (Enter)
+148	Ersätt alla träffar (Ctrl+Alt+Enter)
+149	Ersätt alla
+150	Bryt kolumnen i början av raden
+151	Bryt kolumnen här
+152	Skapa, redigera och välj dina rubriker och ange nästa {n}-nummer
+153	Rubrikmeny…
+154	Klipp ut
+155	Kopiera
+156	Klistra in
+157	Ångra
+158	Gör om
+159	Markera allt
+160	one={n} tecken|other={n} tecken
+161	one={n} kolumn|other={n} kolumner
+162	one={n} kolumnbrytning|other={n} kolumnbrytningar
+163	one=Lägg till {n} kolumnbrytning|other=Lägg till {n} kolumnbrytningar
+164	one=Ta bort {n} kolumnbrytning|other=Ta bort {n} kolumnbrytningar
+165	one={n} tecken markerat|other={n} tecken markerade
+166	one=Lade till {n} kolumnbrytning vid rubriker (gamla brytningar borttagna)|other=Lade till {n} kolumnbrytningar vid rubriker (gamla brytningar borttagna)
+167	one=Lade till {n} kolumnbrytning vid rubriker|other=Lade till {n} kolumnbrytningar vid rubriker
+168	one={n} hittad|other={n} hittade
+169	one={n} kolumnbrytning läggs till och ersätter de befintliga.|other={n} kolumnbrytningar läggs till och ersätter de befintliga.
+170	one={n} kolumnbrytning läggs till.|other={n} kolumnbrytningar läggs till.
+171	one=Inga rubriker valda; {n} befintlig brytning tas bort.|other=Inga rubriker valda; {n} befintliga brytningar tas bort.
+172	one=Klippte ut {n} tecken|other=Klippte ut {n} tecken
+173	one=Kopierade {n} tecken|other=Kopierade {n} tecken
+174	one=Klistrade in {n} tecken|other=Klistrade in {n} tecken
+175	one=Öppnade {n} fil från förra sessionen igen.|other=Öppnade {n} filer från förra sessionen igen.
+176	one=Ersatte {n} träff (Ctrl+Z ångrar)|other=Ersatte {n} träffar (Ctrl+Z ångrar)
+177	Dra för att ändra storlek på den här kolumnen
+178	Ändra storlek på kolumn {col}
+179	Klicka: återställ den här kolumnen till automatisk bredd\nHåll ned: återställ alla kolumner
+180	Återställ kolumn {col} till automatisk bredd
+181	Radbrytning är på för den här kolumnen (klicka för att stänga av)\nHåll ned: alla kolumner följer verktygsfältets radbrytning igen
+182	Radbrytning är av för den här kolumnen (klicka för att slå på)\nHåll ned: alla kolumner följer verktygsfältets radbrytning igen
+183	Växla radbrytning för kolumn {col}
+184	Radbrytning återställd för alla kolumner (på)
+185	Radbrytning återställd för alla kolumner (av)
+186	Klicka: ta bort den här kolumnbrytningen\nHåll ned: ta bort alla kolumnbrytningar
+187	Ta bort kolumnbrytningen före kolumn {col}
+188	Kolumn {col} är dold eftersom den bara har tomma rader
+189	Kolumnerna {cols} är dolda eftersom de bara har tomma rader
+190	Dra för att ändra storlek på den här kolumnen.\nHögerklicka för alternativ.
+191	Pekare: rad {line}
+192	Markör: rad {line}, kol {col}
+193	({n} tomma dolda)
+194	osparade ändringar
+195	Teckenstorlek
+196	Kolumnmellanrum
+197	Max kolumnbredd
+198	Kolumnens radbrytning
+199	Flytta kolumnbrytningar
+200	Bara vyändringar (teckenstorlek, typsnitt, mellanrum, bredder, radbrytning, kolumnbrytningar).\nTextredigeringar använder Ctrl+Z / Ctrl+Y.
+201	Ångra vyändring: {what}
+202	Ångra vyändring (inget att ångra)
+203	Gör om vyändring: {what}
+204	Gör om vyändring (inget att göra om)
+205	Redigera kolumn {col}
+206	Redigerar kolumn {col}
+207	klicka utanför eller tryck på Esc för att avsluta · Ctrl+Enter bryter kolumnen här · Ctrl+Shift+Enter bryter den i början av raden · Alt+Enter lägger till en rubrik under den här raden · Ctrl+Alt+Enter: bryt här och lägg till rubrik
+208	Gå till rad (1–{max})
+209	Ctrl+C kopiera · Ctrl+X klipp ut · Delete tar bort · skriv för att ersätta
+210	knappen ↶ i namnlisten ångrar
+211	Första träff: {text}
+212	Inga rader av den här typen i den här filen
+213	Dina rubriktyper
+214	(matcha versaler/gemener)
+215	(ogiltig)
+216	Inga nya brytningar med de här rubriktyperna.
+217	Rubrik
+218	Ctrl+Z ångrar
+219	RUBRIK
+220	Kapitel
+221	Del
+222	Inga rubriker än: lägg till en i listan.
+223	Varje {fill}-följd är {count} tecken lång, oavsett kolumnbredd. Skrivs som {fill:-:{count}}.
+224	Anpassas bara till bredden på kolumnen du lägger till den i, mätt när du lägger till den. Storleken ändras inte senare.
+225	"Lägg till rubrik" lägger nu till: {header}
+226	Kunde inte spara: {error}
+227	Hämtades i stället för att sparas på plats eftersom {reason}.
+228	{name} har osparade ändringar. Vill du spara dem innan du stänger?
+229	Den här filen har osparade ändringar. Vill du spara dem innan du stänger?
+230	Stäng {name}
+231	Den här filen flyttades, bytte namn eller togs bort utanför appen.\nAnvänd Spara som för att behålla texten som visas här.
+232	{name} har osparade ändringar. Den andra appen öppnar den senast sparade versionen. Fortsätta?
+233	Letar efter {name} på din dator…
+234	Välj en app att öppna {name} i.
+235	Kunde inte visa Öppna med: {error}
+236	Läsa in {name} från disken igen? Dina osparade ändringar ersätts (Ctrl+Z tar tillbaka dem).
+237	Kunde inte läsa in {name} igen: {error}
+238	{name} är redan aktuell
+239	Läste in {name} från disken igen
+240	"{name}" kan inte användas som filnamn (det får inte vara tomt eller innehålla \ / : * ? " < > |).
+241	Kunde inte byta namn på {name}: {error}
+242	Bytte namn på {old} till {name}
+243	Kunde inte öppna mappen: {error}
+244	den här filen
+245	Kunde inte öppna {name}: {error}
+246	Öppna filer från förra sessionen igen ({n})
+247	Öppnade {ok} av {total} filer igen; {failed} kunde inte öppnas.
+248	hittades inte
+249	Ta bort från senaste filer
+250	Ta bort {name} från senaste filer
+251	Kunde inte öppna den filen: {error}
+252	Kunde inte läsa {name}.
+253	Teckenstorlek {size}px
+254	Steg för teckenstorlek: {size}px
+255	Max kolumnbredd: {px} px ({pct} %)\nDet bredaste en kolumn kan bli. Kolumner du har ändrat storlek på behåller sin egen bredd.\nDra för att ändra.
+256	Teckenstorlek: {px} px\nDra för att ändra. Ctrl+hjul eller nypning på pekplattan fungerar också; högerklicka på A− / A+ för att välja stegstorlek.
+257	Mellanrum mellan kolumner: {px} px\nDra för att ändra.
+258	Språk
+259	Automatiskt (datorns språk)
+260	Kunde inte öppna filen: {error}
+261	{i} av {total}
+262	Inga resultat
+263	Ersatte 1 träff
+264	Breddstatus: ändrad av dig
+265	Breddstatus: delad automatisk bredd
+266	Breddstatus: samma bredd som kolumnen den fortsätter från
+267	Brytstatus: en kolumnbrytning startar nästa kolumn
+268	Brytstatus: ingen brytning
+269	radbrytning på
+270	radbrytning av
+271	Radbrytning på
+272	Radbrytning av
+273	Ingen vyändring att ångra
+274	Ingen vyändring att göra om
+275	Inget att ångra
+276	Inget att göra om
+277	Lade till en rubrik och startade en ny kolumn där
+278	Lade till en rubrik
+279	Sparad
+280	Sparade {name}
+281	Hämtade {name}
+282	Vyinställningar återställda till standard för {name} och kolumnbrytningar borttagna
+283	Vyinställningar återställda till standard för {name}
+284	Ren vy: på
+285	Alla kolumner återställda till automatisk bredd
+286	Gå
+287	Den här kolumnen är tom: skriv något i den innan du startar en ny kolumn.
+288	Det här är textens allra början: en ny kolumn kan inte börja före den.
+289	Den här raden börjar redan sin kolumn: det finns inget ovanför den i kolumnen att bryta av.
+290	Det finns bara tomrum ovanför den här punkten i kolumnen: en brytning här skulle lämna en tom kolumn.
+291	En kolumnbrytning kan inte ligga allra först eller allra sist i texten.
+292	Lägg till kolumnbrytning
+293	Rader understrukna med === eller ---
+294	Rader som börjar med Kapitel, Del, Avsnitt, Bok, Akt, Scen, Prolog och liknande ord
+295	Numrerade rubriker, som "1. Inledning" eller "IV. Slutet"
+296	Korta rader med VERSALER
+297	Korta titelliknande rader som står ensamma mellan tomma rader
+298	Tomma rader (en kolumn börjar vid den första texten efter varje tom rad)
+299	Inga rubriker hittades att bryta vid.
+300	Öppna en fil först och sök sedan efter rubriker i den.
+301	Börjar med
+302	Innehåller
+303	Avmarkera alla
+304	Spara typ
+305	Skriv texten eller mönstret som en rubrikrad har.
+306	Det reguljära uttrycket är inte giltigt.
+307	t.ex. ^Dag \d+$
+308	Ta bort alla kolumnbrytningar
+309	Alla kolumnbrytningar borttagna
+310	Börja din rubrik från den här. Linjerna anpassas till den aktuella bredden på kolumnen du lägger till den i och behåller den längden efteråt.
+311	Börja din rubrik från den här
+312	Lägg till rubrik
+313	Skriv rubriken först (eller börja från en av sorterna ovan).
+314	Spara ändringar
+315	Rubrikmeny
+316	Skapa en rubrik först och välj den sedan.
+317	Högerklicka på en textrad för att välja var den nya kolumnen börjar
+318	Högerklicka på en textrad för att välja var rubriken hamnar
+319	Klicka: välj eller skapa rubriken som ska läggas till (du har ingen standardrubrik än)
+320	Klicka: lägg till din valda rubrik under den här raden\nHåll ned: starta en ny kolumn och lägg till rubriken där\nÄndra rubriken med Rubrikmeny… nedan\nNär du skriver: Alt+Enter lägger till den under markörens rad, Ctrl+Alt+Enter startar också en ny kolumn där
+321	Urklipp är inte tillgängligt här; använd Ctrl+C i stället.
+322	Webbläsaren tillät inte att urklipp lästes. Klicka i texten och tryck på Ctrl+V i stället.
+323	Urklipp innehåller ingen text att klistra in.
+332	Textfil
+334	Den här filen ändrades utanför appen sedan du öppnade, läste in eller sparade den.\nKlicka på ikonen för att läsa in den nya versionen (dina osparade ändringar skulle ersättas).
+335	Den här filen ändrades utanför appen sedan du öppnade, läste in eller sparade den.\nKlicka på ikonen för att läsa in den nya versionen.
+336	Osparade ändringar
+337	Välj ett annat program att öppna filen i (Windows "Öppna med")
+338	Spara den här filen först: den finns inte på din dator än
+339	Visa den här filen i Utforskaren
+340	Appen vet inte vilken mapp filen ligger i
+341	Byt namn på den här filen på disken
+342	Ändra namnet som den nya filen sparas under
+343	Läs filen från disken igen (hämtar ändringar gjorda i andra program)
+344	Byt till den här fliken först
+346	Den här filen är inte sparad på din dator än, så det finns inget att läsa in igen.
+347	Nytt filnamn
+350	Återställ vyinställningar
+351	indragen
+355	Inga senaste filer
+356	Rensa senaste filer
+357	Senaste filer rensade.
+358	Kunde inte öppna den filen.
+359	Textfiler
+360	Kunde inte läsa den filen.
+362	På
+363	Steg för teckenstorlek för A− / A+
+364	1 (standard)
+365	Position för rullningshopp (från vänsterkanten)
+366	Var vyn placerar en kolumns linje när den rullar åt dig: när skrivande eller en brytning med tangentbordet startar en ny kolumn, när ångra eller gör om flyttar markören utanför skärmen och när en ny fil öppnas.\n0 % = vänsterkanten, 50 % = mitten av skärmen. Inställning för hela appen.
+367	Opacitet för kontrollfält och rullningslist
+368	Skapa, redigera och välj dina rubriker
+372	Dölj ersätt
+373	Öppna en fil först.
+374	Öppna med
+375	Kapitel {n}
+376	Del {n}

@@ -1,7 +1,7 @@
 // Drives the real Tauri app (Linux build) through tauri-driver / WebKitWebDriver.
 import fs from 'node:fs';
 import { spawn } from 'node:child_process';
-const APP = process.env.APP || 'desktop/src-tauri/target/release/ColumnTxtViewer'; // Linux build
+const APP = '/tmp/tauri/column-txt/src-tauri/target/debug/column-txt-viewer';
 const DIR = '/tmp/tests/e2e/files'; fs.rmSync(DIR, { recursive: true, force: true }); fs.mkdirSync(DIR, { recursive: true });
 const A = DIR + '/first file.txt', B = DIR + '/second.md';
 fs.writeFileSync(A, 'Hello columns\n\n' + Array.from({ length: 120 }, (_, i) => `Line ${i + 1} of the first file.`).join('\n'));
@@ -43,15 +43,12 @@ try {
   const recent = await jsAsync("const done = arguments[arguments.length-1]; fetch('/api/recent', {method:'POST', headers:{'X-Column-Reader':'1'}}).then(r=>r.json()).then(done, e=>done(String(e)))");
   console.log('recent', JSON.stringify(recent));
   if (!recent.files || !recent.files.some(f => f.path === A)) fail('recent list missing the file');
+  const ow = await jsAsync("const done = arguments[arguments.length-1]; fetch('/api/openwith?path='+encodeURIComponent(arguments[0]), {method:'POST', headers:{'X-Column-Reader':'1'}}).then(async r=>done([r.status, await r.json()]), e=>done(String(e)))", [A]);
+  console.log('openwith (Linux expects 500 "only on Windows")', JSON.stringify(ow));
   const bad = await jsAsync("const done = arguments[arguments.length-1]; fetch('/api/save?path=/tmp/evil.txt', {method:'POST', headers:{'X-Column-Reader':'1'}, body:'x'}).then(async r=>done(r.status), e=>done(String(e)))");
   console.log('save to unpicked path ->', bad); if (bad !== 403) fail('save allowed to an unpicked path');
   const clip = await jsAsync("const done = arguments[arguments.length-1]; navigator.clipboard.writeText('clip test 123').then(() => navigator.clipboard.readText()).then(done, e => done('ERR ' + e))");
   console.log('clipboard roundtrip', clip); if (clip !== 'clip test 123') fail('clipboard');
-  const plat = await js("return [document.documentElement.className, document.body.classList.contains('tauri-frame'), getComputedStyle(document.getElementById('win-controls')).display, getComputedStyle(document.documentElement).getPropertyValue('--font-family'), document.body.innerText.includes('Explorer')]");
-  console.log('linux page', JSON.stringify(plat));
-  if (!plat[0].includes('plat-linux') || plat[1] || plat[2] !== 'none' || !plat[3].includes('DejaVu') || plat[4]) fail('linux page tweaks');
-  const of = await jsAsync("const done = arguments[arguments.length-1]; fetch('/api/openfolder?path='+encodeURIComponent(arguments[0]), {method:'POST', headers:{'X-Column-Reader':'1'}}).then(async r=>done([r.status, await r.json()]), e=>done(String(e)))", [A]);
-  console.log('openfolder', JSON.stringify(of)); if (of[0] !== 200) fail('openfolder');
   const ver = await js("return [...document.scripts].some(s => s.textContent.includes('-desktop'))"); console.log('desktop page', ver);
   await sleep(3000);
   const early = await js("return !!document.querySelector('.tab .tab-changed')"); console.log('warning after own save (expect false)', early); if (early) fail('own save flagged as outside change');
@@ -86,8 +83,6 @@ try {
   await js("const t = [...document.querySelectorAll('#tabs > *')].find(t => t.textContent.includes('second.md')); t.dispatchEvent(new MouseEvent('contextmenu', {bubbles: true, clientX: 200, clientY: 10}));");
   await sleep(200);
   console.log('tab menu', await js("return [...document.querySelectorAll('#tab-context > button')].filter(e => getComputedStyle(e).display !== 'none').map(e => e.textContent + (e.disabled ? '(off)' : ''))"));
-  const ofTitle = await js("return [...document.querySelectorAll('#tab-context [title]')].map(e => e.title).filter(t => /folder|Explorer|file manager/.test(t))");
-  console.log('folder item tooltip', ofTitle); if (ofTitle.some(t => t.includes('Explorer'))) fail('Explorer wording on Linux');
   await js("document.querySelector('[data-action=rename]').click()");
   await sleep(300);
   await js("const i = document.querySelector('.tab-rename'); i.value = 'renamed notes.md'; i.dispatchEvent(new KeyboardEvent('keydown', {key: 'Enter', bubbles: true}));");

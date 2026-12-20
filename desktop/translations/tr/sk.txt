@@ -1,0 +1,354 @@
+0	Vrátiť zmenu zobrazenia
+1	Znova vykonať zmenu zobrazenia
+2	Otvoriť súbory
+3	Nový súbor, otvoriť súbor alebo nedávne súbory
+4	Ponuka novej karty
+5	Otvoriť súbor TXT
+6	Otvoriť súbor TXT
+7	Založiť nový prázdny textový súbor
+8	Nový
+9	Uložiť (Ctrl+S)\nPravé tlačidlo: Uložiť ako…
+10	Uložiť
+11	Uložiť ako… (Ctrl+Shift+S)
+12	Uložiť ako
+13	Hľadať… (Ctrl+F)
+14	Hľadať
+15	Nahradiť… (Ctrl+Shift+F)
+16	Nahradiť
+17	Prejsť na riadok… (Ctrl+G)
+18	Prejsť na riadok
+19	Nie je načítaný žiadny súbor
+20	Max. šírka stĺpca
+21	Písmo
+22	Medzera
+23	Zapnúť alebo vypnúť zalamovanie slov pre všetky stĺpce (vlastné tlačidlo ↩ stĺpca má prednosť)
+24	Globálne
+25	zalamovanie
+26	Vyp.
+27	Zmenšiť písmo (pravým tlačidlom zmeníte krok)
+28	Zväčšiť písmo (pravým tlačidlom zmeníte krok)
+29	Typ písma
+30	Prehľadať text, nájsť nadpisy a pri každom pridať zlom stĺpca (vyberte, aké druhy nadpisov)
+31	Automatický zlom…
+32	Skryť čísla stĺpcov, oddeľovače, tlačidlá a čiary zlomov, posúvač a spodnú informačnú lištu (Ctrl+Tab)
+33	Čisté zobrazenie: Vyp.
+38	Nastavenia celej aplikácie
+39	Čítajte naprieč stĺpcami
+40	Otvorte obyčajný textový súbor tlačidlom + hore (alebo Ctrl+O), alebo ho presuňte do okna. Text tečie nadol každým stĺpcom a potom pokračuje v ďalšom. Všetky stĺpce majú spoločnú šírku podľa najširšieho textu, najviac do zvolenej maximálnej šírky. Stĺpec, ktorého veľkosť zmeníte, si ponechá vlastnú šírku.
+41	Zobrazenie nikdy nemení váš súbor.
+42	Zmeny textu (písanie, vystrihnutie, prilepenie, pridanie nadpisu) sú jediné, čo Uložiť zapíše do súboru, a majú vlastné vrátenie: Ctrl+Z / Ctrl+Y. Zmeny zobrazenia (šírky stĺpcov, zlomy stĺpcov, zalamovanie slov, typ písma, veľkosť písma, medzera) menia len to, ako sa súbor zobrazuje. Majú samostatné vrátenie, Ctrl+Shift+Z / Ctrl+Shift+Y, nikdy sa neukladajú do súboru a pre každý súbor sa pamätajú len vo vlastných údajoch aplikácie v tomto počítači.
+43	Kliknite kamkoľvek do textu a upravujte daný stĺpec, potom kliknite inam alebo stlačte Esc. Pravým tlačidlom na miesto v texte tam založíte nový stĺpec. Ukladajte tlačidlom Uložiť alebo Ctrl+S.
+44	Ťahaním pravého okraja stĺpca zmeníte jeho veľkosť. Pravým tlačidlom na okraj stĺpca obnovíte automatickú šírku alebo odstránite zlom stĺpca. Hrubý okraj označuje stĺpec, ktorého veľkosť ste zmenili; prerušovaný okraj označuje zlom stĺpca. Zalamovanie slov zapnete alebo vypnete na paneli nástrojov. Veľkosť písma zmeníte stiahnutím prstov na touchpade alebo posúvaním so stlačeným Ctrl. Medzi stĺpcami sa pohybujte vodorovným posúvačom, Shift + kolieskom myši alebo šípkami vľavo a vpravo.
+45	Posúvateľné textové stĺpce
+46	Pripravené
+47	Klik: obnoviť automatickú šírku tohto stĺpca\nPodržať: obnoviť automatickú šírku všetkých stĺpcov
+48	Obnoviť šírku stĺpca
+49	Klik: odstrániť zlom stĺpca pri tomto riadku\nPodržať: odstrániť všetky zlomy stĺpcov
+50	Odstrániť zlom stĺpca
+51	Uložiť ako…
+52	Znova otvoriť súbory z minulej relácie
+53	Nový súbor
+54	Otvoriť súbor…
+55	Nedávne súbory
+56	Otvoriť v inej aplikácii…
+57	Premenovať…
+58	Otvoriť priečinok so súborom
+59	Znova načítať súbor z disku
+60	Pridať zlom stĺpca pri každom nadpise s predvolenými typmi nadpisov (bez dialógu)
+61	Automatický zlom
+62	Obnoviť všetky nastavenia zobrazenia tohto súboru
+63	O aplikácii
+64	Zavrieť (Esc)
+65	Zavrieť
+66	Verzia
+67	Číta a upravuje obyčajné textové súbory rozložené do stĺpcov ako strany knihy: text tečie nadol jedným stĺpcom a ďalej do nasledujúceho a vy ním posúvate do strany. Môžete nastaviť šírky stĺpcov, zalamovanie slov pre súbor alebo stĺpec, začať nové stĺpce kdekoľvek (alebo pri každom nadpise) a pridávať vlastné nadpisy.
+68	Všetko prebieha vo vašom počítači. Aplikácia funguje offline a vaše súbory sa nikdy nenahrávajú.
+69	© 2026 Column TXT Viewer & Editor.
+70	Klávesové skratky
+71	Len tie, ktoré sú špecifické pre túto aplikáciu. Bežné (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C a ďalšie) fungujú, ako očakávate.
+72	Stĺpce a nadpisy (pri úprave stĺpca)
+73	Začať nový stĺpec pri kurzore
+74	Začať nový stĺpec na začiatku riadka
+75	Pridať váš nadpis pod tento riadok
+76	Začať nový stĺpec a pridať váš nadpis
+77	Dokončiť úpravu stĺpca
+78	Zobrazenie
+79	Vrátiť / znova vykonať zmenu zobrazenia (šírky, zalamovanie, zlomy, veľkosti), oddelene od vracania textu
+80	Čisté zobrazenie zap. / vyp.
+81	Myš
+82	Pravé tlačidlo na text
+83	Zlomy stĺpcov, Pridať nadpis, Ponuka nadpisov
+84	Pravé tlačidlo na čiaru stĺpca
+85	Obnoviť šírku, odstrániť zlom
+86	Ťahanie čiary stĺpca
+87	Zmeniť veľkosť stĺpca
+88	Podržanie tlačidla alebo položky ponuky
+89	Jeho akcia „Podržať“ (uvedená v popise)
+90	Pravé tlačidlo na kartu
+91	Otvoriť v, premenovať, priečinok, znova načítať, automatický zlom, obnoviť zobrazenie
+92	Pravé tlačidlo na ovládaciu lištu
+93	Priehľadnosť lišty a posúvača
+94	Pravé tlačidlo na A− / A+
+95	Krok veľkosti písma
+96	Uložiť zmeny?
+97	Neukladať
+98	Zrušiť
+99	Pridať nadpis
+100	Zrušiť: zavrieť a vrátiť zmeny (Esc)
+101	Vyberte jeden zo svojich nadpisov. „Pridať nadpis“ v kontextovej ponuke ho potom hneď pridá pod daný riadok (podržaním zároveň začnete nový stĺpec pri nadpise). Sem sa kedykoľvek vrátite cez „Ponuka nadpisov…“ v kontextovej ponuke.
+102	Vytvoriť nadpis
+103	Začať od:
+104	Plná šírka:
+105	Aké dlhé sú rady {fill}
+106	Nastavenia výplne:
+107	Šírka stĺpca
+108	Nastaviť počet
+109	Znakov v každom rade {fill}
+110	Znakov v každom rade výplne
+111	znakov v každom
+112	Číslo ďalšieho nadpisu {n} v tomto súbore:
+113	auto
+114	Nechajte prázdne, aby sa pokračovalo v číslovaní od nadpisu vyššie. Ďalšie nadpisy pokračujú od tohto.
+115	Text nadpisu
+116	Napíšte nadpis alebo začnite od niektorého vyššie. {n} sa stane číslom nadpisu; {fill:=} opakuje = do šírky aktuálneho stĺpca, {fill:=:10} ich vytvorí 10.
+117	Pridať do zoznamu →
+118	Vaše nadpisy
+119	Ponechať zmeny a zavrieť
+120	Uložiť a zavrieť
+121	Pridať vybraný nadpis pod riadok (stane sa nadpisom, ktorý pridáva „Pridať nadpis“)
+122	Pridať
+123	Pridať zlomy stĺpcov pri nadpisoch
+124	Začiarknite druhy riadkov, ktoré sa počítajú ako nadpisy. Každý začne nový stĺpec.
+125	Vybrať všetko
+126	Definovať nový typ nadpisu
+127	Názov
+128	Názov (voliteľný)
+129	Spôsob zhody
+130	Riadok začína
+131	Riadok obsahuje
+132	Celý riadok je
+133	Regulárny výraz
+134	Text alebo vzor
+135	napr. Epizóda, ***, Deň
+136	Rozlišovať veľkosť písmen
+137	Pridať typ
+138	Najprv odstrániť existujúce zlomy stĺpcov v tomto súbore
+139	Pridať zlomy
+140	Zobraziť nahradenie (Ctrl+Shift+F)
+141	Zobraziť nahradenie
+142	Predchádzajúca zhoda (Shift+Enter)
+143	Predchádzajúca zhoda
+144	Ďalšia zhoda (Enter)
+145	Ďalšia zhoda
+146	Nahradiť čím
+147	Nahradiť túto zhodu (Enter)
+148	Nahradiť všetky zhody (Ctrl+Alt+Enter)
+149	Nahradiť všetko
+150	Zlomiť stĺpec na začiatku riadka
+151	Zlomiť stĺpec tu
+152	Vytvárajte, upravujte a vyberajte nadpisy a nastavte ďalšie číslo {n}
+153	Ponuka nadpisov…
+154	Vystrihnúť
+155	Kopírovať
+156	Prilepiť
+157	Späť
+158	Znova
+159	Vybrať všetko
+160	one={n} znak|few={n} znaky|many={n} znaku|other={n} znakov
+161	one={n} stĺpec|few={n} stĺpce|many={n} stĺpca|other={n} stĺpcov
+162	one={n} zlom stĺpca|few={n} zlomy stĺpcov|many={n} zlomu stĺpcov|other={n} zlomov stĺpcov
+163	one=Pridať {n} zlom stĺpca|few=Pridať {n} zlomy stĺpcov|many=Pridať {n} zlomu stĺpcov|other=Pridať {n} zlomov stĺpcov
+164	one=Odstrániť {n} zlom stĺpca|few=Odstrániť {n} zlomy stĺpcov|many=Odstrániť {n} zlomu stĺpcov|other=Odstrániť {n} zlomov stĺpcov
+165	one=Vybraný {n} znak|few=Vybrané {n} znaky|many=Vybraných {n} znaku|other=Vybraných {n} znakov
+166	one=Pridaný {n} zlom stĺpca pri nadpisoch (staré zlomy odstránené)|few=Pridané {n} zlomy stĺpcov pri nadpisoch (staré zlomy odstránené)|many=Pridaných {n} zlomu stĺpcov pri nadpisoch (staré zlomy odstránené)|other=Pridaných {n} zlomov stĺpcov pri nadpisoch (staré zlomy odstránené)
+167	one=Pridaný {n} zlom stĺpca pri nadpisoch|few=Pridané {n} zlomy stĺpcov pri nadpisoch|many=Pridaných {n} zlomu stĺpcov pri nadpisoch|other=Pridaných {n} zlomov stĺpcov pri nadpisoch
+168	one=Nájdené: {n}|other=Nájdené: {n}
+169	one=Pridá sa {n} zlom stĺpca namiesto existujúcich.|few=Pridajú sa {n} zlomy stĺpcov namiesto existujúcich.|many=Pridá sa {n} zlomu stĺpcov namiesto existujúcich.|other=Pridá sa {n} zlomov stĺpcov namiesto existujúcich.
+170	one=Pridá sa {n} zlom stĺpca.|few=Pridajú sa {n} zlomy stĺpcov.|many=Pridá sa {n} zlomu stĺpcov.|other=Pridá sa {n} zlomov stĺpcov.
+171	one=Nie sú vybrané žiadne nadpisy; odstráni sa {n} existujúci zlom.|few=Nie sú vybrané žiadne nadpisy; odstránia sa {n} existujúce zlomy.|many=Nie sú vybrané žiadne nadpisy; odstráni sa {n} existujúceho zlomu.|other=Nie sú vybrané žiadne nadpisy; odstráni sa {n} existujúcich zlomov.
+172	one=Vystrihnutý {n} znak|few=Vystrihnuté {n} znaky|many=Vystrihnutých {n} znaku|other=Vystrihnutých {n} znakov
+173	one=Skopírovaný {n} znak|few=Skopírované {n} znaky|many=Skopírovaných {n} znaku|other=Skopírovaných {n} znakov
+174	one=Prilepený {n} znak|few=Prilepené {n} znaky|many=Prilepených {n} znaku|other=Prilepených {n} znakov
+175	one=Znova otvorený {n} súbor z minulej relácie.|few=Znova otvorené {n} súbory z minulej relácie.|many=Znova otvorených {n} súboru z minulej relácie.|other=Znova otvorených {n} súborov z minulej relácie.
+176	one=Nahradená {n} zhoda (Ctrl+Z vráti)|few=Nahradené {n} zhody (Ctrl+Z vráti)|many=Nahradených {n} zhody (Ctrl+Z vráti)|other=Nahradených {n} zhôd (Ctrl+Z vráti)
+177	Ťahaním zmeníte veľkosť tohto stĺpca
+178	Zmeniť veľkosť stĺpca {col}
+179	Klik: obnoviť automatickú šírku tohto stĺpca\nPodržať: obnoviť všetky stĺpce
+180	Obnoviť automatickú šírku stĺpca {col}
+181	Zalamovanie slov je pre tento stĺpec zapnuté (kliknutím vypnete)\nPodržať: všetky stĺpce sa znova riadia nastavením zalamovania na paneli nástrojov
+182	Zalamovanie slov je pre tento stĺpec vypnuté (kliknutím zapnete)\nPodržať: všetky stĺpce sa znova riadia nastavením zalamovania na paneli nástrojov
+183	Prepnúť zalamovanie slov pre stĺpec {col}
+184	Zalamovanie slov obnovené pre všetky stĺpce (zap.)
+185	Zalamovanie slov obnovené pre všetky stĺpce (vyp.)
+186	Klik: odstrániť tento zlom stĺpca\nPodržať: odstrániť všetky zlomy stĺpcov
+187	Odstrániť zlom stĺpca pred stĺpcom {col}
+188	Stĺpec {col} je skrytý, pretože obsahuje len prázdne riadky
+189	Stĺpce {cols} sú skryté, pretože obsahujú len prázdne riadky
+190	Ťahaním zmeníte veľkosť tohto stĺpca.\nPravým tlačidlom zobrazíte možnosti.
+191	Ukazovateľ: riadok {line}
+192	Kurzor: riadok {line}, stĺ. {col}
+193	(skrytých prázdnych: {n})
+194	neuložené zmeny
+195	Veľkosť písma
+196	Medzera medzi stĺpcami
+197	Max. šírka stĺpca
+198	Zalamovanie slov stĺpca
+199	Presunúť zlomy stĺpcov
+200	Len zmeny zobrazenia (veľkosť písma, typ písma, medzera, šírky, zalamovanie slov, zlomy stĺpcov).\nÚpravy textu používajú Ctrl+Z / Ctrl+Y.
+201	Vrátiť zmenu zobrazenia: {what}
+202	Vrátiť zmenu zobrazenia (nie je čo vrátiť)
+203	Znova vykonať zmenu zobrazenia: {what}
+204	Znova vykonať zmenu zobrazenia (nie je čo znova vykonať)
+205	Upraviť stĺpec {col}
+206	Úprava stĺpca {col}
+207	kliknite mimo alebo stlačte Esc na dokončenie · Ctrl+Enter zlomí stĺpec tu · Ctrl+Shift+Enter ho zlomí na začiatku riadka · Alt+Enter pridá nadpis pod tento riadok · Ctrl+Alt+Enter: zlomiť tu a pridať nadpis
+208	Prejsť na riadok (1–{max})
+209	Ctrl+C kopírovať · Ctrl+X vystrihnúť · Delete odstráni · písaním nahradíte
+210	tlačidlo ↶ v záhlaví okna vráti zmenu
+211	Prvá zhoda: {text}
+212	V tomto súbore nie sú žiadne riadky tohto typu
+213	Vaše typy nadpisov
+214	(rozlišovať veľkosť písmen)
+215	(neplatný)
+216	S týmito typmi nadpisov nie sú žiadne nové zlomy.
+217	Nadpis
+218	Ctrl+Z vráti
+219	NADPIS
+220	Kapitola
+221	Časť
+222	Zatiaľ žiadne nadpisy: pridajte jeden do zoznamu.
+223	Každý rad {fill} má {count} znakov bez ohľadu na šírku stĺpca. Zapisuje sa ako {fill:-:{count}}.
+224	Zodpovedá len šírke stĺpca, do ktorého ho pridáte, zmeranej pri pridaní. Neskôr sa veľkosť nemení.
+225	„Pridať nadpis“ teraz pridá: {header}
+226	Nepodarilo sa uložiť: {error}
+227	Stiahnuté namiesto uloženia na mieste, pretože {reason}.
+228	{name} obsahuje neuložené zmeny. Chcete ich pred zatvorením uložiť?
+229	Tento súbor obsahuje neuložené zmeny. Chcete ich pred zatvorením uložiť?
+230	Zavrieť {name}
+231	Tento súbor bol mimo aplikácie presunutý, premenovaný alebo odstránený.\nPoužite Uložiť ako, ak chcete zachovať tu zobrazený text.
+232	{name} obsahuje neuložené zmeny. Iná aplikácia otvorí naposledy uloženú verziu. Pokračovať?
+233	Hľadá sa {name} v počítači…
+234	Vyberte aplikáciu, v ktorej sa má {name} otvoriť.
+235	Ponuku Otvoriť v nemožno zobraziť: {error}
+236	Znova načítať {name} z disku? Neuložené zmeny budú nahradené (Ctrl+Z ich vráti).
+237	{name} nemožno znova načítať: {error}
+238	{name} je už aktuálny
+239	{name} znova načítaný z disku
+240	„{name}“ nemožno použiť ako názov súboru (nesmie byť prázdny ani obsahovať \ / : * ? " < > |).
+241	{name} nemožno premenovať: {error}
+242	{old} premenovaný na {name}
+243	Priečinok nemožno otvoriť: {error}
+244	tento súbor
+245	{name} nemožno otvoriť: {error}
+246	Znova otvoriť súbory z minulej relácie ({n})
+247	Znova otvorených {ok} z {total} súborov; {failed} nemožno otvoriť.
+248	nenájdené
+249	Odstrániť z nedávnych súborov
+250	Odstrániť {name} z nedávnych súborov
+251	Tento súbor nemožno otvoriť: {error}
+252	{name} nemožno prečítať.
+253	Veľkosť písma {size}px
+254	Krok veľkosti písma: {size}px
+255	Max. šírka stĺpca: {px} px ({pct} %)\nNajväčšia šírka, akú môže stĺpec mať. Stĺpce, ktorých veľkosť ste zmenili, si ponechajú vlastnú šírku.\nŤahaním zmeníte.
+256	Veľkosť písma: {px} px\nŤahaním zmeníte. Funguje aj Ctrl+koliesko alebo stiahnutie prstov na touchpade; pravým tlačidlom na A− / A+ zvolíte veľkosť kroku.
+257	Medzera medzi stĺpcami: {px} px\nŤahaním zmeníte.
+258	Jazyk
+259	Automaticky (jazyk počítača)
+260	Súbor nemožno otvoriť: {error}
+261	{i} z {total}
+262	Žiadne výsledky
+263	Nahradená 1 zhoda
+264	Stav šírky: Zmenené vami
+265	Stav šírky: Zdieľaná automatická šírka
+266	Stav šírky: Rovnaká šírka ako stĺpec, z ktorého pokračuje
+267	Stav zlomu: Zlom stĺpca začína ďalší stĺpec
+268	Stav zlomu: Bez zlomu
+269	zalamovanie zap.
+270	zalamovanie vyp.
+271	Zalamovanie zap.
+272	Zalamovanie vyp.
+273	Žiadna zmena zobrazenia na vrátenie
+274	Žiadna zmena zobrazenia na zopakovanie
+275	Nie je čo vrátiť
+276	Nie je čo znova vykonať
+277	Pridaný nadpis a začatý nový stĺpec
+278	Pridaný nadpis
+279	Uložené
+280	{name} uložený
+281	{name} stiahnutý
+282	Nastavenia zobrazenia {name} obnovené na predvolené a zlomy stĺpcov odstránené
+283	Nastavenia zobrazenia {name} obnovené na predvolené
+284	Čisté zobrazenie: Zap.
+285	Všetkým stĺpcom obnovená automatická šírka
+286	Prejsť
+287	Tento stĺpec je prázdny: skôr než začnete nový stĺpec, niečo doň napíšte.
+288	Toto je úplný začiatok textu: nový stĺpec nemôže začať pred ním.
+289	Tento riadok už začína svoj stĺpec: nad ním v stĺpci nie je nič na oddelenie.
+290	Nad týmto miestom je v stĺpci len prázdne miesto: zlom tu by zanechal prázdny stĺpec.
+291	Zlom stĺpca nemôže byť na úplnom začiatku ani konci textu.
+292	Pridať zlom stĺpca
+293	Riadky podčiarknuté === alebo ---
+294	Riadky začínajúce slovami Kapitola, Časť, Oddiel, Kniha, Dejstvo, Scéna, Prológ a podobnými
+295	Číslované nadpisy, napríklad „1. Úvod“ alebo „IV. Koniec“
+296	Krátke riadky VEĽKÝMI PÍSMENAMI
+297	Krátke riadky podobné titulom, ktoré stoja samostatne medzi prázdnymi riadkami
+298	Prázdne riadky (stĺpec začne prvým textom po každom prázdnom riadku)
+299	Nenašli sa žiadne nadpisy na zlomenie.
+300	Najprv otvorte súbor a potom v ňom vyhľadajte nadpisy.
+301	Začína
+302	Obsahuje
+303	Zrušiť výber
+304	Uložiť typ
+305	Napíšte text alebo vzor, ktorý riadok nadpisu obsahuje.
+306	Tento regulárny výraz nie je platný.
+307	napr. ^Deň \d+$
+308	Odstrániť všetky zlomy stĺpcov
+309	Všetky zlomy stĺpcov odstránené
+310	Začnite nadpis od tohto. Čiary sa prispôsobia aktuálnej šírke stĺpca, do ktorého ho pridáte, a túto dĺžku si potom ponechajú.
+311	Začnite nadpis od tohto
+312	Pridať nadpis
+313	Najprv napíšte nadpis (alebo začnite od niektorého druhu vyššie).
+314	Uložiť zmeny
+315	Ponuka nadpisov
+316	Najprv vytvorte nadpis, potom ho vyberte.
+317	Pravým tlačidlom na riadok textu zvolíte, kde začne nový stĺpec
+318	Pravým tlačidlom na riadok textu zvolíte, kam príde nadpis
+319	Klik: vybrať alebo vytvoriť nadpis na pridanie (zatiaľ nemáte predvolený nadpis)
+320	Klik: pridať vybraný nadpis pod tento riadok\nPodržať: začať nový stĺpec a pridať tam nadpis\nNadpis zmeníte v Ponuka nadpisov… nižšie\nPri písaní: Alt+Enter ho pridá pod riadok s kurzorom, Ctrl+Alt+Enter tam zároveň začne nový stĺpec
+321	Schránka tu nie je dostupná; použite namiesto toho Ctrl+C.
+322	Prehliadač nepovolil čítanie schránky. Kliknite do textu a stlačte Ctrl+V.
+323	V schránke nie je žiadny text na prilepenie.
+332	Textový súbor
+334	Tento súbor bol mimo aplikácie zmenený odvtedy, čo ste ho otvorili, znova načítali alebo uložili.\nKliknutím na ikonu načítate novú verziu (neuložené zmeny by boli nahradené).
+335	Tento súbor bol mimo aplikácie zmenený odvtedy, čo ste ho otvorili, znova načítali alebo uložili.\nKliknutím na ikonu načítate novú verziu.
+336	Neuložené zmeny
+337	Vybrať iný program na otvorenie tohto súboru („Otvoriť v programe“ vo Windows)
+338	Najprv tento súbor uložte: vo vašom počítači ešte nie je
+339	Zobraziť tento súbor v Prieskumníkovi
+340	Aplikácia nevie, v ktorom priečinku tento súbor je
+341	Premenovať tento súbor na disku
+342	Zmeniť názov, pod ktorým sa nový súbor uloží
+343	Znova prečítať súbor z disku (načíta zmeny vykonané v iných programoch)
+344	Najprv prepnite na túto kartu
+346	Tento súbor ešte nie je uložený vo vašom počítači, takže nie je čo znova načítať.
+347	Nový názov súboru
+350	Obnoviť nastavenia zobrazenia
+351	presunuté
+355	Žiadne nedávne súbory
+356	Vymazať nedávne súbory
+357	Nedávne súbory vymazané.
+358	Tento súbor nemožno otvoriť.
+359	Textové súbory
+360	Tento súbor nemožno prečítať.
+362	Zap.
+363	Krok veľkosti písma pre A− / A+
+364	1 (predvolené)
+365	Pozícia skoku pri posúvaní (od ľavého okraja)
+366	Kam zobrazenie umiestni čiaru stĺpca, keď za vás posúva: keď písanie alebo zlom z klávesnice začne nový stĺpec, keď vrátenie alebo opakovanie presunie kurzor mimo obrazovky a keď sa otvorí nový súbor.\n0 % = ľavý okraj, 50 % = stred obrazovky. Nastavenie celej aplikácie.
+367	Priehľadnosť ovládacej lišty a posúvača
+368	Vytvárajte, upravujte a vyberajte nadpisy
+372	Skryť nahradenie
+373	Najprv otvorte súbor.
+374	Otvoriť v
+375	Kapitola {n}
+376	Časť {n}

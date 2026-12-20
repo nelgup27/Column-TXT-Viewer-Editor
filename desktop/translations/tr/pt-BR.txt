@@ -1,0 +1,352 @@
+0	Desfazer alteração de visualização
+1	Refazer alteração de visualização
+2	Abrir arquivos
+3	Novo arquivo, abrir um arquivo ou arquivos recentes
+4	Menu de nova aba
+5	Abrir um arquivo TXT
+6	Abrir arquivo TXT
+7	Criar um novo arquivo de texto vazio
+8	Novo
+9	Salvar (Ctrl+S)\nClique direito: Salvar como…
+10	Salvar
+11	Salvar como… (Ctrl+Shift+S)
+12	Salvar como
+13	Localizar… (Ctrl+F)
+14	Localizar
+15	Substituir… (Ctrl+Shift+F)
+16	Substituir
+17	Ir para a linha… (Ctrl+G)
+18	Ir para a linha
+19	Nenhum arquivo carregado
+20	Largura máx. da coluna
+21	Fonte
+22	Espaço
+23	Ativar ou desativar a quebra de linha em todas as colunas (o botão ↩ de cada coluna tem prioridade)
+24	Quebra de linha
+25	global
+26	Não
+27	Diminuir a fonte (clique direito para mudar o passo)
+28	Aumentar a fonte (clique direito para mudar o passo)
+29	Tipo de letra
+30	Procurar títulos no texto e adicionar uma quebra de coluna em cada um (escolha os tipos de títulos)
+31	Quebra automática…
+32	Ocultar números de coluna, divisórias, botões e linhas de quebra, a barra de rolagem e a barra de informações inferior (Ctrl+Tab)
+33	Visualização limpa: Não
+38	Configurações do app
+39	Leia em colunas
+40	Abra um arquivo de texto com o botão + no topo (ou Ctrl+O), ou arraste-o para a janela. O texto desce por cada coluna e continua na próxima. Todas as colunas compartilham uma largura, definida pelo texto mais largo, até a largura máxima escolhida. Uma coluna que você redimensiona mantém sua própria largura.
+41	Sua visualização nunca altera seu arquivo.
+42	As alterações de texto (digitar, recortar, colar, adicionar um título) são a única coisa que Salvar grava no arquivo, e elas têm seu próprio desfazer: Ctrl+Z / Ctrl+Y. As alterações de visualização (larguras de coluna, quebras de coluna, quebra de linha, tipo de letra, tamanho da fonte, espaço) só mudam como o arquivo é exibido. Elas têm um desfazer separado, Ctrl+Shift+Z / Ctrl+Shift+Y, nunca são salvas no arquivo e são lembradas para cada arquivo apenas nos dados do próprio app neste computador.
+43	Clique em qualquer lugar do texto para editar essa coluna; depois clique em outro lugar ou pressione Esc para terminar. Clique com o botão direito em um ponto para começar ali uma nova coluna. Salve com o botão Salvar ou Ctrl+S.
+44	Arraste a borda direita de uma coluna para redimensioná-la. Clique com o botão direito na borda de uma coluna para restaurar a largura automática ou remover uma quebra de coluna. Uma borda grossa marca uma coluna que você redimensionou; uma borda tracejada marca uma quebra de coluna. Ative ou desative a quebra de linha na barra de ferramentas. Faça pinça no touchpad ou segure Ctrl e role para mudar o tamanho da fonte. Use a barra de rolagem horizontal, Shift + roda do mouse ou as setas para a esquerda e para a direita para passar de uma coluna a outra.
+45	Colunas de texto roláveis
+46	Pronto
+47	Clique: redefinir esta coluna para a largura automática\nSegurar: redefinir todas as colunas para a largura automática
+48	Redefinir largura da coluna
+49	Clique: remover a quebra de coluna nesta linha\nSegurar: remover todas as quebras de coluna
+50	Remover quebra de coluna
+51	Salvar como…
+52	Reabrir arquivos da última sessão
+53	Novo arquivo
+54	Abrir arquivo…
+55	Arquivos recentes
+56	Abrir com outro app…
+57	Renomear…
+58	Abrir pasta do arquivo
+59	Recarregar arquivo do disco
+60	Adicionar uma quebra de coluna em cada título, com os tipos de título padrão (sem caixa de diálogo)
+61	Quebra automática
+62	Redefinir todas as configurações de visualização deste arquivo
+63	Sobre
+64	Fechar (Esc)
+65	Fechar
+66	Versão
+67	Lê e edita arquivos de texto simples dispostos em colunas, como as páginas de um livro: o texto desce por uma coluna e segue para a próxima, e você o percorre rolando para o lado. Você pode definir larguras de coluna, quebra de linha por arquivo ou por coluna, começar novas colunas onde quiser (ou em cada título) e adicionar seus próprios títulos.
+68	Tudo acontece no seu computador. O app funciona offline e seus arquivos nunca são enviados para a internet.
+69	© 2026 Column TXT Viewer & Editor.
+70	Atalhos
+71	Apenas os exclusivos deste app. Os comuns (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C etc.) funcionam como você espera.
+72	Colunas e títulos (ao editar uma coluna)
+73	Começar uma nova coluna no cursor
+74	Começar uma nova coluna no início da linha
+75	Adicionar seu título abaixo desta linha
+76	Começar uma nova coluna e adicionar seu título
+77	Terminar de editar a coluna
+78	Visualização
+79	Desfazer / refazer uma alteração de visualização (larguras, quebra, quebras de coluna, tamanhos), separado do desfazer do texto
+80	Visualização limpa sim / não
+81	Mouse
+82	Clique direito no texto
+83	Quebras de coluna, Adicionar título, Menu de títulos
+84	Clique direito em uma linha de coluna
+85	Redefinir largura, remover uma quebra
+86	Arrastar uma linha de coluna
+87	Redimensionar a coluna
+88	Segurar um botão ou item de menu
+89	Sua ação “Segurar” (indicada na dica)
+90	Clique direito em uma aba
+91	Abrir com, renomear, pasta, recarregar, quebra automática, redefinir visualização
+92	Clique direito na barra de controles
+93	Opacidade da barra e da barra de rolagem
+94	Clique direito em A− / A+
+95	Passo do tamanho da fonte
+96	Salvar as alterações?
+97	Não salvar
+98	Cancelar
+99	Adicionar título
+100	Cancelar: fechar e desfazer as alterações (Esc)
+101	Escolha um dos seus títulos. “Adicionar título” no menu do clique direito o adiciona na hora abaixo dessa linha (segure para também começar uma nova coluna no título). Volte aqui quando quiser com “Menu de títulos…” no menu do clique direito.
+102	Criar um título
+103	Começar de:
+104	Largura total:
+105	Comprimento das sequências {fill}
+106	Configurações de preenchimento:
+107	Largura da coluna
+108	Quantidade fixa
+109	Caracteres em cada sequência {fill}
+110	Caracteres em cada sequência de preenchimento
+111	caracteres cada
+112	Número do próximo título {n} neste arquivo:
+113	auto
+114	Deixe vazio para continuar contando a partir do título acima. Os títulos seguintes continuam contando a partir deste.
+115	Texto do título
+116	Digite o título ou comece por um dos de cima. {n} vira o número do título; {fill:=} repete = até a largura atual da coluna, {fill:=:10} coloca 10.
+117	Adicionar à lista →
+118	Seus títulos
+119	Manter as alterações e fechar
+120	Salvar e fechar
+121	Adicionar o título escolhido abaixo da linha (ele passa a ser o título que “Adicionar título” adiciona)
+122	Adicionar
+123	Adicionar quebras de coluna nos títulos
+124	Marque os tipos de linhas que contam como títulos. Cada um começa uma nova coluna.
+125	Selecionar tudo
+126	Definir um novo tipo de título
+127	Nome
+128	Nome (opcional)
+129	Como comparar
+130	A linha começa com
+131	A linha contém
+132	A linha inteira é
+133	Expressão regular
+134	Texto ou padrão
+135	ex.: Episódio, ***, Dia
+136	Diferenciar maiúsculas e minúsculas
+137	Adicionar tipo
+138	Remover antes as quebras de coluna existentes deste arquivo
+139	Adicionar quebras
+140	Mostrar substituir (Ctrl+Shift+F)
+141	Mostrar substituir
+142	Resultado anterior (Shift+Enter)
+143	Resultado anterior
+144	Próximo resultado (Enter)
+145	Próximo resultado
+146	Substituir por
+147	Substituir este resultado (Enter)
+148	Substituir todos os resultados (Ctrl+Alt+Enter)
+149	Substituir tudo
+150	Quebrar coluna no início da linha
+151	Quebrar coluna aqui
+152	Crie, edite e escolha seus títulos, e defina o próximo número {n}
+153	Menu de títulos…
+154	Recortar
+155	Copiar
+156	Colar
+157	Desfazer
+158	Refazer
+159	Selecionar tudo
+160	one={n} caractere|other={n} caracteres
+161	one={n} coluna|other={n} colunas
+162	one={n} quebra de coluna|other={n} quebras de coluna
+163	one=Adicionar {n} quebra de coluna|other=Adicionar {n} quebras de coluna
+164	one=Remover {n} quebra de coluna|other=Remover {n} quebras de coluna
+165	one={n} caractere selecionado|other={n} caracteres selecionados
+166	one={n} quebra de coluna adicionada nos títulos (quebras antigas removidas)|other={n} quebras de coluna adicionadas nos títulos (quebras antigas removidas)
+167	one={n} quebra de coluna adicionada nos títulos|other={n} quebras de coluna adicionadas nos títulos
+168	one={n} encontrado|other={n} encontrados
+169	one={n} quebra de coluna será adicionada, substituindo as existentes.|other={n} quebras de coluna serão adicionadas, substituindo as existentes.
+170	one={n} quebra de coluna será adicionada.|other={n} quebras de coluna serão adicionadas.
+171	one=Nenhum título selecionado; {n} quebra existente será removida.|other=Nenhum título selecionado; {n} quebras existentes serão removidas.
+172	one={n} caractere recortado|other={n} caracteres recortados
+173	one={n} caractere copiado|other={n} caracteres copiados
+174	one={n} caractere colado|other={n} caracteres colados
+175	one={n} arquivo da última sessão reaberto.|other={n} arquivos da última sessão reabertos.
+176	one={n} resultado substituído (Ctrl+Z desfaz)|other={n} resultados substituídos (Ctrl+Z desfaz)
+177	Arraste para redimensionar esta coluna
+178	Redimensionar a coluna {col}
+179	Clique: redefinir esta coluna para a largura automática\nSegurar: redefinir todas as colunas
+180	Redefinir a coluna {col} para a largura automática
+181	A quebra de linha está ativada nesta coluna (clique para desativar)\nSegurar: todas as colunas voltam a seguir a quebra de linha da barra de ferramentas
+182	A quebra de linha está desativada nesta coluna (clique para ativar)\nSegurar: todas as colunas voltam a seguir a quebra de linha da barra de ferramentas
+183	Ativar ou desativar a quebra de linha da coluna {col}
+184	Quebra de linha redefinida em todas as colunas (ativada)
+185	Quebra de linha redefinida em todas as colunas (desativada)
+186	Clique: remover esta quebra de coluna\nSegurar: remover todas as quebras de coluna
+187	Remover a quebra de coluna antes da coluna {col}
+188	A coluna {col} está oculta porque só tem linhas em branco
+189	As colunas {cols} estão ocultas porque só têm linhas em branco
+190	Arraste para redimensionar esta coluna.\nClique direito para ver as opções.
+191	Ponteiro: linha {line}
+192	Cursor: linha {line}, col. {col}
+193	({n} vazias ocultas)
+194	alterações não salvas
+195	Tamanho da fonte
+196	Espaço entre colunas
+197	Largura máx. da coluna
+198	Quebra de linha da coluna
+199	Mover quebras de coluna
+200	Somente alterações de visualização (fonte, tipo de letra, espaço, larguras, quebra de linha, quebras de coluna).\nEdições de texto usam Ctrl+Z / Ctrl+Y.
+201	Desfazer alteração de visualização: {what}
+202	Desfazer alteração de visualização (nada para desfazer)
+203	Refazer alteração de visualização: {what}
+204	Refazer alteração de visualização (nada para refazer)
+205	Editar a coluna {col}
+206	Editando a coluna {col}
+207	clique fora ou pressione Esc para terminar · Ctrl+Enter quebra a coluna aqui · Ctrl+Shift+Enter a quebra no início da linha · Alt+Enter adiciona um título abaixo desta linha · Ctrl+Alt+Enter: quebrar aqui e adicionar título
+208	Ir para a linha (1–{max})
+209	Ctrl+C copia · Ctrl+X recorta · Delete remove · digite para substituir
+210	o botão ↶ na barra de título desfaz
+211	Primeiro resultado: {text}
+212	Nenhuma linha deste tipo neste arquivo
+213	Seus tipos de título
+214	(diferenciar maiúsculas e minúsculas)
+215	(inválido)
+216	Nenhuma quebra nova com estes tipos de título.
+217	Título
+218	Ctrl+Z desfaz
+219	TÍTULO
+220	Capítulo
+221	Parte
+222	Ainda não há títulos: adicione um à lista.
+223	Cada sequência {fill} tem {count} caracteres, seja qual for a largura da coluna. Escrito como {fill:-:{count}}.
+224	Só corresponde à largura da coluna onde você o adiciona, medida ao adicionar. Não muda de tamanho depois.
+225	“Adicionar título” agora adiciona: {header}
+226	Não foi possível salvar: {error}
+227	Baixado em vez de salvo no lugar porque {reason}.
+228	{name} tem alterações não salvas. Deseja salvá-las antes de fechar?
+229	Este arquivo tem alterações não salvas. Deseja salvá-las antes de fechar?
+230	Fechar {name}
+231	Este arquivo foi movido, renomeado ou excluído fora do app.\nUse Salvar como para manter o texto mostrado aqui.
+232	{name} tem alterações não salvas. O outro app abrirá a última versão salva. Continuar?
+233	Procurando {name} no seu computador…
+234	Escolha um app para abrir {name}.
+235	Não foi possível mostrar Abrir com: {error}
+236	Recarregar {name} do disco? Suas alterações não salvas serão substituídas (Ctrl+Z as traz de volta).
+237	Não foi possível recarregar {name}: {error}
+238	{name} já está atualizado
+239	{name} recarregado do disco
+240	“{name}” não pode ser usado como nome de arquivo (não pode estar vazio nem conter \ / : * ? " < > |).
+241	Não foi possível renomear {name}: {error}
+242	{old} renomeado para {name}
+243	Não foi possível abrir a pasta: {error}
+244	este arquivo
+245	Não foi possível abrir {name}: {error}
+246	Reabrir arquivos da última sessão ({n})
+247	{ok} de {total} arquivos reabertos; {failed} não puderam ser abertos.
+248	não encontrado
+249	Remover dos arquivos recentes
+250	Remover {name} dos arquivos recentes
+251	Não foi possível abrir esse arquivo: {error}
+252	Não foi possível ler {name}.
+253	Tamanho da fonte {size}px
+254	Passo do tamanho da fonte: {size}px
+255	Largura máx. da coluna: {px} px ({pct}%)\nA maior largura que uma coluna pode ter. Colunas que você redimensionou mantêm sua própria largura.\nArraste para mudar.
+256	Tamanho da fonte: {px} px\nArraste para mudar. Ctrl+roda ou pinça no touchpad também funcionam; clique direito em A− / A+ para escolher o passo.
+257	Espaço entre colunas: {px} px\nArraste para mudar.
+258	Idioma
+259	Automático (idioma do computador)
+260	Não foi possível abrir o arquivo: {error}
+261	{i} de {total}
+262	Nenhum resultado
+263	1 resultado substituído
+264	Status da largura: Redimensionada por você
+265	Status da largura: Largura automática compartilhada
+266	Status da largura: Mesma largura da coluna de onde o texto continua
+267	Status da quebra: Uma quebra de coluna começa a próxima coluna
+268	Status da quebra: Sem quebra
+269	quebra de linha ativada
+270	quebra de linha desativada
+271	Quebra de linha ativada
+272	Quebra de linha desativada
+273	Nenhuma alteração de visualização para desfazer
+274	Nenhuma alteração de visualização para refazer
+275	Nada para desfazer
+276	Nada para refazer
+277	Título adicionado e nova coluna começada ali
+278	Título adicionado
+279	Salvo
+280	{name} salvo
+281	{name} baixado
+282	Configurações de visualização de {name} redefinidas para o padrão e quebras de coluna removidas
+283	Configurações de visualização de {name} redefinidas para o padrão
+284	Visualização limpa: Sim
+285	Todas as colunas redefinidas para a largura automática
+286	Ir
+287	Esta coluna está vazia: escreva algo nela antes de começar uma nova coluna.
+288	Este é o início do texto: uma nova coluna não pode começar antes dele.
+289	Esta linha já começa sua coluna: não há nada acima dela na coluna para separar.
+290	Só há espaço vazio acima deste ponto na coluna: uma quebra aqui deixaria uma coluna vazia.
+291	Uma quebra de coluna não pode ficar bem no início nem no fim do texto.
+292	Adicionar quebra de coluna
+293	Linhas sublinhadas com === ou ---
+294	Linhas que começam com Chapter, Part, Section, Book, Act, Scene, Prologue e palavras parecidas
+295	Títulos numerados, como “1. Introdução” ou “IV. O fim”
+296	Linhas curtas EM MAIÚSCULAS
+297	Linhas curtas tipo título, sozinhas entre linhas em branco
+298	Linhas vazias (uma coluna começa no primeiro texto após cada linha vazia)
+299	Nenhum título encontrado para quebrar.
+300	Abra um arquivo primeiro e depois procure os títulos nele.
+301	Começa com
+302	Contém
+303	Desmarcar tudo
+304	Salvar tipo
+305	Digite o texto ou padrão que uma linha de título tem.
+306	Essa expressão regular não é válida.
+307	ex.: ^Dia \d+$
+308	Remover todas as quebras de coluna
+309	Todas as quebras de coluna removidas
+310	Comece seu título a partir disto. As linhas são ajustadas à largura atual da coluna onde você o adiciona e mantêm esse comprimento depois.
+311	Comece seu título a partir disto
+312	Adicionar título
+313	Digite o título primeiro (ou comece por um dos tipos acima).
+314	Salvar alterações
+315	Menu de títulos
+316	Crie um título primeiro e depois escolha-o.
+317	Clique com o botão direito em uma linha de texto para escolher onde a nova coluna começa
+318	Clique com o botão direito em uma linha de texto para escolher onde o título vai
+319	Clique: escolher ou criar o título a adicionar (você ainda não tem um título padrão)
+320	Clique: adicionar o título escolhido abaixo desta linha\nSegurar: começar uma nova coluna e adicionar o título ali\nMude o título com Menu de títulos… abaixo\nAo digitar: Alt+Enter o adiciona abaixo da linha do cursor, Ctrl+Alt+Enter também começa ali uma nova coluna
+321	A área de transferência não está disponível aqui; use Ctrl+C.
+322	O navegador não permitiu ler a área de transferência. Clique no texto e pressione Ctrl+V.
+323	A área de transferência não tem texto para colar.
+332	Arquivo de texto
+334	Este arquivo foi alterado fora do app desde que você o abriu, recarregou ou salvou.\nClique neste ícone para carregar a nova versão (suas alterações não salvas seriam substituídas).
+335	Este arquivo foi alterado fora do app desde que você o abriu, recarregou ou salvou.\nClique neste ícone para carregar a nova versão.
+336	Alterações não salvas
+337	Escolher outro programa para abrir este arquivo (“Abrir com” do Windows)
+338	Salve este arquivo primeiro: ele ainda não está no seu computador
+339	Mostrar este arquivo no Explorador de Arquivos
+340	O app não sabe em qual pasta este arquivo está
+341	Renomear este arquivo no disco
+342	Mudar o nome com que este novo arquivo será salvo
+343	Ler o arquivo de novo do disco (pega alterações feitas em outros programas)
+344	Mude para esta aba primeiro
+346	Este arquivo ainda não está salvo no seu computador, então não há nada para recarregar.
+347	Nome do novo arquivo
+350	Redefinir configurações de visualização
+351	arrastado
+355	Nenhum arquivo recente
+356	Limpar arquivos recentes
+357	Arquivos recentes limpos.
+358	Não foi possível abrir esse arquivo.
+359	Arquivos de texto
+360	Não foi possível ler esse arquivo.
+362	Sim
+363	Passo do tamanho da fonte para A− / A+
+364	1 (padrão)
+365	Posição do salto de rolagem (a partir da borda esquerda)
+366	Onde a visualização coloca a linha de uma coluna quando rola por você: quando digitar ou uma quebra pelo teclado começa uma nova coluna, quando desfazer ou refazer tira o cursor da tela e quando um novo arquivo é aberto.\n0% = a borda esquerda, 50% = o meio da tela. Configuração de todo o app.
+367	Opacidade da barra de controles e da barra de rolagem
+368	Crie, edite e escolha seus títulos
+372	Ocultar substituir
+373	Abra um arquivo primeiro.
+374	Abrir com

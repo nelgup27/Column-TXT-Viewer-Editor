@@ -1,0 +1,24 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await b.newPage({ viewport: { width: 1400, height: 900 }, locale: 'en-US' }); const errs = [];
+p.on('pageerror', e => errs.push(String(e))); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html'); await p.waitForTimeout(500);
+await p.setInputFiles('#file', { name: 'Story.txt', mimeType: 'text/plain', buffer: Buffer.from('Chapter 1\n\nIt was a dark night.\n'.repeat(40)) });
+await p.waitForTimeout(700);
+const show = async () => { await p.mouse.move(600, 500); await p.mouse.move(600, 18); await p.mouse.move(610, 20); await p.waitForTimeout(400); };
+await show(); await p.click('#app-settings'); await p.waitForTimeout(300);
+console.log('options', await p.$$eval('#popover .pop-lang option', o => o.length), await p.$eval('#popover .pop-lang', s => s.value));
+await p.selectOption('#popover .pop-lang', 'de'); await p.waitForTimeout(800);
+console.log('de status:', await p.textContent('#status'), '| heading:', await p.textContent('#popover .pop-heading'), '| scan:', await p.textContent('#scan-headers'));
+await p.mouse.click(700, 600); await p.waitForTimeout(200);
+await show(); await p.click('#app-settings'); await p.waitForTimeout(300);
+await p.selectOption('#popover .pop-lang', 'ja'); await p.waitForTimeout(800);
+console.log('ja status:', await p.textContent('#status'), '| scan:', await p.textContent('#scan-headers'));
+await p.selectOption('#popover .pop-lang', 'en'); await p.waitForTimeout(800);
+console.log('en status:', await p.textContent('#status'), '| scan:', await p.textContent('#scan-headers'), '| title:', await p.getAttribute('#save', 'title'));
+// reload keeps the pick
+await p.selectOption('#popover .pop-lang', 'ru'); await p.waitForTimeout(500);
+await p.reload(); await p.waitForTimeout(600);
+console.log('after reload lang', await p.evaluate(() => document.documentElement.lang), await p.textContent('#empty h2, #empty h1').catch(() => '?'));
+await p.evaluate(() => localStorage.removeItem('column-txt-lang'));
+console.log('errors', errs); await b.close();
