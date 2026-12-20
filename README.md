@@ -1,31 +1,42 @@
 # Column TXT Viewer & Editor
 
-An offline text reader and editor for Windows that lays plain-text files out in
-newspaper-style columns you scroll through sideways. Open a `.txt`, `.md`, `.log` or
-any other text file and it flows into resizable columns; click anywhere to edit, break
-columns where you want them, add headers, and save straight back to the same file.
+**A text viewer first, an editor second.**
+
+Column TXT Viewer & Editor is an offline Windows app for *reading* plain-text files
+comfortably. It lays a `.txt`, `.md`, `.log` or any other text file out in
+newspaper-style columns, like the pages of a book, and you scroll sideways through
+them. When you do need to change something, you can click and edit right where you
+are, and save back to the same file.
 
 Nothing is uploaded: files are read and written on your own computer.
 
 ![Reading a file in columns](docs/screenshots/1-reading-columns.png)
 
-## Features
+## Reading
 
-- **Columns you control.** Text flows across columns that you can resize by dragging
-  their lines, with a shared automatic width, a maximum column width, and per-column or
-  global word wrap.
-- **Edit in place.** Click any line to edit it. Typing past the bottom of a column flows
-  into the next one. Save (Ctrl+S) writes back to the original file.
+- **Text in columns.** Long files flow down one column and on into the next, so wide
+  screens are used for reading instead of empty space.
+- **A view you control.** Drag column lines to resize them, set a maximum column width,
+  gap, typeface and font size (touchpad pinch or Ctrl+wheel), and turn word wrap on or
+  off for the whole file or for one column.
+- **Columns where you want them.** Start a new column at any line, or automatically at
+  every header (Auto break).
+- **Your view is remembered** per file: widths, wrap, typeface, font size and scroll
+  position. View changes have their own undo (Ctrl+Shift+Z / Ctrl+Shift+Y) and are
+  never saved into your file.
+- **Tabs** for several files, recent files, reopen last session, drag-and-drop, find,
+  and go to line.
+- Dark theme, Consolas by default, and a clean view (Ctrl+Tab) that hides column numbers,
+  dividers and the info bar.
+
+## Editing, when you need it
+
+- **Click any line to edit it.** Typing past the bottom of a column flows into the next
+  one. Save (Ctrl+S) writes back to the original file.
 - **Column breaks and headers.** Right-click text for "Break column at beginning of line"
   and "Break column here", or use Ctrl+Enter / Ctrl+Shift+Enter. The Header menu keeps
   your own header styles, with auto numbering (`{n}`) and full-width fills.
-- **Tabs.** Several files at once, recent files, reopen last session, drag-and-drop,
-  and "Open with another app".
-- **Find and replace**, go to line, common editor shortcuts, and a separate undo
-  history for view changes (Ctrl+Shift+Z / Ctrl+Shift+Y), which are never saved into
-  your file.
-- **Remembers each file's view**: typeface, font size, widths, wrap and scroll position.
-- Dark theme, Consolas by default, touchpad pinch or Ctrl+wheel for font size.
+- Find and replace, and the usual editor shortcuts.
 
 | | |
 |---|---|
