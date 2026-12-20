@@ -1,0 +1,354 @@
+0	Görünüm değişikliğini geri al
+1	Görünüm değişikliğini yinele
+2	Dosyaları aç
+3	Yeni dosya, dosya aç veya son dosyalar
+4	Yeni sekme menüsü
+5	Bir TXT dosyası aç
+6	TXT dosyası aç
+7	Yeni, boş bir metin dosyası başlat
+8	Yeni
+9	Kaydet (Ctrl+S)\nSağ tık: Farklı kaydet…
+10	Kaydet
+11	Farklı kaydet… (Ctrl+Shift+S)
+12	Farklı kaydet
+13	Bul… (Ctrl+F)
+14	Bul
+15	Değiştir… (Ctrl+Shift+F)
+16	Değiştir
+17	Satıra git… (Ctrl+G)
+18	Satıra git
+19	Dosya yüklenmedi
+20	En fazla sütun genişliği
+21	Yazı boyutu
+22	Aralık
+23	Tüm sütunlar için sözcük kaydırmayı aç veya kapat (her sütunun kendi ↩ düğmesi önceliklidir)
+24	Genel
+25	sözcük kaydırma
+26	Kapalı
+27	Yazı boyutunu küçült (adımı değiştirmek için sağ tıklayın)
+28	Yazı boyutunu büyüt (adımı değiştirmek için sağ tıklayın)
+29	Yazı tipi
+30	Metinde başlıkları tara ve her birine sütun sonu ekle (hangi tür başlıklar olacağını seçin)
+31	Otomatik sütun sonu…
+32	Sütun numaralarını, ayırıcıları, düğmeleri ve sütun sonu çizgilerini, kaydırma çubuğunu ve alttaki bilgi çubuğunu gizle (Ctrl+Tab)
+33	Sade görünüm: Kapalı
+38	Uygulama Geneli Ayarlar
+39	Sütunlar boyunca okuyun
+40	Üstteki + düğmesiyle (veya Ctrl+O) bir düz metin dosyası açın ya da pencereye sürükleyin. Metin her sütunda aşağı doğru akar, sonra bir sonrakinde devam eder. Tüm sütunlar, en geniş metne göre belirlenen tek bir genişliği paylaşır; bu genişlik seçtiğiniz en fazla genişliği aşmaz. Boyutunu değiştirdiğiniz bir sütun kendi genişliğini korur.
+41	Görünümünüz dosyanızı asla değiştirmez.
+42	Kaydet'in dosyaya yazdığı tek şey metin değişiklikleridir (yazma, kesme, yapıştırma, başlık ekleme) ve bunların kendi geri alması vardır: Ctrl+Z / Ctrl+Y. Görünüm değişiklikleri (sütun genişlikleri, sütun sonları, sözcük kaydırma, yazı tipi, yazı boyutu, aralık) yalnızca dosyanın nasıl gösterildiğini değiştirir. Bunların ayrı bir geri alması vardır, Ctrl+Shift+Z / Ctrl+Shift+Y; dosyaya asla kaydedilmezler ve her dosya için yalnızca bu bilgisayardaki uygulamanın kendi verilerinde hatırlanırlar.
+43	O sütunu düzenlemek için metinde herhangi bir yere tıklayın, bitirmek için başka bir yere tıklayın veya Esc'ye basın. Orada yeni bir sütun başlatmak için bir noktaya sağ tıklayın. Kaydet düğmesiyle veya Ctrl+S ile kaydedin.
+44	Boyutunu değiştirmek için herhangi bir sütunun sağ kenarını sürükleyin. Otomatik genişliği geri yüklemek veya bir sütun sonunu kaldırmak için sütun kenarına sağ tıklayın. Kalın kenar, boyutunu değiştirdiğiniz sütunu; kesikli kenar ise sütun sonunu gösterir. Sözcük kaydırmayı araç çubuğundan açıp kapatın. Yazı boyutunu değiştirmek için dokunmatik yüzeyde parmaklarınızı kıstırın veya Ctrl'yi basılı tutup kaydırın. Sütunlar arasında gezinmek için yatay kaydırma çubuğunu, Shift + fare tekerleğini veya sol ve sağ ok tuşlarını kullanın.
+45	Kaydırılabilir metin sütunları
+46	Hazır
+47	Tıkla: bu sütunu otomatik genişliğe sıfırla\nBasılı tut: tüm sütunları otomatik genişliğe sıfırla
+48	Sütun genişliğini sıfırla
+49	Tıkla: bu satırdaki sütun sonunu kaldır\nBasılı tut: tüm sütun sonlarını kaldır
+50	Sütun sonunu kaldır
+51	Farklı kaydet…
+52	Son oturumdaki dosyaları yeniden aç
+53	Yeni dosya
+54	Dosya aç…
+55	Son dosyalar
+56	Başka bir uygulamayla aç…
+57	Yeniden adlandır…
+58	Bulunduğu klasörü aç
+59	Dosyayı diskten yeniden yükle
+60	Varsayılan başlık türlerini kullanarak her başlığa sütun sonu ekle (iletişim kutusu yok)
+61	Otomatik sütun sonu
+62	Bu dosyanın tüm görünüm ayarlarını sıfırla
+63	Hakkında
+64	Kapat (Esc)
+65	Kapat
+66	Sürüm
+67	Düz metin dosyalarını bir kitabın sayfaları gibi sütunlar halinde okur ve düzenler: metin bir sütunda aşağı akar ve sonrakine geçer, siz de yana doğru kaydırarak ilerlersiniz. Sütun genişliklerini, dosya veya sütun başına sözcük kaydırmayı ayarlayabilir, istediğiniz yerde (veya her başlıkta) yeni sütunlar başlatabilir ve kendi başlıklarınızı ekleyebilirsiniz.
+68	Her şey bilgisayarınızda gerçekleşir. Uygulama çevrimdışı çalışır ve dosyalarınız asla yüklenmez.
+69	© 2026 Column TXT Viewer & Editor.
+70	Kısayollar
+71	Yalnızca bu uygulamaya özel olanlar. Alışılmış olanlar (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C vb.) beklediğiniz gibi çalışır.
+72	Sütunlar ve başlıklar (bir sütunu düzenlerken)
+73	İmleçte yeni bir sütun başlat
+74	Satırın başında yeni bir sütun başlat
+75	Başlığınızı bu satırın altına ekle
+76	Yeni bir sütun başlat ve başlığınızı ekle
+77	Sütunu düzenlemeyi bitir
+78	Görünüm
+79	Bir görünüm değişikliğini (genişlikler, kaydırma, sütun sonları, boyutlar) geri al / yinele; metin geri almasından ayrıdır
+80	Sade görünüm açık / kapalı
+81	Fare
+82	Metne sağ tıklayın
+83	Sütun sonları, Başlık ekle, Başlık menüsü
+84	Bir sütun çizgisine sağ tıklayın
+85	Genişliği sıfırla, sütun sonunu kaldır
+86	Bir sütun çizgisini sürükleyin
+87	Sütunu yeniden boyutlandır
+88	Bir düğmeyi veya menü öğesini basılı tutun
+89	"Basılı tut" eylemi (araç ipucunda gösterilir)
+90	Bir sekmeye sağ tıklayın
+91	Birlikte aç, yeniden adlandır, klasör, yeniden yükle, otomatik sütun sonu, görünümü sıfırla
+92	Kontrol çubuğuna sağ tıklayın
+93	Çubuk ve kaydırma çubuğu opaklığı
+94	A− / A+'ya sağ tıklayın
+95	Yazı boyutu adımı
+96	Değişiklikler kaydedilsin mi?
+97	Kaydetme
+98	İptal
+99	Başlık ekle
+100	İptal: kapat ve değişiklikleri geri al (Esc)
+101	Başlıklarınızdan birini seçin. Sağ tık menüsündeki "Başlık ekle" onu hemen o satırın altına ekler (başlıkta yeni bir sütun da başlatmak için basılı tutun). Sağ tık menüsündeki "Başlık menüsü…" ile istediğiniz zaman buraya dönün.
+102	Başlık oluştur
+103	Şundan başla:
+104	Tam genişlik:
+105	{fill} dizilerinin uzunluğu
+106	Doldurma ayarları:
+107	Sütun genişliği
+108	Sayı belirle
+109	Her {fill} dizisindeki karakter
+110	Her doldurma dizisindeki karakter
+111	karakter
+112	Bu dosyadaki sonraki {n} başlığının numarası:
+113	otomatik
+114	Yukarıdaki başlıktan saymaya devam etmek için boş bırakın. Sonraki başlıklar buradan saymaya devam eder.
+115	Başlık metni
+116	Başlığı yazın veya yukarıdakilerden biriyle başlayın. {n} başlığın numarası olur; {fill:=} = karakterini geçerli sütunun genişliğine kadar tekrarlar, {fill:=:10} 10 tane yapar.
+117	Listeye ekle →
+118	Başlıklarınız
+119	Değişikliklerinizi koruyun ve kapatın
+120	Kaydet ve Kapat
+121	Seçilen başlığı satırın altına ekle ("Başlık ekle"nin eklediği başlık bu olur)
+122	Ekle
+123	Başlıklara sütun sonu ekle
+124	Başlık sayılacak satır türlerini işaretleyin. Her biri yeni bir sütun başlatır.
+125	Tümünü seç
+126	Yeni bir başlık türü tanımla
+127	Ad
+128	Ad (isteğe bağlı)
+129	Eşleştirme şekli
+130	Satır şununla başlar
+131	Satır şunu içerir
+132	Satırın tamamı
+133	Normal ifade
+134	Metin veya desen
+135	ör. Bölüm, ***, Gün
+136	Büyük/küçük harf eşleştir
+137	Tür ekle
+138	Önce bu dosyanın mevcut sütun sonlarını kaldır
+139	Sütun sonu ekle
+140	Değiştirmeyi göster (Ctrl+Shift+F)
+141	Değiştirmeyi göster
+142	Önceki eşleşme (Shift+Enter)
+143	Önceki eşleşme
+144	Sonraki eşleşme (Enter)
+145	Sonraki eşleşme
+146	Şununla değiştir
+147	Bu eşleşmeyi değiştir (Enter)
+148	Tüm eşleşmeleri değiştir (Ctrl+Alt+Enter)
+149	Tümünü değiştir
+150	Sütunu satır başında böl
+151	Sütunu burada böl
+152	Başlıklarınızı oluşturun, düzenleyin ve seçin, sonraki {n} numarasını ayarlayın
+153	Başlık menüsü…
+154	Kes
+155	Kopyala
+156	Yapıştır
+157	Geri al
+158	Yinele
+159	Tümünü Seç
+160	one={n} karakter|other={n} karakter
+161	one={n} sütun|other={n} sütun
+162	one={n} sütun sonu|other={n} sütun sonu
+163	one={n} sütun sonu ekle|other={n} sütun sonu ekle
+164	one={n} sütun sonunu kaldır|other={n} sütun sonunu kaldır
+165	one={n} karakter seçildi|other={n} karakter seçildi
+166	one=Başlıklara {n} sütun sonu eklendi (eskiler kaldırıldı)|other=Başlıklara {n} sütun sonu eklendi (eskiler kaldırıldı)
+167	one=Başlıklara {n} sütun sonu eklendi|other=Başlıklara {n} sütun sonu eklendi
+168	one={n} bulundu|other={n} bulundu
+169	one=Mevcut olanların yerine {n} sütun sonu eklenecek.|other=Mevcut olanların yerine {n} sütun sonu eklenecek.
+170	one={n} sütun sonu eklenecek.|other={n} sütun sonu eklenecek.
+171	one=Başlık seçilmedi; mevcut {n} sütun sonu kaldırılacak.|other=Başlık seçilmedi; mevcut {n} sütun sonu kaldırılacak.
+172	one={n} karakter kesildi|other={n} karakter kesildi
+173	one={n} karakter kopyalandı|other={n} karakter kopyalandı
+174	one={n} karakter yapıştırıldı|other={n} karakter yapıştırıldı
+175	one=Son oturumdaki {n} dosya yeniden açıldı.|other=Son oturumdaki {n} dosya yeniden açıldı.
+176	one={n} eşleşme değiştirildi (Ctrl+Z geri alır)|other={n} eşleşme değiştirildi (Ctrl+Z geri alır)
+177	Bu sütunu yeniden boyutlandırmak için sürükleyin
+178	{col}. sütunu yeniden boyutlandır
+179	Tıkla: bu sütunu otomatik genişliğe sıfırla\nBasılı tut: tüm sütunları sıfırla
+180	{col}. sütunu otomatik genişliğe sıfırla
+181	Bu sütun için sözcük kaydırma açık (kapatmak için tıklayın)\nBasılı tut: tüm sütunlar yeniden araç çubuğundaki Sözcük kaydırma ayarını izler
+182	Bu sütun için sözcük kaydırma kapalı (açmak için tıklayın)\nBasılı tut: tüm sütunlar yeniden araç çubuğundaki Sözcük kaydırma ayarını izler
+183	{col}. sütun için sözcük kaydırmayı aç/kapat
+184	Tüm sütunlar için sözcük kaydırma sıfırlandı (açık)
+185	Tüm sütunlar için sözcük kaydırma sıfırlandı (kapalı)
+186	Tıkla: bu sütun sonunu kaldır\nBasılı tut: tüm sütun sonlarını kaldır
+187	{col}. sütundan önceki sütun sonunu kaldır
+188	{col}. sütun yalnızca boş satırlar içerdiği için gizli
+189	{cols}. sütunlar yalnızca boş satırlar içerdiği için gizli
+190	Bu sütunu yeniden boyutlandırmak için sürükleyin.\nSeçenekler için sağ tıklayın.
+191	İşaretçi: satır {line}
+192	İmleç: satır {line}, sütun {col}
+193	({n} boş gizli)
+194	kaydedilmemiş değişiklikler
+195	Yazı boyutu
+196	Sütun aralığı
+197	En fazla sütun genişliği
+198	Sütun sözcük kaydırma
+199	Sütun sonlarını taşı
+200	Yalnızca görünüm değişiklikleri (yazı boyutu, yazı tipi, aralık, genişlikler, sözcük kaydırma, sütun sonları).\nMetin düzenlemeleri Ctrl+Z / Ctrl+Y kullanır.
+201	Görünüm değişikliğini geri al: {what}
+202	Görünüm değişikliğini geri al (geri alınacak bir şey yok)
+203	Görünüm değişikliğini yinele: {what}
+204	Görünüm değişikliğini yinele (yinelenecek bir şey yok)
+205	{col}. sütunu düzenle
+206	{col}. sütun düzenleniyor
+207	bitirmek için dışarı tıklayın veya Esc'ye basın · Ctrl+Enter sütunu burada böler · Ctrl+Shift+Enter satır başında böler · Alt+Enter bu satırın altına başlık ekler · Ctrl+Alt+Enter: burada böl ve başlık ekle
+208	Satıra git (1–{max})
+209	Ctrl+C kopyala · Ctrl+X kes · Delete siler · değiştirmek için yazın
+210	başlık çubuğundaki ↶ düğmesi geri alır
+211	İlk eşleşme: {text}
+212	Bu dosyada bu türde satır yok
+213	Başlık türleriniz
+214	(büyük/küçük harf eşleştir)
+215	(geçersiz)
+216	Bu başlık türleriyle yeni sütun sonu yok.
+217	Başlık
+218	Ctrl+Z geri alır
+219	BAŞLIK
+220	Bölüm
+221	Kısım
+222	Henüz başlık yok: listeye bir tane ekleyin.
+223	Her {fill} dizisi, sütun genişliğinden bağımsız olarak {count} karakter uzunluğundadır. {fill:-:{count}} şeklinde yazılır.
+224	Yalnızca eklediğiniz sütunun, eklediğiniz andaki genişliğine uyar. Sonradan yeniden boyutlanmaz.
+225	"Başlık ekle" artık şunu ekler: {header}
+226	Kaydedilemedi: {error}
+227	{reason} nedeniyle yerinde kaydetmek yerine indirildi.
+228	{name} dosyasında kaydedilmemiş değişiklikler var. Kapatmadan önce kaydetmek ister misiniz?
+229	Bu dosyada kaydedilmemiş değişiklikler var. Kapatmadan önce kaydetmek ister misiniz?
+230	{name} dosyasını kapat
+231	Bu dosya uygulama dışında taşındı, yeniden adlandırıldı veya silindi.\nBurada gösterilen metni korumak için Farklı kaydet'i kullanın.
+232	{name} dosyasında kaydedilmemiş değişiklikler var. Diğer uygulama son kaydedilen sürümü açacak. Devam edilsin mi?
+233	{name} bilgisayarınızda aranıyor…
+234	{name} dosyasını açmak için bir uygulama seçin.
+235	Birlikte aç gösterilemedi: {error}
+236	{name} diskten yeniden yüklensin mi? Kaydedilmemiş değişiklikleriniz değiştirilecek (Ctrl+Z geri getirir).
+237	{name} yeniden yüklenemedi: {error}
+238	{name} zaten güncel
+239	{name} diskten yeniden yüklendi
+240	"{name}" dosya adı olarak kullanılamaz (boş olamaz ve \ / : * ? " < > | içeremez).
+241	{name} yeniden adlandırılamadı: {error}
+242	{old}, {name} olarak yeniden adlandırıldı
+243	Klasör açılamadı: {error}
+244	bu dosya
+245	{name} açılamadı: {error}
+246	Son oturumdaki dosyaları yeniden aç ({n})
+247	{total} dosyadan {ok} tanesi yeniden açıldı; {failed} tanesi açılamadı.
+248	bulunamadı
+249	Son dosyalardan kaldır
+250	{name} dosyasını son dosyalardan kaldır
+251	Bu dosya açılamadı: {error}
+252	{name} okunamadı.
+253	Yazı boyutu {size}px
+254	Yazı boyutu adımı: {size}px
+255	En fazla sütun genişliği: {px} px (%{pct})\nBir sütunun alabileceği en büyük genişlik. Boyutunu değiştirdiğiniz sütunlar kendi genişliklerini korur.\nDeğiştirmek için sürükleyin.
+256	Yazı boyutu: {px} px\nDeğiştirmek için sürükleyin. Ctrl+tekerlek veya dokunmatik yüzeyde kıstırma da çalışır; adım boyutunu seçmek için A− / A+'ya sağ tıklayın.
+257	Sütunlar arası boşluk: {px} px\nDeğiştirmek için sürükleyin.
+258	Dil
+259	Otomatik (bilgisayarın dili)
+260	Dosya açılamadı: {error}
+261	{i} / {total}
+262	Sonuç yok
+263	1 eşleşme değiştirildi
+264	Genişlik durumu: Sizin tarafınızdan değiştirildi
+265	Genişlik durumu: Ortak otomatik genişlik
+266	Genişlik durumu: Devam ettiği sütunla aynı genişlik
+267	Sütun sonu durumu: Bir sütun sonu sonraki sütunu başlatır
+268	Sütun sonu durumu: Sütun sonu yok
+269	sözcük kaydırma açık
+270	sözcük kaydırma kapalı
+271	Sözcük kaydırma açık
+272	Sözcük kaydırma kapalı
+273	Geri alınacak görünüm değişikliği yok
+274	Yinelenecek görünüm değişikliği yok
+275	Geri alınacak bir şey yok
+276	Yinelenecek bir şey yok
+277	Bir başlık eklendi ve orada yeni bir sütun başlatıldı
+278	Bir başlık eklendi
+279	Kaydedildi
+280	{name} kaydedildi
+281	{name} indirildi
+282	{name} için görünüm ayarları varsayılanlara sıfırlandı ve sütun sonları kaldırıldı
+283	{name} için görünüm ayarları varsayılanlara sıfırlandı
+284	Sade görünüm: Açık
+285	Tüm sütunlar otomatik genişliğe sıfırlandı
+286	Git
+287	Bu sütun boş: yeni bir sütun başlatmadan önce içine bir şey yazın.
+288	Burası metnin en başı: yeni bir sütun ondan önce başlayamaz.
+289	Bu satır zaten sütununu başlatıyor: sütunda üstünde ayrılacak bir şey yok.
+290	Sütunda bu noktanın üstünde yalnızca boşluk var: burada bölmek boş bir sütun bırakır.
+291	Sütun sonu metnin en başında veya en sonunda olamaz.
+292	Sütun sonu ekle
+293	=== veya --- ile altı çizili satırlar
+294	Bölüm, Kısım, Kesim, Kitap, Perde, Sahne, Önsöz ve benzeri sözcüklerle başlayan satırlar
+295	"1. Giriş" veya "IV. Son" gibi numaralı başlıklar
+296	Kısa TÜMÜ BÜYÜK HARF satırlar
+297	Boş satırlar arasında tek başına duran kısa, başlık benzeri satırlar
+298	Boş satırlar (her boş satırdan sonraki ilk metinde bir sütun başlar)
+299	Bölünecek başlık bulunamadı.
+300	Önce bir dosya açın, sonra başlıklar için tarayın.
+301	Şununla başlar
+302	İçerir
+303	Hiçbirini seçme
+304	Türü kaydet
+305	Bir başlık satırının içerdiği metni veya deseni yazın.
+306	Bu normal ifade geçerli değil.
+307	ör. ^Gün \d+$
+308	Tüm sütun sonlarını kaldır
+309	Tüm sütun sonları kaldırıldı
+310	Başlığınıza bununla başlayın. Çizgiler, eklediğiniz sütunun geçerli genişliğine göre boyutlanır ve sonrasında bu uzunluğu korur.
+311	Başlığınıza bununla başlayın
+312	Başlık Ekle
+313	Önce başlığı yazın (veya yukarıdaki türlerden biriyle başlayın).
+314	Değişiklikleri kaydet
+315	Başlık menüsü
+316	Önce bir başlık oluşturun, sonra seçin.
+317	Yeni sütunun nerede başlayacağını seçmek için bir metin satırına sağ tıklayın
+318	Başlığın nereye gideceğini seçmek için bir metin satırına sağ tıklayın
+319	Tıkla: eklenecek başlığı seçin veya oluşturun (henüz varsayılan başlığınız yok)
+320	Tıkla: seçtiğiniz başlığı bu satırın altına ekle\nBasılı tut: yeni bir sütun başlat ve başlığı oraya ekle\nBaşlığı aşağıdaki Başlık menüsü… ile değiştirin\nYazarken: Alt+Enter onu imlecin satırının altına ekler, Ctrl+Alt+Enter orada yeni bir sütun da başlatır
+321	Pano burada kullanılamıyor; bunun yerine Ctrl+C kullanın.
+322	Tarayıcı panonun okunmasına izin vermedi. Metne tıklayın ve bunun yerine Ctrl+V'ye basın.
+323	Panoda yapıştırılacak metin yok.
+332	Metin dosyası
+334	Bu dosya, siz açtığınızdan, yeniden yüklediğinizden veya kaydettiğinizden beri uygulama dışında değiştirildi.\nYeni sürümü yüklemek için bu simgeye tıklayın (kaydedilmemiş değişiklikleriniz değiştirilir).
+335	Bu dosya, siz açtığınızdan, yeniden yüklediğinizden veya kaydettiğinizden beri uygulama dışında değiştirildi.\nYeni sürümü yüklemek için bu simgeye tıklayın.
+336	Kaydedilmemiş değişiklikler
+337	Bu dosyayı açmak için başka bir program seçin (Windows "Birlikte aç")
+338	Önce bu dosyayı kaydedin: henüz bilgisayarınızda değil
+339	Bu dosyayı Dosya Gezgini'nde göster
+340	Uygulama bu dosyanın hangi klasörde olduğunu bilmiyor
+341	Bu dosyayı diskte yeniden adlandır
+342	Bu yeni dosyanın kaydedileceği adı değiştir
+343	Dosyayı diskten yeniden oku (diğer programlarda yapılan değişiklikleri alır)
+344	Önce bu sekmeye geçin
+346	Bu dosya henüz bilgisayarınıza kaydedilmedi, bu yüzden yeniden yüklenecek bir şey yok.
+347	Yeni dosya adı
+350	Görünüm ayarlarını sıfırla
+351	sürüklenip bırakıldı
+355	Son dosya yok
+356	Son dosyaları temizle
+357	Son dosyalar temizlendi.
+358	Bu dosya açılamadı.
+359	Metin dosyaları
+360	Bu dosya okunamadı.
+362	Açık
+363	A− / A+ için yazı boyutu adımı
+364	1 (varsayılan)
+365	Kaydırma atlama konumu (sol kenardan)
+366	Görünümün sizin için kaydırdığında bir sütunun çizgisini nereye koyacağı: yazmak veya klavyeyle bölmek yeni bir sütun başlattığında, geri alma veya yineleme imleci ekran dışına taşıdığında ve yeni bir dosya açıldığında.\n%0 = sol kenar, %50 = ekranın ortası. Uygulama geneli ayar.
+367	Kontrol çubuğu ve kaydırma çubuğu opaklığı
+368	Başlıklarınızı oluşturun, düzenleyin ve seçin
+372	Değiştirmeyi gizle
+373	Önce bir dosya açın.
+374	Birlikte aç
+375	Bölüm {n}
+376	Kısım {n}

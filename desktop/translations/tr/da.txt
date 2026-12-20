@@ -1,0 +1,354 @@
+0	Fortryd visningsændring
+1	Gentag visningsændring
+2	Åbn filer
+3	Ny fil, åbn en fil eller seneste filer
+4	Menu for ny fane
+5	Åbn en TXT-fil
+6	Åbn TXT-fil
+7	Start en ny, tom tekstfil
+8	Ny
+9	Gem (Ctrl+S)\nHøjreklik: Gem som…
+10	Gem
+11	Gem som… (Ctrl+Shift+S)
+12	Gem som
+13	Søg… (Ctrl+F)
+14	Søg
+15	Erstat… (Ctrl+Shift+F)
+16	Erstat
+17	Gå til linje… (Ctrl+G)
+18	Gå til linje
+19	Ingen fil indlæst
+20	Maks. kolonnebredde
+21	Skriftstørrelse
+22	Afstand
+23	Slå tekstombrydning til eller fra for alle kolonner (hver kolonnes egen ↩-knap går forud)
+24	Global
+25	tekstombrydning
+26	Fra
+27	Formindsk skriftstørrelsen (højreklik for at ændre trinnet)
+28	Forøg skriftstørrelsen (højreklik for at ændre trinnet)
+29	Skrifttype
+30	Gennemsøg teksten for overskrifter og tilføj et kolonneskift ved hver enkelt (vælg hvilke slags overskrifter)
+31	Automatisk skift…
+32	Skjul kolonnenumre, skillelinjer, knapper og skiftlinjer, rullepanelet og infolinjen nederst (Ctrl+Tab)
+33	Ren visning: fra
+38	Indstillinger for hele appen
+39	Læs på tværs af kolonner
+40	Åbn en tekstfil med +-knappen øverst (eller Ctrl+O), eller træk en ind i vinduet. Teksten løber ned gennem hver kolonne og fortsætter så i den næste. Alle kolonner deler én bredde, sat af den bredeste tekst, op til din valgte maksimale bredde. En kolonne, du ændrer størrelse på, beholder sin egen bredde.
+41	Din visning ændrer aldrig din fil.
+42	Tekstændringer (skrive, klippe, indsætte, tilføje en overskrift) er det eneste, Gem skriver til filen, og de har deres egen fortryd: Ctrl+Z / Ctrl+Y. Visningsændringer (kolonnebredder, kolonneskift, tekstombrydning, skrifttype, skriftstørrelse, afstand) ændrer kun, hvordan filen vises. De har en separat fortryd, Ctrl+Shift+Z / Ctrl+Shift+Y, gemmes aldrig i filen og huskes for hver fil kun i appens egne data på denne computer.
+43	Klik et vilkårligt sted i teksten for at redigere den kolonne, og klik så et andet sted eller tryk på Esc for at afslutte. Højreklik et sted for at starte en ny kolonne der. Gem med knappen Gem eller Ctrl+S.
+44	Træk i højre kant af en kolonne for at ændre størrelsen. Højreklik på en kolonnekant for at gendanne automatisk bredde eller fjerne et kolonneskift. En tyk kant markerer en kolonne, du har ændret størrelse på; en stiplet kant markerer et kolonneskift. Slå tekstombrydning til eller fra i værktøjslinjen. Knib på touchpladen, eller hold Ctrl nede og rul for at ændre skriftstørrelsen. Brug det vandrette rullepanel, Shift + musehjul eller venstre og højre piletast for at flytte mellem kolonner.
+45	Tekstkolonner, der kan rulles
+46	Klar
+47	Klik: nulstil denne kolonne til automatisk bredde\nHold: nulstil alle kolonner til automatisk bredde
+48	Nulstil kolonnebredde
+49	Klik: fjern kolonneskiftet ved denne linje\nHold: fjern alle kolonneskift
+50	Fjern kolonneskift
+51	Gem som…
+52	Genåbn filer fra sidste session
+53	Ny fil
+54	Åbn fil…
+55	Seneste filer
+56	Åbn med en anden app…
+57	Omdøb…
+58	Åbn mappen med filen
+59	Genindlæs filen fra disken
+60	Tilføj et kolonneskift ved hver overskrift med standardtyperne af overskrifter (ingen dialogboks)
+61	Automatisk skift
+62	Nulstil alle visningsindstillinger for denne fil
+63	Om
+64	Luk (Esc)
+65	Luk
+66	Version
+67	Læser og redigerer rene tekstfiler i kolonner, som siderne i en bog: teksten løber ned gennem én kolonne og videre ind i den næste, og du ruller sidelæns igennem den. Du kan indstille kolonnebredder, tekstombrydning pr. fil eller pr. kolonne, starte nye kolonner hvor du vil (eller ved hver overskrift) og tilføje dine egne overskrifter.
+68	Alt sker på din computer. Appen virker offline, og dine filer bliver aldrig uploadet.
+69	© 2026 Column TXT Viewer & Editor.
+70	Genveje
+71	Kun dem, der er særlige for denne app. De sædvanlige (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C osv.) virker, som du forventer.
+72	Kolonner og overskrifter (mens du redigerer en kolonne)
+73	Start en ny kolonne ved markøren
+74	Start en ny kolonne i starten af linjen
+75	Tilføj din overskrift under denne linje
+76	Start en ny kolonne og tilføj din overskrift
+77	Afslut redigeringen af kolonnen
+78	Visning
+79	Fortryd / gentag en visningsændring (bredder, ombrydning, skift, størrelser), adskilt fra fortryd for tekst
+80	Ren visning til / fra
+81	Mus
+82	Højreklik på tekst
+83	Kolonneskift, Tilføj overskrift, Overskriftsmenu
+84	Højreklik på en kolonnelinje
+85	Nulstil bredde, fjern et skift
+86	Træk i en kolonnelinje
+87	Ændr kolonnens størrelse
+88	Hold en knap eller et menupunkt nede
+89	Dens "Hold"-handling (vist i værktøjstippet)
+90	Højreklik på en fane
+91	Åbn med, omdøb, mappe, genindlæs, automatisk skift, nulstil visning
+92	Højreklik på kontrollinjen
+93	Gennemsigtighed for linje og rullepanel
+94	Højreklik på A− / A+
+95	Trin for skriftstørrelse
+96	Gem ændringer?
+97	Gem ikke
+98	Annuller
+99	Tilføj overskrift
+100	Annuller: luk og fortryd ændringer (Esc)
+101	Vælg en af dine overskrifter. "Tilføj overskrift" i højrekliksmenuen tilføjer den så straks under den linje (hold den nede for også at starte en ny kolonne ved overskriften). Kom tilbage hertil når som helst med "Overskriftsmenu…" i højrekliksmenuen.
+102	Lav en overskrift
+103	Start fra:
+104	Fuld bredde:
+105	Hvor lange {fill}-rækker er
+106	Udfyldningsindstillinger:
+107	Kolonnebredde
+108	Angiv antal
+109	Tegn i hver {fill}-række
+110	Tegn i hver udfyldningsrække
+111	tegn hver
+112	Nummer til den næste {n}-overskrift i denne fil:
+113	auto
+114	Lad være tom for at tælle videre fra overskriften ovenover. Senere overskrifter tæller videre herfra.
+115	Overskriftstekst
+116	Skriv overskriften, eller start fra en ovenfor. {n} bliver overskriftens nummer; {fill:=} gentager = op til den aktuelle kolonnes bredde, {fill:=:10} laver 10 af dem.
+117	Føj til listen →
+118	Dine overskrifter
+119	Behold dine ændringer og luk
+120	Gem og luk
+121	Tilføj den valgte overskrift under linjen (den bliver den overskrift, "Tilføj overskrift" tilføjer)
+122	Tilføj
+123	Tilføj kolonneskift ved overskrifter
+124	Sæt flueben ved de slags linjer, der tæller som overskrifter. Hver af dem starter en ny kolonne.
+125	Vælg alle
+126	Definer en ny overskriftstype
+127	Navn
+128	Navn (valgfrit)
+129	Sådan matches
+130	Linjen starter med
+131	Linjen indeholder
+132	Hele linjen er
+133	Regulært udtryk
+134	Tekst eller mønster
+135	f.eks. Afsnit, ***, Dag
+136	Forskel på store og små bogstaver
+137	Tilføj type
+138	Fjern først denne fils eksisterende kolonneskift
+139	Tilføj skift
+140	Vis erstat (Ctrl+Shift+F)
+141	Vis erstat
+142	Forrige match (Shift+Enter)
+143	Forrige match
+144	Næste match (Enter)
+145	Næste match
+146	Erstat med
+147	Erstat dette match (Enter)
+148	Erstat alle match (Ctrl+Alt+Enter)
+149	Erstat alle
+150	Skift kolonne i starten af linjen
+151	Skift kolonne her
+152	Lav, rediger og vælg dine overskrifter, og angiv det næste {n}-nummer
+153	Overskriftsmenu…
+154	Klip
+155	Kopiér
+156	Indsæt
+157	Fortryd
+158	Gentag
+159	Markér alt
+160	one={n} tegn|other={n} tegn
+161	one={n} kolonne|other={n} kolonner
+162	one={n} kolonneskift|other={n} kolonneskift
+163	one=Tilføj {n} kolonneskift|other=Tilføj {n} kolonneskift
+164	one=Fjern {n} kolonneskift|other=Fjern {n} kolonneskift
+165	one={n} tegn markeret|other={n} tegn markeret
+166	one=Tilføjede {n} kolonneskift ved overskrifter (gamle skift fjernet)|other=Tilføjede {n} kolonneskift ved overskrifter (gamle skift fjernet)
+167	one=Tilføjede {n} kolonneskift ved overskrifter|other=Tilføjede {n} kolonneskift ved overskrifter
+168	one={n} fundet|other={n} fundet
+169	one={n} kolonneskift tilføjes og erstatter de eksisterende.|other={n} kolonneskift tilføjes og erstatter de eksisterende.
+170	one={n} kolonneskift tilføjes.|other={n} kolonneskift tilføjes.
+171	one=Ingen overskrifter valgt; {n} eksisterende skift fjernes.|other=Ingen overskrifter valgt; {n} eksisterende skift fjernes.
+172	one=Klippede {n} tegn|other=Klippede {n} tegn
+173	one=Kopierede {n} tegn|other=Kopierede {n} tegn
+174	one=Indsatte {n} tegn|other=Indsatte {n} tegn
+175	one=Genåbnede {n} fil fra sidste session.|other=Genåbnede {n} filer fra sidste session.
+176	one=Erstattede {n} match (Ctrl+Z fortryder)|other=Erstattede {n} match (Ctrl+Z fortryder)
+177	Træk for at ændre størrelsen på denne kolonne
+178	Ændr størrelsen på kolonne {col}
+179	Klik: nulstil denne kolonne til automatisk bredde\nHold: nulstil alle kolonner
+180	Nulstil kolonne {col} til automatisk bredde
+181	Tekstombrydning er slået til for denne kolonne (klik for at slå fra)\nHold: alle kolonner følger igen værktøjslinjens tekstombrydning
+182	Tekstombrydning er slået fra for denne kolonne (klik for at slå til)\nHold: alle kolonner følger igen værktøjslinjens tekstombrydning
+183	Slå tekstombrydning til/fra for kolonne {col}
+184	Tekstombrydning nulstillet for alle kolonner (til)
+185	Tekstombrydning nulstillet for alle kolonner (fra)
+186	Klik: fjern dette kolonneskift\nHold: fjern alle kolonneskift
+187	Fjern kolonneskiftet før kolonne {col}
+188	Kolonne {col} er skjult, fordi den kun har tomme linjer
+189	Kolonnerne {cols} er skjult, fordi de kun har tomme linjer
+190	Træk for at ændre størrelsen på denne kolonne.\nHøjreklik for valgmuligheder.
+191	Peger: linje {line}
+192	Markør: linje {line}, kol {col}
+193	({n} tomme skjult)
+194	ikke-gemte ændringer
+195	Skriftstørrelse
+196	Kolonneafstand
+197	Maks. kolonnebredde
+198	Kolonnens tekstombrydning
+199	Flyt kolonneskift
+200	Kun visningsændringer (skriftstørrelse, skrifttype, afstand, bredder, tekstombrydning, kolonneskift).\nTekstredigering bruger Ctrl+Z / Ctrl+Y.
+201	Fortryd visningsændring: {what}
+202	Fortryd visningsændring (intet at fortryde)
+203	Gentag visningsændring: {what}
+204	Gentag visningsændring (intet at gentage)
+205	Rediger kolonne {col}
+206	Redigerer kolonne {col}
+207	klik udenfor eller tryk på Esc for at afslutte · Ctrl+Enter skifter kolonne her · Ctrl+Shift+Enter skifter i starten af linjen · Alt+Enter tilføjer en overskrift under denne linje · Ctrl+Alt+Enter: skift her og tilføj overskrift
+208	Gå til linje (1–{max})
+209	Ctrl+C kopiér · Ctrl+X klip · Delete fjerner · skriv for at erstatte
+210	knappen ↶ i titellinjen fortryder
+211	Første match: {text}
+212	Ingen linjer af denne type i denne fil
+213	Dine overskriftstyper
+214	(forskel på store og små bogstaver)
+215	(ugyldig)
+216	Ingen nye skift med disse overskriftstyper.
+217	Overskrift
+218	Ctrl+Z fortryder
+219	OVERSKRIFT
+220	Kapitel
+221	Del
+222	Ingen overskrifter endnu: føj en til listen.
+223	Hver {fill}-række er {count} tegn lang, uanset kolonnebredden. Skrives som {fill:-:{count}}.
+224	Tilpasses kun bredden af den kolonne, du tilføjer den til, målt når du tilføjer den. Størrelsen ændres ikke senere.
+225	"Tilføj overskrift" tilføjer nu: {header}
+226	Kunne ikke gemme: {error}
+227	Downloadet i stedet for at blive gemt på stedet, fordi {reason}.
+228	{name} har ikke-gemte ændringer. Vil du gemme dem, før du lukker?
+229	Denne fil har ikke-gemte ændringer. Vil du gemme dem, før du lukker?
+230	Luk {name}
+231	Denne fil blev flyttet, omdøbt eller slettet uden for appen.\nBrug Gem som for at beholde teksten, der vises her.
+232	{name} har ikke-gemte ændringer. Den anden app åbner den senest gemte version. Fortsæt?
+233	Leder efter {name} på din computer…
+234	Vælg en app at åbne {name} i.
+235	Kunne ikke vise Åbn med: {error}
+236	Genindlæse {name} fra disken? Dine ikke-gemte ændringer bliver erstattet (Ctrl+Z henter dem tilbage).
+237	Kunne ikke genindlæse {name}: {error}
+238	{name} er allerede opdateret
+239	Genindlæste {name} fra disken
+240	"{name}" kan ikke bruges som filnavn (det må ikke være tomt eller indeholde \ / : * ? " < > |).
+241	Kunne ikke omdøbe {name}: {error}
+242	Omdøbte {old} til {name}
+243	Kunne ikke åbne mappen: {error}
+244	denne fil
+245	Kunne ikke åbne {name}: {error}
+246	Genåbn filer fra sidste session ({n})
+247	Genåbnede {ok} af {total} filer; {failed} kunne ikke åbnes.
+248	ikke fundet
+249	Fjern fra seneste filer
+250	Fjern {name} fra seneste filer
+251	Kunne ikke åbne den fil: {error}
+252	Kunne ikke læse {name}.
+253	Skriftstørrelse {size}px
+254	Trin for skriftstørrelse: {size}px
+255	Maks. kolonnebredde: {px} px ({pct} %)\nDet bredeste, en kolonne kan blive. Kolonner, du har ændret størrelse på, beholder deres egen bredde.\nTræk for at ændre.
+256	Skriftstørrelse: {px} px\nTræk for at ændre. Ctrl+hjul eller knib på touchpladen virker også; højreklik på A− / A+ for at vælge trinstørrelsen.
+257	Afstand mellem kolonner: {px} px\nTræk for at ændre.
+258	Sprog
+259	Automatisk (computerens sprog)
+260	Kunne ikke åbne filen: {error}
+261	{i} af {total}
+262	Ingen resultater
+263	Erstattede 1 match
+264	Breddestatus: ændret af dig
+265	Breddestatus: delt automatisk bredde
+266	Breddestatus: samme bredde som kolonnen, den fortsætter fra
+267	Skiftstatus: et kolonneskift starter den næste kolonne
+268	Skiftstatus: intet skift
+269	tekstombrydning til
+270	tekstombrydning fra
+271	Tekstombrydning til
+272	Tekstombrydning fra
+273	Ingen visningsændring at fortryde
+274	Ingen visningsændring at gentage
+275	Intet at fortryde
+276	Intet at gentage
+277	Tilføjede en overskrift og startede en ny kolonne der
+278	Tilføjede en overskrift
+279	Gemt
+280	Gemte {name}
+281	Downloadede {name}
+282	Visningsindstillinger nulstillet til standard for {name}, og kolonneskift fjernet
+283	Visningsindstillinger nulstillet til standard for {name}
+284	Ren visning: til
+285	Alle kolonner nulstillet til automatisk bredde
+286	Gå
+287	Denne kolonne er tom: skriv noget i den, før du starter en ny kolonne.
+288	Dette er tekstens allerførste start: en ny kolonne kan ikke starte før den.
+289	Denne linje starter allerede sin kolonne: der er intet over den i kolonnen at skille fra.
+290	Der er kun tomrum over dette punkt i kolonnen: et skift her ville efterlade en tom kolonne.
+291	Et kolonneskift kan ikke ligge helt i starten eller slutningen af teksten.
+292	Tilføj kolonneskift
+293	Linjer understreget med === eller ---
+294	Linjer, der starter med Kapitel, Del, Afsnit, Bog, Akt, Scene, Prolog og lignende ord
+295	Nummererede overskrifter som "1. Indledning" eller "IV. Slutningen"
+296	Korte linjer med STORE BOGSTAVER
+297	Korte titellignende linjer, der står alene mellem tomme linjer
+298	Tomme linjer (en kolonne starter ved den første tekst efter hver tom linje)
+299	Ingen overskrifter fundet at skifte ved.
+300	Åbn en fil først, og gennemsøg den så for overskrifter.
+301	Starter med
+302	Indeholder
+303	Vælg ingen
+304	Gem type
+305	Skriv den tekst eller det mønster, en overskriftslinje har.
+306	Det regulære udtryk er ikke gyldigt.
+307	f.eks. ^Dag \d+$
+308	Fjern alle kolonneskift
+309	Alle kolonneskift fjernet
+310	Start din overskrift herfra. Linjerne tilpasses den aktuelle bredde af den kolonne, du tilføjer den til, og beholder den længde bagefter.
+311	Start din overskrift herfra
+312	Tilføj overskrift
+313	Skriv overskriften først (eller start fra en af slagsene ovenfor).
+314	Gem ændringer
+315	Overskriftsmenu
+316	Lav en overskrift først, og vælg den så.
+317	Højreklik på en tekstlinje for at vælge, hvor den nye kolonne starter
+318	Højreklik på en tekstlinje for at vælge, hvor overskriften skal stå
+319	Klik: vælg eller lav overskriften, der skal tilføjes (du har ingen standardoverskrift endnu)
+320	Klik: tilføj din valgte overskrift under denne linje\nHold: start en ny kolonne og tilføj overskriften der\nSkift overskriften med Overskriftsmenu… nedenfor\nMens du skriver: Alt+Enter tilføjer den under markørens linje, Ctrl+Alt+Enter starter også en ny kolonne der
+321	Udklipsholderen er ikke tilgængelig her; brug Ctrl+C i stedet.
+322	Browseren tillod ikke at læse udklipsholderen. Klik i teksten, og tryk på Ctrl+V i stedet.
+323	Udklipsholderen har ingen tekst at indsætte.
+332	Tekstfil
+334	Denne fil blev ændret uden for appen, siden du åbnede, genindlæste eller gemte den.\nKlik på ikonet for at indlæse den nye version (dine ikke-gemte ændringer ville blive erstattet).
+335	Denne fil blev ændret uden for appen, siden du åbnede, genindlæste eller gemte den.\nKlik på ikonet for at indlæse den nye version.
+336	Ikke-gemte ændringer
+337	Vælg et andet program at åbne filen i (Windows "Åbn med")
+338	Gem denne fil først: den er ikke på din computer endnu
+339	Vis denne fil i Stifinder
+340	Appen ved ikke, hvilken mappe filen ligger i
+341	Omdøb denne fil på disken
+342	Ændr det navn, den nye fil gemmes under
+343	Læs filen fra disken igen (henter ændringer foretaget i andre programmer)
+344	Skift til denne fane først
+346	Denne fil er ikke gemt på din computer endnu, så der er intet at genindlæse.
+347	Nyt filnavn
+350	Nulstil visningsindstillinger
+351	trukket ind
+355	Ingen seneste filer
+356	Ryd seneste filer
+357	Seneste filer ryddet.
+358	Kunne ikke åbne den fil.
+359	Tekstfiler
+360	Kunne ikke læse den fil.
+362	Til
+363	Trin for skriftstørrelse for A− / A+
+364	1 (standard)
+365	Position for rullespring (fra venstre kant)
+366	Hvor visningen placerer en kolonnes linje, når den ruller for dig: når skrivning eller et skift med tastaturet starter en ny kolonne, når fortryd eller gentag flytter markøren ud af skærmen, og når en ny fil åbnes.\n0 % = venstre kant, 50 % = midten af skærmen. Indstilling for hele appen.
+367	Gennemsigtighed for kontrollinje og rullepanel
+368	Lav, rediger og vælg dine overskrifter
+372	Skjul erstat
+373	Åbn en fil først.
+374	Åbn med
+375	Kapitel {n}
+376	Del {n}

@@ -1,0 +1,354 @@
+0	Razveljavi spremembo pogleda
+1	Uveljavi spremembo pogleda
+2	Odpri datoteke
+3	Nova datoteka, odpri datoteko ali nedavne datoteke
+4	Meni novega zavihka
+5	Odpri datoteko TXT
+6	Odpri datoteko TXT
+7	Začni novo, prazno besedilno datoteko
+8	Novo
+9	Shrani (Ctrl+S)\nDesni klik: Shrani kot …
+10	Shrani
+11	Shrani kot … (Ctrl+Shift+S)
+12	Shrani kot
+13	Najdi … (Ctrl+F)
+14	Najdi
+15	Zamenjaj … (Ctrl+Shift+F)
+16	Zamenjaj
+17	Pojdi na vrstico … (Ctrl+G)
+18	Pojdi na vrstico
+19	Nobena datoteka ni naložena
+20	Najv. širina stolpca
+21	Pisava
+22	Razmik
+23	Vklopi ali izklopi prelom besedila za vse stolpce (lastni gumb ↩ posameznega stolpca ima prednost)
+24	Splošni
+25	prelom
+26	Izklop
+27	Pomanjšaj pisavo (z desnim klikom spremenite korak)
+28	Povečaj pisavo (z desnim klikom spremenite korak)
+29	Vrsta pisave
+30	Poišči naslove v besedilu in pri vsakem dodaj prelom stolpca (izberite vrste naslovov)
+31	Samodejni prelom …
+32	Skrij številke stolpcev, ločila, gumbe in črte prelomov, drsni trak in spodnjo informacijsko vrstico (Ctrl+Tab)
+33	Čisti pogled: Izklop
+38	Nastavitve celotne aplikacije
+39	Berite čez stolpce
+40	Odprite navadno besedilno datoteko z gumbom + na vrhu (ali Ctrl+O) ali jo povlecite v okno. Besedilo teče navzdol po vsakem stolpcu in se nato nadaljuje v naslednjem. Vsi stolpci imajo skupno širino, ki jo določa najširše besedilo, do izbrane največje širine. Stolpec, ki mu spremenite velikost, obdrži svojo širino.
+41	Pogled nikoli ne spremeni vaše datoteke.
+42	Spremembe besedila (tipkanje, izrezovanje, lepljenje, dodajanje naslova) so edino, kar Shrani zapiše v datoteko, in imajo lastno razveljavitev: Ctrl+Z / Ctrl+Y. Spremembe pogleda (širine stolpcev, prelomi stolpcev, prelom besedila, vrsta pisave, velikost pisave, razmik) spremenijo le prikaz datoteke. Imajo ločeno razveljavitev, Ctrl+Shift+Z / Ctrl+Shift+Y, nikoli se ne shranijo v datoteko in se za vsako datoteko hranijo le v lastnih podatkih aplikacije v tem računalniku.
+43	Kliknite kamor koli v besedilo, da uredite ta stolpec, nato kliknite drugam ali pritisnite Esc za konec. Z desnim klikom na mesto tam začnete nov stolpec. Shranite z gumbom Shrani ali Ctrl+S.
+44	Povlecite desni rob katerega koli stolpca, da mu spremenite velikost. Z desnim klikom na rob stolpca obnovite samodejno širino ali odstranite prelom stolpca. Debel rob označuje stolpec, ki ste mu spremenili velikost; črtkan rob označuje prelom stolpca. Prelom besedila vklopite ali izklopite v orodni vrstici. Velikost pisave spremenite s ščipom na sledilni ploščici ali z drsenjem ob pritisnjeni tipki Ctrl. Med stolpci se premikajte z vodoravnim drsnim trakom, s Shift + kolescem miške ali s puščicama levo in desno.
+45	Drsni stolpci besedila
+46	Pripravljeno
+47	Klik: ponastavi ta stolpec na samodejno širino\nPridržanje: ponastavi vse stolpce na samodejno širino
+48	Ponastavi širino stolpca
+49	Klik: odstrani prelom stolpca pri tej vrstici\nPridržanje: odstrani vse prelome stolpcev
+50	Odstrani prelom stolpca
+51	Shrani kot …
+52	Znova odpri datoteke iz zadnje seje
+53	Nova datoteka
+54	Odpri datoteko …
+55	Nedavne datoteke
+56	Odpri z drugo aplikacijo …
+57	Preimenuj …
+58	Odpri mapo z datoteko
+59	Znova naloži datoteko z diska
+60	Dodaj prelom stolpca pri vsakem naslovu s privzetimi vrstami naslovov (brez pogovornega okna)
+61	Samodejni prelom
+62	Ponastavi vse nastavitve pogleda za to datoteko
+63	O aplikaciji
+64	Zapri (Esc)
+65	Zapri
+66	Različica
+67	Bere in ureja navadne besedilne datoteke, razporejene v stolpce kot strani knjige: besedilo teče navzdol po enem stolpcu in naprej v naslednjega, vi pa se pomikate vstran. Nastavite lahko širine stolpcev, prelom besedila za datoteko ali stolpec, nove stolpce začnete kjer koli (ali pri vsakem naslovu) in dodajate lastne naslove.
+68	Vse se dogaja v vašem računalniku. Aplikacija deluje brez povezave in vaše datoteke se nikoli ne naložijo v splet.
+69	© 2026 Column TXT Viewer & Editor.
+70	Bližnjice
+71	Le tiste, ki so posebne za to aplikacijo. Običajne (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C in tako naprej) delujejo, kot pričakujete.
+72	Stolpci in naslovi (med urejanjem stolpca)
+73	Začni nov stolpec pri kazalki
+74	Začni nov stolpec na začetku vrstice
+75	Dodaj svoj naslov pod to vrstico
+76	Začni nov stolpec in dodaj svoj naslov
+77	Končaj urejanje stolpca
+78	Pogled
+79	Razveljavi / uveljavi spremembo pogleda (širine, prelom, prelomi stolpcev, velikosti), ločeno od razveljavitve besedila
+80	Čisti pogled vklop / izklop
+81	Miška
+82	Desni klik na besedilo
+83	Prelomi stolpcev, Dodaj naslov, Meni naslovov
+84	Desni klik na črto stolpca
+85	Ponastavi širino, odstrani prelom
+86	Vlečenje črte stolpca
+87	Spremeni velikost stolpca
+88	Pridržanje gumba ali elementa menija
+89	Njegovo dejanje »Pridržanje« (prikazano v opisu orodja)
+90	Desni klik na zavihek
+91	Odpri z, preimenuj, mapa, znova naloži, samodejni prelom, ponastavi pogled
+92	Desni klik na nadzorno vrstico
+93	Prekrivnost vrstice in drsnega traku
+94	Desni klik na A− / A+
+95	Korak velikosti pisave
+96	Želite shraniti spremembe?
+97	Ne shrani
+98	Prekliči
+99	Dodaj naslov
+100	Prekliči: zapri in razveljavi spremembe (Esc)
+101	Izberite enega od svojih naslovov. »Dodaj naslov« v meniju desnega klika ga nato takoj doda pod to vrstico (pridržite, da pri naslovu začnete tudi nov stolpec). Sem se vrnete kadar koli prek »Meni naslovov …« v meniju desnega klika.
+102	Ustvari naslov
+103	Začni iz:
+104	Polna širina:
+105	Kako dolgi so nizi {fill}
+106	Nastavitve polnila:
+107	Širina stolpca
+108	Nastavi število
+109	Znakov v vsakem nizu {fill}
+110	Znakov v vsakem nizu polnila
+111	znakov vsak
+112	Številka za naslednji naslov {n} v tej datoteki:
+113	samodejno
+114	Pustite prazno, da se štetje nadaljuje od naslova zgoraj. Poznejši naslovi štejejo naprej od tega.
+115	Besedilo naslova
+116	Vnesite naslov ali začnite iz enega zgoraj. {n} postane številka naslova; {fill:=} ponavlja = do širine trenutnega stolpca, {fill:=:10} jih naredi 10.
+117	Dodaj na seznam →
+118	Vaši naslovi
+119	Obdrži spremembe in zapri
+120	Shrani in zapri
+121	Dodaj izbrani naslov pod vrstico (postane naslov, ki ga doda »Dodaj naslov«)
+122	Dodaj
+123	Dodaj prelome stolpcev pri naslovih
+124	Označite vrste vrstic, ki štejejo za naslove. Vsaka začne nov stolpec.
+125	Izberi vse
+126	Določi novo vrsto naslova
+127	Ime
+128	Ime (neobvezno)
+129	Način ujemanja
+130	Vrstica se začne z
+131	Vrstica vsebuje
+132	Cela vrstica je
+133	Regularni izraz
+134	Besedilo ali vzorec
+135	npr. Epizoda, ***, Dan
+136	Razlikuj velike in male črke
+137	Dodaj vrsto
+138	Najprej odstrani obstoječe prelome stolpcev te datoteke
+139	Dodaj prelome
+140	Pokaži zamenjavo (Ctrl+Shift+F)
+141	Pokaži zamenjavo
+142	Prejšnje ujemanje (Shift+Enter)
+143	Prejšnje ujemanje
+144	Naslednje ujemanje (Enter)
+145	Naslednje ujemanje
+146	Zamenjaj z
+147	Zamenjaj to ujemanje (Enter)
+148	Zamenjaj vsa ujemanja (Ctrl+Alt+Enter)
+149	Zamenjaj vse
+150	Prelomi stolpec na začetku vrstice
+151	Prelomi stolpec tukaj
+152	Ustvarite, urejajte in izbirajte svoje naslove ter nastavite naslednjo številko {n}
+153	Meni naslovov …
+154	Izreži
+155	Kopiraj
+156	Prilepi
+157	Razveljavi
+158	Uveljavi
+159	Izberi vse
+160	one={n} znak|two={n} znaka|few={n} znaki|other={n} znakov
+161	one={n} stolpec|two={n} stolpca|few={n} stolpci|other={n} stolpcev
+162	one={n} prelom stolpca|two={n} preloma stolpcev|few={n} prelomi stolpcev|other={n} prelomov stolpcev
+163	one=Dodaj {n} prelom stolpca|two=Dodaj {n} preloma stolpcev|few=Dodaj {n} prelome stolpcev|other=Dodaj {n} prelomov stolpcev
+164	one=Odstrani {n} prelom stolpca|two=Odstrani {n} preloma stolpcev|few=Odstrani {n} prelome stolpcev|other=Odstrani {n} prelomov stolpcev
+165	one=Izbran {n} znak|two=Izbrana {n} znaka|few=Izbrani {n} znaki|other=Izbranih {n} znakov
+166	one=Dodan {n} prelom stolpca pri naslovih (stari prelomi odstranjeni)|two=Dodana {n} preloma stolpcev pri naslovih (stari prelomi odstranjeni)|few=Dodani {n} prelomi stolpcev pri naslovih (stari prelomi odstranjeni)|other=Dodanih {n} prelomov stolpcev pri naslovih (stari prelomi odstranjeni)
+167	one=Dodan {n} prelom stolpca pri naslovih|two=Dodana {n} preloma stolpcev pri naslovih|few=Dodani {n} prelomi stolpcev pri naslovih|other=Dodanih {n} prelomov stolpcev pri naslovih
+168	one=Najdeno: {n}|other=Najdeno: {n}
+169	one=Dodan bo {n} prelom stolpca namesto obstoječih.|two=Dodana bosta {n} preloma stolpcev namesto obstoječih.|few=Dodani bodo {n} prelomi stolpcev namesto obstoječih.|other=Dodanih bo {n} prelomov stolpcev namesto obstoječih.
+170	one=Dodan bo {n} prelom stolpca.|two=Dodana bosta {n} preloma stolpcev.|few=Dodani bodo {n} prelomi stolpcev.|other=Dodanih bo {n} prelomov stolpcev.
+171	one=Izbran ni noben naslov; odstranjen bo {n} obstoječi prelom.|two=Izbran ni noben naslov; odstranjena bosta {n} obstoječa preloma.|few=Izbran ni noben naslov; odstranjeni bodo {n} obstoječi prelomi.|other=Izbran ni noben naslov; odstranjenih bo {n} obstoječih prelomov.
+172	one=Izrezan {n} znak|two=Izrezana {n} znaka|few=Izrezani {n} znaki|other=Izrezanih {n} znakov
+173	one=Kopiran {n} znak|two=Kopirana {n} znaka|few=Kopirani {n} znaki|other=Kopiranih {n} znakov
+174	one=Prilepljen {n} znak|two=Prilepljena {n} znaka|few=Prilepljeni {n} znaki|other=Prilepljenih {n} znakov
+175	one=Znova odprta {n} datoteka iz zadnje seje.|two=Znova odprti {n} datoteki iz zadnje seje.|few=Znova odprte {n} datoteke iz zadnje seje.|other=Znova odprtih {n} datotek iz zadnje seje.
+176	one=Zamenjano {n} ujemanje (Ctrl+Z razveljavi)|two=Zamenjani {n} ujemanji (Ctrl+Z razveljavi)|few=Zamenjana {n} ujemanja (Ctrl+Z razveljavi)|other=Zamenjanih {n} ujemanj (Ctrl+Z razveljavi)
+177	Povlecite, da spremenite velikost tega stolpca
+178	Spremeni velikost stolpca {col}
+179	Klik: ponastavi ta stolpec na samodejno širino\nPridržanje: ponastavi vse stolpce
+180	Ponastavi stolpec {col} na samodejno širino
+181	Prelom besedila je za ta stolpec vklopljen (kliknite za izklop)\nPridržanje: vsi stolpci znova sledijo nastavitvi preloma v orodni vrstici
+182	Prelom besedila je za ta stolpec izklopljen (kliknite za vklop)\nPridržanje: vsi stolpci znova sledijo nastavitvi preloma v orodni vrstici
+183	Preklopi prelom besedila za stolpec {col}
+184	Prelom besedila ponastavljen za vse stolpce (vklop)
+185	Prelom besedila ponastavljen za vse stolpce (izklop)
+186	Klik: odstrani ta prelom stolpca\nPridržanje: odstrani vse prelome stolpcev
+187	Odstrani prelom stolpca pred stolpcem {col}
+188	Stolpec {col} je skrit, ker vsebuje le prazne vrstice
+189	Stolpci {cols} so skriti, ker vsebujejo le prazne vrstice
+190	Povlecite, da spremenite velikost tega stolpca.\nDesni klik za možnosti.
+191	Kazalec: vrstica {line}
+192	Kazalka: vrstica {line}, stolpec {col}
+193	(skritih praznih: {n})
+194	neshranjene spremembe
+195	Velikost pisave
+196	Razmik med stolpci
+197	Najv. širina stolpca
+198	Prelom besedila stolpca
+199	Premakni prelome stolpcev
+200	Samo spremembe pogleda (velikost pisave, vrsta pisave, razmik, širine, prelom besedila, prelomi stolpcev).\nUrejanje besedila uporablja Ctrl+Z / Ctrl+Y.
+201	Razveljavi spremembo pogleda: {what}
+202	Razveljavi spremembo pogleda (ničesar ni za razveljaviti)
+203	Uveljavi spremembo pogleda: {what}
+204	Uveljavi spremembo pogleda (ničesar ni za uveljaviti)
+205	Uredi stolpec {col}
+206	Urejanje stolpca {col}
+207	kliknite zunaj ali pritisnite Esc za konec · Ctrl+Enter prelomi stolpec tukaj · Ctrl+Shift+Enter ga prelomi na začetku vrstice · Alt+Enter doda naslov pod to vrstico · Ctrl+Alt+Enter: prelomi tukaj in dodaj naslov
+208	Pojdi na vrstico (1–{max})
+209	Ctrl+C kopiraj · Ctrl+X izreži · Delete izbriše · tipkajte za zamenjavo
+210	gumb ↶ v naslovni vrstici razveljavi
+211	Prvo ujemanje: {text}
+212	V tej datoteki ni vrstic te vrste
+213	Vaše vrste naslovov
+214	(razlikuj velike in male črke)
+215	(neveljavno)
+216	S temi vrstami naslovov ni novih prelomov.
+217	Naslov
+218	Ctrl+Z razveljavi
+219	NASLOV
+220	Poglavje
+221	Del
+222	Ni še naslovov: dodajte enega na seznam.
+223	Vsak niz {fill} je dolg {count} znakov ne glede na širino stolpca. Zapiše se kot {fill:-:{count}}.
+224	Ustreza le širini stolpca, v katerega ga dodate, izmerjeni ob dodajanju. Pozneje ne spremeni velikosti.
+225	»Dodaj naslov« zdaj doda: {header}
+226	Shranjevanje ni uspelo: {error}
+227	Preneseno namesto shranjeno na mestu, ker {reason}.
+228	{name} ima neshranjene spremembe. Jih želite shraniti pred zaprtjem?
+229	Ta datoteka ima neshranjene spremembe. Jih želite shraniti pred zaprtjem?
+230	Zapri {name}
+231	Ta datoteka je bila zunaj aplikacije premaknjena, preimenovana ali izbrisana.\nZ ukazom Shrani kot obdržite tukaj prikazano besedilo.
+232	{name} ima neshranjene spremembe. Druga aplikacija bo odprla zadnjo shranjeno različico. Želite nadaljevati?
+233	Iskanje datoteke {name} v vašem računalniku …
+234	Izberite aplikacijo, v kateri boste odprli {name}.
+235	Ukaza Odpri z ni mogoče prikazati: {error}
+236	Želite znova naložiti {name} z diska? Vaše neshranjene spremembe bodo zamenjane (Ctrl+Z jih vrne).
+237	Datoteke {name} ni mogoče znova naložiti: {error}
+238	{name} je že posodobljena
+239	{name} znova naložena z diska
+240	»{name}« ni mogoče uporabiti kot ime datoteke (ne sme biti prazno ali vsebovati \ / : * ? " < > |).
+241	Datoteke {name} ni mogoče preimenovati: {error}
+242	{old} preimenovana v {name}
+243	Mape ni mogoče odpreti: {error}
+244	ta datoteka
+245	Datoteke {name} ni mogoče odpreti: {error}
+246	Znova odpri datoteke iz zadnje seje ({n})
+247	Znova odprtih {ok} od {total} datotek; {failed} ni bilo mogoče odpreti.
+248	ni najdeno
+249	Odstrani iz nedavnih datotek
+250	Odstrani {name} iz nedavnih datotek
+251	Te datoteke ni mogoče odpreti: {error}
+252	Datoteke {name} ni mogoče prebrati.
+253	Velikost pisave {size}px
+254	Korak velikosti pisave: {size}px
+255	Najv. širina stolpca: {px} px ({pct} %)\nNajvečja širina, ki jo lahko ima stolpec. Stolpci, ki ste jim spremenili velikost, obdržijo svojo širino.\nPovlecite za spremembo.
+256	Velikost pisave: {px} px\nPovlecite za spremembo. Deluje tudi Ctrl+kolesce ali ščip na sledilni ploščici; z desnim klikom na A− / A+ izberete velikost koraka.
+257	Razmik med stolpci: {px} px\nPovlecite za spremembo.
+258	Jezik
+259	Samodejno (jezik računalnika)
+260	Datoteke ni mogoče odpreti: {error}
+261	{i} od {total}
+262	Ni rezultatov
+263	Zamenjano 1 ujemanje
+264	Stanje širine: Spremenili ste jo vi
+265	Stanje širine: Skupna samodejna širina
+266	Stanje širine: Enaka širina kot stolpec, iz katerega se nadaljuje
+267	Stanje preloma: Prelom stolpca začne naslednji stolpec
+268	Stanje preloma: Brez preloma
+269	prelom vklopljen
+270	prelom izklopljen
+271	Prelom vklopljen
+272	Prelom izklopljen
+273	Ni spremembe pogleda za razveljavitev
+274	Ni spremembe pogleda za uveljavitev
+275	Ničesar ni za razveljaviti
+276	Ničesar ni za uveljaviti
+277	Dodan naslov in tam začet nov stolpec
+278	Dodan naslov
+279	Shranjeno
+280	{name} shranjena
+281	{name} prenesena
+282	Nastavitve pogleda za {name} ponastavljene na privzete in prelomi stolpcev odstranjeni
+283	Nastavitve pogleda za {name} ponastavljene na privzete
+284	Čisti pogled: Vklop
+285	Vsi stolpci ponastavljeni na samodejno širino
+286	Pojdi
+287	Ta stolpec je prazen: vanj nekaj napišite, preden začnete nov stolpec.
+288	To je sam začetek besedila: nov stolpec se ne more začeti pred njim.
+289	Ta vrstica že začenja svoj stolpec: nad njo v stolpcu ni ničesar za ločiti.
+290	Nad to točko je v stolpcu le prazen prostor: prelom tukaj bi pustil prazen stolpec.
+291	Prelom stolpca ne more biti na samem začetku ali koncu besedila.
+292	Dodaj prelom stolpca
+293	Vrstice, podčrtane z === ali ---
+294	Vrstice, ki se začnejo z Poglavje, Del, Razdelek, Knjiga, Dejanje, Prizor, Prolog in podobnimi besedami
+295	Oštevilčeni naslovi, na primer »1. Uvod« ali »IV. Konec«
+296	Kratke vrstice Z VELIKIMI ČRKAMI
+297	Kratke vrstice, podobne naslovom, ki stojijo same med praznimi vrsticami
+298	Prazne vrstice (stolpec se začne pri prvem besedilu za vsako prazno vrstico)
+299	Ni najdenih naslovov za prelom.
+300	Najprej odprite datoteko, nato v njej poiščite naslove.
+301	Se začne z
+302	Vsebuje
+303	Ne izberi ničesar
+304	Shrani vrsto
+305	Vnesite besedilo ali vzorec, ki ga ima vrstica naslova.
+306	Ta regularni izraz ni veljaven.
+307	npr. ^Dan \d+$
+308	Odstrani vse prelome stolpcev
+309	Vsi prelomi stolpcev odstranjeni
+310	Začnite naslov iz tega. Črte se prilagodijo trenutni širini stolpca, v katerega ga dodate, in nato obdržijo to dolžino.
+311	Začnite naslov iz tega
+312	Dodaj naslov
+313	Najprej vnesite naslov (ali začnite iz ene od zgornjih vrst).
+314	Shrani spremembe
+315	Meni naslovov
+316	Najprej ustvarite naslov, nato ga izberite.
+317	Z desnim klikom na vrstico besedila izberite, kje se začne nov stolpec
+318	Z desnim klikom na vrstico besedila izberite, kam gre naslov
+319	Klik: izberite ali ustvarite naslov za dodajanje (privzetega naslova še nimate)
+320	Klik: dodaj izbrani naslov pod to vrstico\nPridržanje: začni nov stolpec in tam dodaj naslov\nNaslov spremenite v Meni naslovov … spodaj\nMed tipkanjem: Alt+Enter ga doda pod vrstico s kazalko, Ctrl+Alt+Enter tam začne tudi nov stolpec
+321	Odložišče tukaj ni na voljo; uporabite Ctrl+C.
+322	Brskalnik ni dovolil branja odložišča. Kliknite v besedilo in pritisnite Ctrl+V.
+323	V odložišču ni besedila za lepljenje.
+332	Besedilna datoteka
+334	Ta datoteka je bila zunaj aplikacije spremenjena, odkar ste jo odprli, znova naložili ali shranili.\nKliknite ikono, da naložite novo različico (vaše neshranjene spremembe bi bile zamenjane).
+335	Ta datoteka je bila zunaj aplikacije spremenjena, odkar ste jo odprli, znova naložili ali shranili.\nKliknite ikono, da naložite novo različico.
+336	Neshranjene spremembe
+337	Izberite drug program za odpiranje te datoteke (»Odpri z« v sistemu Windows)
+338	Najprej shranite to datoteko: v vašem računalniku je še ni
+339	Pokaži to datoteko v Raziskovalcu
+340	Aplikacija ne ve, v kateri mapi je ta datoteka
+341	Preimenuj to datoteko na disku
+342	Spremeni ime, pod katerim bo shranjena nova datoteka
+343	Znova preberi datoteko z diska (prevzame spremembe iz drugih programov)
+344	Najprej preklopite na ta zavihek
+346	Ta datoteka še ni shranjena v vašem računalniku, zato ni ničesar za znova naložiti.
+347	Novo ime datoteke
+350	Ponastavi nastavitve pogleda
+351	povlečeno
+355	Ni nedavnih datotek
+356	Počisti nedavne datoteke
+357	Nedavne datoteke počiščene.
+358	Te datoteke ni mogoče odpreti.
+359	Besedilne datoteke
+360	Te datoteke ni mogoče prebrati.
+362	Vklop
+363	Korak velikosti pisave za A− / A+
+364	1 (privzeto)
+365	Položaj skoka pri pomikanju (od levega roba)
+366	Kam pogled postavi črto stolpca, ko se pomakne namesto vas: ko tipkanje ali prelom s tipkovnico začne nov stolpec, ko razveljavitev ali uveljavitev premakne kazalko z zaslona in ko se odpre nova datoteka.\n0 % = levi rob, 50 % = sredina zaslona. Nastavitev celotne aplikacije.
+367	Prekrivnost nadzorne vrstice in drsnega traku
+368	Ustvarite, urejajte in izbirajte svoje naslove
+372	Skrij zamenjavo
+373	Najprej odprite datoteko.
+374	Odpri z
+375	Poglavje {n}
+376	Del {n}

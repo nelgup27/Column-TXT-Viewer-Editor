@@ -1,0 +1,354 @@
+0	Tendua badiliko la mwonekano
+1	Rudia badiliko la mwonekano
+2	Fungua faili
+3	Faili mpya, fungua faili, au faili za hivi karibuni
+4	Menyu ya kichupo kipya
+5	Fungua faili ya TXT
+6	Fungua faili ya TXT
+7	Anzisha faili mpya tupu ya maandishi
+8	Mpya
+9	Hifadhi (Ctrl+S)\nBofya kulia: Hifadhi kama…
+10	Hifadhi
+11	Hifadhi kama… (Ctrl+Shift+S)
+12	Hifadhi kama
+13	Tafuta… (Ctrl+F)
+14	Tafuta
+15	Badilisha… (Ctrl+Shift+F)
+16	Badilisha
+17	Nenda kwenye mstari… (Ctrl+G)
+18	Nenda kwenye mstari
+19	Hakuna faili iliyopakiwa
+20	Upana wa juu wa safu
+21	Fonti
+22	Nafasi
+23	Washa au zima ufungaji wa maneno kwa kila safu (kitufe cha ↩ cha kila safu kinatangulia)
+24	Ufungaji wa maneno
+25	wa jumla
+26	Imezimwa
+27	Punguza ukubwa wa fonti (bofya kulia kubadilisha hatua)
+28	Ongeza ukubwa wa fonti (bofya kulia kubadilisha hatua)
+29	Aina ya herufi
+30	Tafuta vichwa katika maandishi na uongeze kigawanyo cha safu kwa kila kimoja (chagua aina za vichwa)
+31	Kugawa kiotomatiki…
+32	Ficha nambari za safu, vitenganishi, vitufe na mistari ya kigawanyo, upau wa kusogeza na upau wa taarifa wa chini (Ctrl+Tab)
+33	Mwonekano safi: Umezimwa
+38	Mipangilio ya Programu Nzima
+39	Soma katika safu
+40	Fungua faili ya maandishi matupu kwa kitufe cha + juu (au Ctrl+O), au iburute kwenye dirisha. Maandishi hutiririka chini katika kila safu, kisha huendelea katika inayofuata. Safu zote zina upana mmoja, unaowekwa na maandishi mapana zaidi, hadi upana wa juu ulioteua. Safu unayobadilisha ukubwa wake hubaki na upana wake.
+41	Mwonekano wako haubadilishi faili yako kamwe.
+42	Mabadiliko ya maandishi (kuandika, kukata, kubandika, kuongeza kichwa) ndiyo pekee ambayo Hifadhi huandika kwenye faili, na yana kutendua kwake: Ctrl+Z / Ctrl+Y. Mabadiliko ya mwonekano (upana wa safu, vigawanyo vya safu, ufungaji wa maneno, aina ya herufi, ukubwa wa fonti, nafasi) hubadilisha tu jinsi faili inavyoonyeshwa. Yana kutendua tofauti, Ctrl+Shift+Z / Ctrl+Shift+Y, hayahifadhiwi kwenye faili kamwe, na hukumbukwa kwa kila faili katika data ya programu pekee kwenye kompyuta hii.
+43	Bofya popote katika maandishi kuhariri safu hiyo, kisha bofya mahali pengine au bonyeza Esc kumaliza. Bofya kulia mahali fulani kuanzisha safu mpya hapo. Hifadhi kwa kitufe cha Hifadhi au Ctrl+S.
+44	Buruta ukingo wa kulia wa safu yoyote kubadilisha ukubwa wake. Bofya kulia ukingo wa safu kurejesha upana wa kiotomatiki au kuondoa kigawanyo cha safu. Ukingo mnene unaonyesha safu uliyobadilisha ukubwa; ukingo wa vistari unaonyesha kigawanyo cha safu. Washa au zima ufungaji wa maneno kwenye upau wa zana. Bana padi ya kugusa au shikilia Ctrl na usogeze kubadilisha ukubwa wa fonti. Tumia upau wa kusogeza wa mlalo, Shift + gurudumu la kipanya, au vitufe vya mshale kushoto na kulia kusogea kati ya safu.
+45	Safu za maandishi zinazosogezwa
+46	Tayari
+47	Bofya: rejesha safu hii kwenye upana wa kiotomatiki\nShikilia: rejesha kila safu kwenye upana wa kiotomatiki
+48	Weka upya upana wa safu
+49	Bofya: ondoa kigawanyo cha safu katika mstari huu\nShikilia: ondoa kila kigawanyo cha safu
+50	Ondoa kigawanyo cha safu
+51	Hifadhi kama…
+52	Fungua tena faili za kipindi kilichopita
+53	Faili mpya
+54	Fungua faili…
+55	Faili za hivi karibuni
+56	Fungua kwa programu nyingine…
+57	Badilisha jina…
+58	Fungua folda iliyo na faili
+59	Pakia upya faili kutoka diski
+60	Ongeza kigawanyo cha safu kwa kila kichwa, kwa kutumia aina chaguomsingi za vichwa (bila kidirisha)
+61	Kugawa kiotomatiki
+62	Weka upya mipangilio yote ya mwonekano ya faili hii
+63	Kuhusu
+64	Funga (Esc)
+65	Funga
+66	Toleo
+67	Husoma na kuhariri faili za maandishi matupu zilizopangwa katika safu, kama kurasa za kitabu: maandishi hutiririka chini katika safu moja na kuendelea hadi inayofuata, nawe unasogeza kando. Unaweza kuweka upana wa safu, ufungaji wa maneno kwa kila faili au kila safu, kuanzisha safu mpya popote (au kwa kila kichwa), na kuongeza vichwa vyako.
+68	Kila kitu hufanyika kwenye kompyuta yako. Programu hufanya kazi nje ya mtandao na faili zako hazipakiwi kamwe.
+69	© 2026 Column TXT Viewer & Editor.
+70	Njia za mkato
+71	Zile maalum kwa programu hii pekee. Zile za kawaida (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C na kadhalika) hufanya kazi kama unavyotarajia.
+72	Safu na vichwa (unapohariri safu)
+73	Anzisha safu mpya kwenye kiteuzi
+74	Anzisha safu mpya mwanzoni mwa mstari
+75	Ongeza kichwa chako chini ya mstari huu
+76	Anzisha safu mpya na uongeze kichwa chako
+77	Maliza kuhariri safu
+78	Mwonekano
+79	Tendua / rudia badiliko la mwonekano (upana, ufungaji, vigawanyo, ukubwa), tofauti na kutendua maandishi
+80	Mwonekano safi washa / zima
+81	Kipanya
+82	Bofya kulia maandishi
+83	Vigawanyo vya safu, Ongeza kichwa, Menyu ya vichwa
+84	Bofya kulia mstari wa safu
+85	Weka upya upana, ondoa kigawanyo
+86	Buruta mstari wa safu
+87	Badilisha ukubwa wa safu
+88	Shikilia kitufe au kipengee cha menyu
+89	Kitendo chake cha "Shikilia" (kinaonyeshwa kwenye kidokezo)
+90	Bofya kulia kichupo
+91	Fungua kwa, badilisha jina, folda, pakia upya, kugawa kiotomatiki, weka upya mwonekano
+92	Bofya kulia upau wa vidhibiti
+93	Uangavu wa upau na upau wa kusogeza
+94	Bofya kulia A− / A+
+95	Hatua ya ukubwa wa fonti
+96	Hifadhi mabadiliko?
+97	Usihifadhi
+98	Ghairi
+99	Ongeza kichwa
+100	Ghairi: funga na utendue mabadiliko (Esc)
+101	Chagua mojawapo ya vichwa vyako. "Ongeza kichwa" katika menyu ya kubofya kulia kisha hukiongeza mara moja chini ya mstari huo (kishikilie ili pia kuanzisha safu mpya kwenye kichwa). Rudi hapa wakati wowote kwa "Menyu ya vichwa…" katika menyu ya kubofya kulia.
+102	Tengeneza kichwa
+103	Anza kutoka:
+104	Upana kamili:
+105	Urefu wa mfuatano wa {fill}
+106	Mipangilio ya kujaza:
+107	Upana wa safu
+108	Weka idadi
+109	Herufi katika kila mfuatano wa {fill}
+110	Herufi katika kila mfuatano wa kujaza
+111	herufi kila moja
+112	Nambari ya kichwa kijacho cha {n} katika faili hii:
+113	kiotomatiki
+114	Acha wazi kuendelea kuhesabu kutoka kichwa kilicho juu. Vichwa vya baadaye vitaendelea kuhesabu kutoka hapa.
+115	Maandishi ya kichwa
+116	Andika kichwa, au anza kutoka kimoja kilicho juu. {n} inakuwa nambari ya kichwa; {fill:=} hurudia = hadi upana wa safu ya sasa, {fill:=:10} hutengeneza 10.
+117	Ongeza kwenye orodha →
+118	Vichwa vyako
+119	Weka mabadiliko yako na ufunge
+120	Hifadhi na Ufunge
+121	Ongeza kichwa kilichochaguliwa chini ya mstari (kinakuwa kichwa ambacho "Ongeza kichwa" huongeza)
+122	Ongeza
+123	Ongeza vigawanyo vya safu kwenye vichwa
+124	Weka alama kwenye aina za mistari zinazohesabiwa kama vichwa. Kila kimoja huanzisha safu mpya.
+125	Chagua zote
+126	Fafanua aina mpya ya kichwa
+127	Jina
+128	Jina (si lazima)
+129	Jinsi ya kulinganisha
+130	Mstari unaanza na
+131	Mstari una
+132	Mstari mzima ni
+133	Usemi wa kawaida
+134	Maandishi au mchoro
+135	k.m. Sehemu, ***, Siku
+136	Linganisha herufi kubwa/ndogo
+137	Ongeza aina
+138	Ondoa kwanza vigawanyo vya safu vilivyopo vya faili hii
+139	Ongeza vigawanyo
+140	Onyesha kubadilisha (Ctrl+Shift+F)
+141	Onyesha kubadilisha
+142	Linganisho lililotangulia (Shift+Enter)
+143	Linganisho lililotangulia
+144	Linganisho linalofuata (Enter)
+145	Linganisho linalofuata
+146	Badilisha kwa
+147	Badilisha linganisho hili (Enter)
+148	Badilisha kila linganisho (Ctrl+Alt+Enter)
+149	Badilisha zote
+150	Gawa safu mwanzoni mwa mstari
+151	Gawa safu hapa
+152	Tengeneza, hariri na uchague vichwa vyako, na uweke nambari inayofuata ya {n}
+153	Menyu ya vichwa…
+154	Kata
+155	Nakili
+156	Bandika
+157	Tendua
+158	Rudia
+159	Chagua Zote
+160	one=herufi {n}|other=herufi {n}
+161	one=safu {n}|other=safu {n}
+162	one=kigawanyo {n} cha safu|other=vigawanyo {n} vya safu
+163	one=Ongeza kigawanyo {n} cha safu|other=Ongeza vigawanyo {n} vya safu
+164	one=Ondoa kigawanyo {n} cha safu|other=Ondoa vigawanyo {n} vya safu
+165	one=Herufi {n} imechaguliwa|other=Herufi {n} zimechaguliwa
+166	one=Kigawanyo {n} cha safu kimeongezwa kwenye vichwa (vigawanyo vya zamani vimeondolewa)|other=Vigawanyo {n} vya safu vimeongezwa kwenye vichwa (vigawanyo vya zamani vimeondolewa)
+167	one=Kigawanyo {n} cha safu kimeongezwa kwenye vichwa|other=Vigawanyo {n} vya safu vimeongezwa kwenye vichwa
+168	one={n} imepatikana|other={n} zimepatikana
+169	one=Kigawanyo {n} cha safu kitaongezwa, badala ya vilivyopo.|other=Vigawanyo {n} vya safu vitaongezwa, badala ya vilivyopo.
+170	one=Kigawanyo {n} cha safu kitaongezwa.|other=Vigawanyo {n} vya safu vitaongezwa.
+171	one=Hakuna vichwa vilivyochaguliwa; kigawanyo {n} kilichopo kitaondolewa.|other=Hakuna vichwa vilivyochaguliwa; vigawanyo {n} vilivyopo vitaondolewa.
+172	one=Herufi {n} imekatwa|other=Herufi {n} zimekatwa
+173	one=Herufi {n} imenakiliwa|other=Herufi {n} zimenakiliwa
+174	one=Herufi {n} imebandikwa|other=Herufi {n} zimebandikwa
+175	one=Faili {n} ya kipindi kilichopita imefunguliwa tena.|other=Faili {n} za kipindi kilichopita zimefunguliwa tena.
+176	one=Linganisho {n} limebadilishwa (Ctrl+Z hutendua)|other=Malinganisho {n} yamebadilishwa (Ctrl+Z hutendua)
+177	Buruta kubadilisha ukubwa wa safu hii
+178	Badilisha ukubwa wa safu ya {col}
+179	Bofya: rejesha safu hii kwenye upana wa kiotomatiki\nShikilia: weka upya kila safu
+180	Rejesha safu ya {col} kwenye upana wa kiotomatiki
+181	Ufungaji wa maneno umewashwa kwa safu hii (bofya kuzima)\nShikilia: kila safu inafuata tena mpangilio wa Ufungaji wa maneno wa upau wa zana
+182	Ufungaji wa maneno umezimwa kwa safu hii (bofya kuwasha)\nShikilia: kila safu inafuata tena mpangilio wa Ufungaji wa maneno wa upau wa zana
+183	Washa/zima ufungaji wa maneno kwa safu ya {col}
+184	Ufungaji wa maneno umewekwa upya kwa safu zote (umewashwa)
+185	Ufungaji wa maneno umewekwa upya kwa safu zote (umezimwa)
+186	Bofya: ondoa kigawanyo hiki cha safu\nShikilia: ondoa kila kigawanyo cha safu
+187	Ondoa kigawanyo cha safu kabla ya safu ya {col}
+188	Safu ya {col} imefichwa kwa sababu ina mistari tupu tu
+189	Safu {cols} zimefichwa kwa sababu zina mistari tupu tu
+190	Buruta kubadilisha ukubwa wa safu hii.\nBofya kulia kwa chaguo.
+191	Kielekezi: mstari {line}
+192	Kiteuzi: mstari {line}, safu {col}
+193	({n} tupu zimefichwa)
+194	mabadiliko ambayo hayajahifadhiwa
+195	Ukubwa wa fonti
+196	Nafasi ya safu
+197	Upana wa juu wa safu
+198	Ufungaji wa maneno wa safu
+199	Hamisha vigawanyo vya safu
+200	Mabadiliko ya mwonekano pekee (fonti, aina ya herufi, nafasi, upana, ufungaji wa maneno, vigawanyo vya safu).\nUhariri wa maandishi hutumia Ctrl+Z / Ctrl+Y.
+201	Tendua badiliko la mwonekano: {what}
+202	Tendua badiliko la mwonekano (hakuna cha kutendua)
+203	Rudia badiliko la mwonekano: {what}
+204	Rudia badiliko la mwonekano (hakuna cha kurudia)
+205	Hariri safu ya {col}
+206	Inahariri safu ya {col}
+207	bofya nje au bonyeza Esc kumaliza · Ctrl+Enter hugawa safu hapa · Ctrl+Shift+Enter huigawa mwanzoni mwa mstari · Alt+Enter huongeza kichwa chini ya mstari huu · Ctrl+Alt+Enter: gawa hapa na uongeze kichwa
+208	Nenda kwenye mstari (1–{max})
+209	Ctrl+C nakili · Ctrl+X kata · Delete huondoa · andika kubadilisha
+210	kitufe cha ↶ kwenye upau wa kichwa hutendua
+211	Linganisho la kwanza: {text}
+212	Hakuna mistari ya aina hii katika faili hii
+213	Aina zako za vichwa
+214	(linganisha herufi kubwa/ndogo)
+215	(si sahihi)
+216	Hakuna vigawanyo vipya kwa aina hizi za vichwa.
+217	Kichwa
+218	Ctrl+Z hutendua
+219	KICHWA
+220	Sura
+221	Sehemu
+222	Bado hakuna vichwa: ongeza kimoja kwenye orodha.
+223	Kila mfuatano wa {fill} una urefu wa herufi {count}, bila kujali upana wa safu. Huandikwa kama {fill:-:{count}}.
+224	Hulingana tu na upana wa safu unayoiongeza, uliopimwa unapoiongeza. Haibadiliki ukubwa baadaye.
+225	"Ongeza kichwa" sasa huongeza: {header}
+226	Imeshindwa kuhifadhi: {error}
+227	Imepakuliwa badala ya kuhifadhiwa mahali pake kwa sababu {reason}.
+228	{name} ina mabadiliko ambayo hayajahifadhiwa. Ungependa kuyahifadhi kabla ya kufunga?
+229	Faili hii ina mabadiliko ambayo hayajahifadhiwa. Ungependa kuyahifadhi kabla ya kufunga?
+230	Funga {name}
+231	Faili hii ilihamishwa, ilibadilishwa jina au ilifutwa nje ya programu.\nTumia Hifadhi kama kuweka maandishi yanayoonyeshwa hapa.
+232	{name} ina mabadiliko ambayo hayajahifadhiwa. Programu nyingine itafungua toleo lililohifadhiwa mwisho. Uendelee?
+233	Inatafuta {name} kwenye kompyuta yako…
+234	Chagua programu ya kufungua {name}.
+235	Imeshindwa kuonyesha Fungua kwa: {error}
+236	Pakia upya {name} kutoka diski? Mabadiliko yako ambayo hayajahifadhiwa yatabadilishwa (Ctrl+Z huyarudisha).
+237	Imeshindwa kupakia upya {name}: {error}
+238	{name} tayari ni ya sasa
+239	{name} imepakiwa upya kutoka diski
+240	"{name}" haiwezi kutumika kama jina la faili (haliwezi kuwa tupu au kuwa na \ / : * ? " < > |).
+241	Imeshindwa kubadilisha jina la {name}: {error}
+242	{old} imebadilishwa jina kuwa {name}
+243	Imeshindwa kufungua folda: {error}
+244	faili hii
+245	Imeshindwa kufungua {name}: {error}
+246	Fungua tena faili za kipindi kilichopita ({n})
+247	Faili {ok} kati ya {total} zimefunguliwa tena; {failed} hazikuweza kufunguliwa.
+248	haipatikani
+249	Ondoa kwenye faili za hivi karibuni
+250	Ondoa {name} kwenye faili za hivi karibuni
+251	Imeshindwa kufungua faili hiyo: {error}
+252	Imeshindwa kusoma {name}.
+253	Ukubwa wa fonti {size}px
+254	Hatua ya ukubwa wa fonti: {size}px
+255	Upana wa juu wa safu: {px} px ({pct}%)\nUpana mkubwa zaidi ambao safu inaweza kuwa nao. Safu ulizobadilisha ukubwa hubaki na upana wake.\nBuruta kubadilisha.
+256	Ukubwa wa fonti: {px} px\nBuruta kubadilisha. Ctrl+gurudumu au kubana padi ya kugusa pia hufanya kazi; bofya kulia A− / A+ kuchagua ukubwa wa hatua.
+257	Nafasi kati ya safu: {px} px\nBuruta kubadilisha.
+258	Lugha
+259	Kiotomatiki (lugha ya kompyuta)
+260	Imeshindwa kufungua faili: {error}
+261	{i} kati ya {total}
+262	Hakuna matokeo
+263	Linganisho 1 limebadilishwa
+264	Hali ya upana: Umebadilishwa nawe
+265	Hali ya upana: Upana wa kiotomatiki wa pamoja
+266	Hali ya upana: Upana sawa na safu inayoendelezwa
+267	Hali ya kigawanyo: Kigawanyo cha safu huanzisha safu inayofuata
+268	Hali ya kigawanyo: Hakuna kigawanyo
+269	ufungaji wa maneno umewashwa
+270	ufungaji wa maneno umezimwa
+271	Ufungaji wa maneno umewashwa
+272	Ufungaji wa maneno umezimwa
+273	Hakuna badiliko la mwonekano la kutendua
+274	Hakuna badiliko la mwonekano la kurudia
+275	Hakuna cha kutendua
+276	Hakuna cha kurudia
+277	Kichwa kimeongezwa na safu mpya imeanzishwa hapo
+278	Kichwa kimeongezwa
+279	Imehifadhiwa
+280	{name} imehifadhiwa
+281	{name} imepakuliwa
+282	Mipangilio ya mwonekano ya {name} imerejeshwa kwa chaguomsingi na vigawanyo vya safu vimeondolewa
+283	Mipangilio ya mwonekano ya {name} imerejeshwa kwa chaguomsingi
+284	Mwonekano safi: Umewashwa
+285	Safu zote zimerejeshwa kwenye upana wa kiotomatiki
+286	Nenda
+287	Safu hii ni tupu: andika kitu ndani yake kabla ya kuanzisha safu mpya.
+288	Huu ndio mwanzo kabisa wa maandishi: safu mpya haiwezi kuanza kabla yake.
+289	Mstari huu tayari unaanza safu yake: hakuna kitu juu yake katika safu cha kutenganisha.
+290	Kuna nafasi tupu tu juu ya sehemu hii katika safu: kugawa hapa kungeacha safu tupu.
+291	Kigawanyo cha safu hakiwezi kuwa mwanzoni kabisa au mwishoni kabisa mwa maandishi.
+292	Ongeza kigawanyo cha safu
+293	Mistari iliyopigiwa mstari kwa === au ---
+294	Mistari inayoanza na Sura, Sehemu, Kifungu, Kitabu, Onyesho, Tukio, Utangulizi na maneno kama hayo
+295	Vichwa vyenye nambari, kama "1. Utangulizi" au "IV. Mwisho"
+296	Mistari mifupi YENYE HERUFI KUBWA TU
+297	Mistari mifupi inayofanana na mada inayosimama peke yake kati ya mistari tupu
+298	Mistari tupu (safu huanza kwenye maandishi ya kwanza baada ya kila mstari tupu)
+299	Hakuna vichwa vilivyopatikana vya kugawa.
+300	Fungua faili kwanza, kisha uitafute vichwa.
+301	Huanza na
+302	Ina
+303	Usichague chochote
+304	Hifadhi aina
+305	Andika maandishi au mchoro ambao mstari wa kichwa unao.
+306	Usemi huo wa kawaida si sahihi.
+307	k.m. ^Siku \d+$
+308	Ondoa vigawanyo vyote vya safu
+309	Vigawanyo vyote vya safu vimeondolewa
+310	Anzisha kichwa chako kutoka hiki. Mistari hulinganishwa na upana wa sasa wa safu unayokiongeza, na hubaki na urefu huo baadaye.
+311	Anzisha kichwa chako kutoka hiki
+312	Ongeza Kichwa
+313	Andika kichwa kwanza (au anza kutoka mojawapo ya aina zilizo juu).
+314	Hifadhi mabadiliko
+315	Menyu ya vichwa
+316	Tengeneza kichwa kwanza, kisha ukichague.
+317	Bofya kulia kwenye mstari wa maandishi kuchagua mahali safu mpya inapoanza
+318	Bofya kulia kwenye mstari wa maandishi kuchagua mahali kichwa kinapokwenda
+319	Bofya: chagua au tengeneza kichwa cha kuongeza (bado huna kichwa chaguomsingi)
+320	Bofya: ongeza kichwa ulichochagua chini ya mstari huu\nShikilia: anzisha safu mpya na uongeze kichwa hapo\nBadilisha kichwa kwa Menyu ya vichwa… hapa chini\nUnapoandika: Alt+Enter hukiongeza chini ya mstari wa kiteuzi, Ctrl+Alt+Enter pia huanzisha safu mpya hapo
+321	Ubao wa kunakili haupatikani hapa; tumia Ctrl+C badala yake.
+322	Kivinjari hakikuruhusu kusoma ubao wa kunakili. Bofya ndani ya maandishi na ubonyeze Ctrl+V badala yake.
+323	Ubao wa kunakili hauna maandishi ya kubandika.
+332	Faili ya maandishi
+334	Faili hii ilibadilishwa nje ya programu tangu ulipoifungua, kuipakia upya au kuihifadhi.\nBofya ikoni hii kupakia toleo jipya (mabadiliko yako ambayo hayajahifadhiwa yangebadilishwa).
+335	Faili hii ilibadilishwa nje ya programu tangu ulipoifungua, kuipakia upya au kuihifadhi.\nBofya ikoni hii kupakia toleo jipya.
+336	Mabadiliko ambayo hayajahifadhiwa
+337	Chagua programu nyingine ya kufungua faili hii ("Open with" ya Windows)
+338	Hifadhi faili hii kwanza: bado haiko kwenye kompyuta yako
+339	Onyesha faili hii katika File Explorer
+340	Programu haijui faili hii iko katika folda gani
+341	Badilisha jina la faili hii kwenye diski
+342	Badilisha jina ambalo faili hii mpya itahifadhiwa nalo
+343	Soma faili tena kutoka diski (huchukua mabadiliko yaliyofanywa katika programu nyingine)
+344	Badili hadi kichupo hiki kwanza
+346	Faili hii bado haijahifadhiwa kwenye kompyuta yako, kwa hivyo hakuna cha kupakia upya.
+347	Jina jipya la faili
+350	Weka upya mipangilio ya mwonekano
+351	imeburutwa ndani
+355	Hakuna faili za hivi karibuni
+356	Futa faili za hivi karibuni
+357	Faili za hivi karibuni zimefutwa.
+358	Imeshindwa kufungua faili hiyo.
+359	Faili za maandishi
+360	Imeshindwa kusoma faili hiyo.
+362	Umewashwa
+363	Hatua ya ukubwa wa fonti kwa A− / A+
+364	1 (chaguomsingi)
+365	Mahali pa kuruka kwa usogezaji (kutoka ukingo wa kushoto)
+366	Mahali mwonekano unapoweka mstari wa safu unaposogeza kwa niaba yako: kuandika au kigawanyo cha kibodi kinapoanzisha safu mpya, kutendua au kurudia kunaposogeza kiteuzi nje ya skrini, na faili mpya inapofunguliwa.\n0% = ukingo wa kushoto, 50% = katikati ya skrini. Mpangilio wa programu nzima.
+367	Uangavu wa upau wa vidhibiti na upau wa kusogeza
+368	Tengeneza, hariri na uchague vichwa vyako
+372	Ficha kubadilisha
+373	Fungua faili kwanza.
+374	Fungua kwa
+375	Sura ya {n}
+376	Sehemu ya {n}

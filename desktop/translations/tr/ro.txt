@@ -1,0 +1,354 @@
+0	Anulează modificarea afișării
+1	Refă modificarea afișării
+2	Deschide fișiere
+3	Fișier nou, deschide un fișier sau fișiere recente
+4	Meniu filă nouă
+5	Deschide un fișier TXT
+6	Deschide fișier TXT
+7	Începe un fișier text nou, gol
+8	Nou
+9	Salvează (Ctrl+S)\nClic dreapta: Salvează ca…
+10	Salvează
+11	Salvează ca… (Ctrl+Shift+S)
+12	Salvează ca
+13	Caută… (Ctrl+F)
+14	Caută
+15	Înlocuiește… (Ctrl+Shift+F)
+16	Înlocuiește
+17	Salt la linia… (Ctrl+G)
+18	Salt la linie
+19	Niciun fișier încărcat
+20	Lățime maximă coloană
+21	Font
+22	Spațiu
+23	Activează sau dezactivează încadrarea textului pentru toate coloanele (butonul ↩ al fiecărei coloane are prioritate)
+24	Încadrare text
+25	globală
+26	Dezactivată
+27	Micșorează fontul (clic dreapta pentru a schimba pasul)
+28	Mărește fontul (clic dreapta pentru a schimba pasul)
+29	Tip de literă
+30	Caută titluri în text și adaugă un salt de coloană la fiecare (alege tipurile de titluri)
+31	Salt automat…
+32	Ascunde numerele coloanelor, separatoarele, butoanele și liniile de salt, bara de derulare și bara de informații de jos (Ctrl+Tab)
+33	Vizualizare curată: Dezactivată
+38	Setări pentru întreaga aplicație
+39	Citește pe coloane
+40	Deschide un fișier text simplu cu butonul + de sus (sau Ctrl+O) sau trage-l în fereastră. Textul curge în jos pe fiecare coloană, apoi continuă în următoarea. Toate coloanele au aceeași lățime, stabilită de textul cel mai lat, până la lățimea maximă aleasă. O coloană pe care o redimensionezi își păstrează propria lățime.
+41	Afișarea nu îți modifică niciodată fișierul.
+42	Modificările de text (tastare, decupare, lipire, adăugarea unui titlu) sunt singurul lucru pe care Salvează îl scrie în fișier și au propria anulare: Ctrl+Z / Ctrl+Y. Modificările de afișare (lățimi de coloană, salturi de coloană, încadrarea textului, tipul de literă, mărimea fontului, spațiul) schimbă doar modul în care este afișat fișierul. Au o anulare separată, Ctrl+Shift+Z / Ctrl+Shift+Y, nu sunt salvate niciodată în fișier și sunt reținute pentru fiecare fișier doar în datele proprii ale aplicației de pe acest computer.
+43	Fă clic oriunde în text pentru a edita acea coloană, apoi fă clic în altă parte sau apasă Esc pentru a termina. Fă clic dreapta pe un loc pentru a începe o coloană nouă acolo. Salvează cu butonul Salvează sau Ctrl+S.
+44	Trage de marginea dreaptă a oricărei coloane pentru a o redimensiona. Fă clic dreapta pe marginea unei coloane pentru a restabili lățimea automată sau a elimina un salt de coloană. O margine groasă marchează o coloană redimensionată de tine; o margine întreruptă marchează un salt de coloană. Activează sau dezactivează încadrarea textului din bara de instrumente. Ciupește touchpadul sau ține apăsat Ctrl și derulează pentru a schimba mărimea fontului. Folosește bara de derulare orizontală, Shift + rotița mouse-ului sau tastele săgeată stânga și dreapta pentru a te deplasa între coloane.
+45	Coloane de text derulabile
+46	Gata
+47	Clic: readuce această coloană la lățimea automată\nȚine apăsat: readuce toate coloanele la lățimea automată
+48	Resetează lățimea coloanei
+49	Clic: elimină saltul de coloană de la această linie\nȚine apăsat: elimină toate salturile de coloană
+50	Elimină saltul de coloană
+51	Salvează ca…
+52	Redeschide fișierele din ultima sesiune
+53	Fișier nou
+54	Deschide fișier…
+55	Fișiere recente
+56	Deschide cu altă aplicație…
+57	Redenumește…
+58	Deschide folderul care conține fișierul
+59	Reîncarcă fișierul de pe disc
+60	Adaugă un salt de coloană la fiecare titlu, folosind tipurile de titluri implicite (fără dialog)
+61	Salt automat
+62	Resetează toate setările de afișare pentru acest fișier
+63	Despre
+64	Închide (Esc)
+65	Închide
+66	Versiune
+67	Citește și editează fișiere text simplu așezate în coloane, ca paginile unei cărți: textul curge în jos pe o coloană și continuă în următoarea, iar tu derulezi lateral prin el. Poți seta lățimile coloanelor, încadrarea textului pe fișier sau pe coloană, poți începe coloane noi oriunde (sau la fiecare titlu) și poți adăuga propriile titluri.
+68	Totul se petrece pe computerul tău. Aplicația funcționează offline, iar fișierele tale nu sunt încărcate niciodată.
+69	© 2026 Column TXT Viewer & Editor.
+70	Comenzi rapide
+71	Doar cele specifice acestei aplicații. Cele obișnuite (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C și așa mai departe) funcționează cum te aștepți.
+72	Coloane și titluri (în timp ce editezi o coloană)
+73	Începe o coloană nouă la cursor
+74	Începe o coloană nouă la începutul liniei
+75	Adaugă titlul tău sub această linie
+76	Începe o coloană nouă și adaugă titlul tău
+77	Termină editarea coloanei
+78	Afișare
+79	Anulează / refă o modificare de afișare (lățimi, încadrare, salturi, mărimi), separat de anularea textului
+80	Vizualizare curată activată / dezactivată
+81	Mouse
+82	Clic dreapta pe text
+83	Salturi de coloană, Adaugă titlu, Meniul titluri
+84	Clic dreapta pe o linie de coloană
+85	Resetează lățimea, elimină un salt
+86	Trage de o linie de coloană
+87	Redimensionează coloana
+88	Ține apăsat un buton sau un element de meniu
+89	Acțiunea sa „Ține apăsat” (afișată în sfatul ecran)
+90	Clic dreapta pe o filă
+91	Deschide cu, redenumește, folder, reîncarcă, salt automat, resetează afișarea
+92	Clic dreapta pe bara de control
+93	Opacitatea barei și a barei de derulare
+94	Clic dreapta pe A− / A+
+95	Pasul mărimii fontului
+96	Salvezi modificările?
+97	Nu salva
+98	Anulează
+99	Adaugă titlu
+100	Anulează: închide și anulează modificările (Esc)
+101	Alege unul dintre titlurile tale. „Adaugă titlu” din meniul de clic dreapta îl adaugă apoi imediat sub acea linie (ține apăsat pentru a începe și o coloană nouă la titlu). Revino aici oricând cu „Meniul titluri…” din meniul de clic dreapta.
+102	Creează un titlu
+103	Pornește de la:
+104	Lățime completă:
+105	Cât de lungi sunt șirurile {fill}
+106	Setări de umplere:
+107	Lățimea coloanei
+108	Setează numărul
+109	Caractere în fiecare șir {fill}
+110	Caractere în fiecare șir de umplere
+111	caractere fiecare
+112	Numărul pentru următorul titlu {n} din acest fișier:
+113	auto
+114	Lasă gol pentru a continua numărătoarea de la titlul de deasupra. Titlurile următoare continuă de aici.
+115	Textul titlului
+116	Scrie titlul sau pornește de la unul de mai sus. {n} devine numărul titlului; {fill:=} repetă = până la lățimea coloanei curente, {fill:=:10} face 10.
+117	Adaugă în listă →
+118	Titlurile tale
+119	Păstrează modificările și închide
+120	Salvează și închide
+121	Adaugă titlul ales sub linie (devine titlul pe care îl adaugă „Adaugă titlu”)
+122	Adaugă
+123	Adaugă salturi de coloană la titluri
+124	Bifează tipurile de linii care contează drept titluri. Fiecare începe o coloană nouă.
+125	Selectează tot
+126	Definește un tip nou de titlu
+127	Nume
+128	Nume (opțional)
+129	Mod de potrivire
+130	Linia începe cu
+131	Linia conține
+132	Linia întreagă este
+133	Expresie regulată
+134	Text sau model
+135	ex. Episodul, ***, Ziua
+136	Potrivire majuscule/minuscule
+137	Adaugă tipul
+138	Elimină mai întâi salturile de coloană existente ale acestui fișier
+139	Adaugă salturi
+140	Arată înlocuirea (Ctrl+Shift+F)
+141	Arată înlocuirea
+142	Potrivirea anterioară (Shift+Enter)
+143	Potrivirea anterioară
+144	Potrivirea următoare (Enter)
+145	Potrivirea următoare
+146	Înlocuiește cu
+147	Înlocuiește această potrivire (Enter)
+148	Înlocuiește toate potrivirile (Ctrl+Alt+Enter)
+149	Înlocuiește tot
+150	Salt de coloană la începutul liniei
+151	Salt de coloană aici
+152	Creează, editează și alege titlurile tale și setează următorul număr {n}
+153	Meniul titluri…
+154	Decupează
+155	Copiază
+156	Lipește
+157	Anulează
+158	Refă
+159	Selectează tot
+160	one={n} caracter|few={n} caractere|other={n} de caractere
+161	one={n} coloană|few={n} coloane|other={n} de coloane
+162	one={n} salt de coloană|few={n} salturi de coloană|other={n} de salturi de coloană
+163	one=Adaugă {n} salt de coloană|few=Adaugă {n} salturi de coloană|other=Adaugă {n} de salturi de coloană
+164	one=Elimină {n} salt de coloană|few=Elimină {n} salturi de coloană|other=Elimină {n} de salturi de coloană
+165	one={n} caracter selectat|few={n} caractere selectate|other={n} de caractere selectate
+166	one=S-a adăugat {n} salt de coloană la titluri (salturile vechi au fost eliminate)|few=S-au adăugat {n} salturi de coloană la titluri (salturile vechi au fost eliminate)|other=S-au adăugat {n} de salturi de coloană la titluri (salturile vechi au fost eliminate)
+167	one=S-a adăugat {n} salt de coloană la titluri|few=S-au adăugat {n} salturi de coloană la titluri|other=S-au adăugat {n} de salturi de coloană la titluri
+168	one={n} găsit|few={n} găsite|other={n} găsite
+169	one=Se va adăuga {n} salt de coloană, înlocuindu-le pe cele existente.|few=Se vor adăuga {n} salturi de coloană, înlocuindu-le pe cele existente.|other=Se vor adăuga {n} de salturi de coloană, înlocuindu-le pe cele existente.
+170	one=Se va adăuga {n} salt de coloană.|few=Se vor adăuga {n} salturi de coloană.|other=Se vor adăuga {n} de salturi de coloană.
+171	one=Niciun titlu selectat; {n} salt existent va fi eliminat.|few=Niciun titlu selectat; {n} salturi existente vor fi eliminate.|other=Niciun titlu selectat; {n} de salturi existente vor fi eliminate.
+172	one=S-a decupat {n} caracter|few=S-au decupat {n} caractere|other=S-au decupat {n} de caractere
+173	one=S-a copiat {n} caracter|few=S-au copiat {n} caractere|other=S-au copiat {n} de caractere
+174	one=S-a lipit {n} caracter|few=S-au lipit {n} caractere|other=S-au lipit {n} de caractere
+175	one=S-a redeschis {n} fișier din ultima sesiune.|few=S-au redeschis {n} fișiere din ultima sesiune.|other=S-au redeschis {n} de fișiere din ultima sesiune.
+176	one=S-a înlocuit {n} potrivire (Ctrl+Z anulează)|few=S-au înlocuit {n} potriviri (Ctrl+Z anulează)|other=S-au înlocuit {n} de potriviri (Ctrl+Z anulează)
+177	Trage pentru a redimensiona această coloană
+178	Redimensionează coloana {col}
+179	Clic: readuce această coloană la lățimea automată\nȚine apăsat: resetează toate coloanele
+180	Readuce coloana {col} la lățimea automată
+181	Încadrarea textului este activată pentru această coloană (clic pentru a o dezactiva)\nȚine apăsat: toate coloanele urmează din nou setarea de încadrare din bara de instrumente
+182	Încadrarea textului este dezactivată pentru această coloană (clic pentru a o activa)\nȚine apăsat: toate coloanele urmează din nou setarea de încadrare din bara de instrumente
+183	Comută încadrarea textului pentru coloana {col}
+184	Încadrarea textului resetată pentru toate coloanele (activată)
+185	Încadrarea textului resetată pentru toate coloanele (dezactivată)
+186	Clic: elimină acest salt de coloană\nȚine apăsat: elimină toate salturile de coloană
+187	Elimină saltul de coloană dinaintea coloanei {col}
+188	Coloana {col} este ascunsă pentru că are doar linii goale
+189	Coloanele {cols} sunt ascunse pentru că au doar linii goale
+190	Trage pentru a redimensiona această coloană.\nClic dreapta pentru opțiuni.
+191	Indicator: linia {line}
+192	Cursor: linia {line}, col. {col}
+193	({n} goale ascunse)
+194	modificări nesalvate
+195	Mărimea fontului
+196	Spațiu între coloane
+197	Lățime maximă coloană
+198	Încadrarea textului coloanei
+199	Mută salturile de coloană
+200	Doar modificări de afișare (mărimea fontului, tip de literă, spațiu, lățimi, încadrarea textului, salturi de coloană).\nEditările de text folosesc Ctrl+Z / Ctrl+Y.
+201	Anulează modificarea afișării: {what}
+202	Anulează modificarea afișării (nimic de anulat)
+203	Refă modificarea afișării: {what}
+204	Refă modificarea afișării (nimic de refăcut)
+205	Editează coloana {col}
+206	Se editează coloana {col}
+207	fă clic în afară sau apasă Esc pentru a termina · Ctrl+Enter face salt de coloană aici · Ctrl+Shift+Enter face salt la începutul liniei · Alt+Enter adaugă un titlu sub această linie · Ctrl+Alt+Enter: salt aici și adaugă titlu
+208	Salt la linia (1–{max})
+209	Ctrl+C copiază · Ctrl+X decupează · Delete elimină · tastează pentru a înlocui
+210	butonul ↶ din bara de titlu anulează
+211	Prima potrivire: {text}
+212	Nu există linii de acest tip în acest fișier
+213	Tipurile tale de titluri
+214	(potrivire majuscule/minuscule)
+215	(nevalid)
+216	Niciun salt nou cu aceste tipuri de titluri.
+217	Titlu
+218	Ctrl+Z anulează
+219	TITLU
+220	Capitolul
+221	Partea
+222	Încă nu ai titluri: adaugă unul în listă.
+223	Fiecare șir {fill} are {count} caractere, indiferent de lățimea coloanei. Se scrie {fill:-:{count}}.
+224	Se potrivește doar cu lățimea coloanei în care îl adaugi, măsurată la adăugare. Nu se redimensionează ulterior.
+225	„Adaugă titlu” adaugă acum: {header}
+226	Nu s-a putut salva: {error}
+227	Descărcat în loc să fie salvat pe loc, deoarece {reason}.
+228	{name} are modificări nesalvate. Vrei să le salvezi înainte de închidere?
+229	Acest fișier are modificări nesalvate. Vrei să le salvezi înainte de închidere?
+230	Închide {name}
+231	Acest fișier a fost mutat, redenumit sau șters în afara aplicației.\nFolosește Salvează ca pentru a păstra textul afișat aici.
+232	{name} are modificări nesalvate. Cealaltă aplicație va deschide ultima versiune salvată. Continui?
+233	Se caută {name} pe computer…
+234	Alege o aplicație în care să deschizi {name}.
+235	Nu s-a putut afișa Deschide cu: {error}
+236	Reîncarci {name} de pe disc? Modificările nesalvate vor fi înlocuite (Ctrl+Z le aduce înapoi).
+237	Nu s-a putut reîncărca {name}: {error}
+238	{name} este deja la zi
+239	{name} reîncărcat de pe disc
+240	„{name}” nu poate fi folosit ca nume de fișier (nu poate fi gol și nu poate conține \ / : * ? " < > |).
+241	Nu s-a putut redenumi {name}: {error}
+242	{old} a fost redenumit în {name}
+243	Nu s-a putut deschide folderul: {error}
+244	acest fișier
+245	Nu s-a putut deschide {name}: {error}
+246	Redeschide fișierele din ultima sesiune ({n})
+247	S-au redeschis {ok} din {total} fișiere; {failed} nu au putut fi deschise.
+248	negăsit
+249	Elimină din fișierele recente
+250	Elimină {name} din fișierele recente
+251	Nu s-a putut deschide acel fișier: {error}
+252	Nu s-a putut citi {name}.
+253	Mărimea fontului {size}px
+254	Pasul mărimii fontului: {size}px
+255	Lățime maximă coloană: {px} px ({pct}%)\nCea mai mare lățime pe care o poate avea o coloană. Coloanele redimensionate de tine își păstrează lățimea.\nTrage pentru a schimba.
+256	Mărimea fontului: {px} px\nTrage pentru a schimba. Funcționează și Ctrl+rotiță sau ciupirea touchpadului; clic dreapta pe A− / A+ pentru a alege pasul.
+257	Spațiu între coloane: {px} px\nTrage pentru a schimba.
+258	Limbă
+259	Automat (limba computerului)
+260	Nu s-a putut deschide fișierul: {error}
+261	{i} din {total}
+262	Niciun rezultat
+263	S-a înlocuit 1 potrivire
+264	Stare lățime: Redimensionată de tine
+265	Stare lățime: Lățime automată comună
+266	Stare lățime: Aceeași lățime ca a coloanei din care continuă
+267	Stare salt: Un salt de coloană începe coloana următoare
+268	Stare salt: Fără salt
+269	încadrare text activată
+270	încadrare text dezactivată
+271	Încadrare text activată
+272	Încadrare text dezactivată
+273	Nicio modificare de afișare de anulat
+274	Nicio modificare de afișare de refăcut
+275	Nimic de anulat
+276	Nimic de refăcut
+277	S-a adăugat un titlu și s-a început o coloană nouă acolo
+278	S-a adăugat un titlu
+279	Salvat
+280	{name} salvat
+281	{name} descărcat
+282	Setările de afișare pentru {name} au fost resetate la valorile implicite, iar salturile de coloană eliminate
+283	Setările de afișare pentru {name} au fost resetate la valorile implicite
+284	Vizualizare curată: Activată
+285	Toate coloanele readuse la lățimea automată
+286	Salt
+287	Această coloană este goală: scrie ceva în ea înainte de a începe o coloană nouă.
+288	Acesta este chiar începutul textului: o coloană nouă nu poate începe înaintea lui.
+289	Această linie începe deja coloana sa: nu există nimic deasupra ei în coloană de despărțit.
+290	Deasupra acestui punct din coloană există doar spațiu gol: un salt aici ar lăsa o coloană goală.
+291	Un salt de coloană nu poate fi chiar la începutul sau la sfârșitul textului.
+292	Adaugă salt de coloană
+293	Linii subliniate cu === sau ---
+294	Linii care încep cu Capitolul, Partea, Secțiunea, Cartea, Actul, Scena, Prolog și cuvinte similare
+295	Titluri numerotate, ca „1. Introducere” sau „IV. Sfârșitul”
+296	Linii scurte CU MAJUSCULE
+297	Linii scurte, ca de titlu, care stau singure între linii goale
+298	Linii goale (o coloană începe la primul text după fiecare linie goală)
+299	Nu s-au găsit titluri la care să se facă salt.
+300	Deschide mai întâi un fișier, apoi caută titluri în el.
+301	Începe cu
+302	Conține
+303	Deselectează tot
+304	Salvează tipul
+305	Scrie textul sau modelul pe care îl are o linie de titlu.
+306	Expresia regulată nu este validă.
+307	ex. ^Ziua \d+$
+308	Elimină toate salturile de coloană
+309	Toate salturile de coloană au fost eliminate
+310	Pornește titlul de aici. Liniile se potrivesc cu lățimea actuală a coloanei în care îl adaugi și își păstrează lungimea ulterior.
+311	Pornește titlul de aici
+312	Adaugă titlu
+313	Scrie mai întâi titlul (sau pornește de la unul dintre tipurile de mai sus).
+314	Salvează modificările
+315	Meniul titluri
+316	Creează mai întâi un titlu, apoi alege-l.
+317	Fă clic dreapta pe o linie de text pentru a alege unde începe coloana nouă
+318	Fă clic dreapta pe o linie de text pentru a alege unde merge titlul
+319	Clic: alege sau creează titlul de adăugat (încă nu ai un titlu implicit)
+320	Clic: adaugă titlul ales sub această linie\nȚine apăsat: începe o coloană nouă și adaugă titlul acolo\nSchimbă titlul din Meniul titluri… de mai jos\nÎn timp ce scrii: Alt+Enter îl adaugă sub linia cursorului, Ctrl+Alt+Enter începe și o coloană nouă acolo
+321	Clipboardul nu este disponibil aici; folosește Ctrl+C în schimb.
+322	Browserul nu a permis citirea clipboardului. Fă clic în text și apasă Ctrl+V în schimb.
+323	Clipboardul nu conține text de lipit.
+332	Fișier text
+334	Acest fișier a fost modificat în afara aplicației de când l-ai deschis, reîncărcat sau salvat.\nFă clic pe pictogramă pentru a încărca versiunea nouă (modificările nesalvate ar fi înlocuite).
+335	Acest fișier a fost modificat în afara aplicației de când l-ai deschis, reîncărcat sau salvat.\nFă clic pe pictogramă pentru a încărca versiunea nouă.
+336	Modificări nesalvate
+337	Alege alt program în care să deschizi acest fișier („Deschide cu” din Windows)
+338	Salvează mai întâi acest fișier: nu este încă pe computerul tău
+339	Arată acest fișier în Explorer
+340	Aplicația nu știe în ce folder se află acest fișier
+341	Redenumește acest fișier pe disc
+342	Schimbă numele sub care va fi salvat acest fișier nou
+343	Citește din nou fișierul de pe disc (preia modificările făcute în alte programe)
+344	Comută mai întâi la această filă
+346	Acest fișier nu este încă salvat pe computer, deci nu este nimic de reîncărcat.
+347	Nume nou de fișier
+350	Resetează setările de afișare
+351	tras aici
+355	Niciun fișier recent
+356	Golește fișierele recente
+357	Fișierele recente au fost golite.
+358	Nu s-a putut deschide acel fișier.
+359	Fișiere text
+360	Nu s-a putut citi acel fișier.
+362	Activată
+363	Pasul mărimii fontului pentru A− / A+
+364	1 (implicit)
+365	Poziția saltului la derulare (de la marginea stângă)
+366	Unde pune afișarea linia unei coloane când derulează pentru tine: când tastarea sau un salt de la tastatură începe o coloană nouă, când anularea sau refacerea mută cursorul în afara ecranului și când se deschide un fișier nou.\n0% = marginea stângă, 50% = mijlocul ecranului. Setare pentru întreaga aplicație.
+367	Opacitatea barei de control și a barei de derulare
+368	Creează, editează și alege titlurile tale
+372	Ascunde înlocuirea
+373	Deschide mai întâi un fișier.
+374	Deschide cu
+375	Capitolul {n}
+376	Partea {n}

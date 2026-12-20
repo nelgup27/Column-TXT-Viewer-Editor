@@ -1,0 +1,354 @@
+0	Poništi promjenu prikaza
+1	Ponovi promjenu prikaza
+2	Otvori datoteke
+3	Nova datoteka, otvori datoteku ili nedavne datoteke
+4	Izbornik nove kartice
+5	Otvori TXT datoteku
+6	Otvori TXT datoteku
+7	Započni novu, praznu tekstnu datoteku
+8	Novo
+9	Spremi (Ctrl+S)\nDesni klik: Spremi kao…
+10	Spremi
+11	Spremi kao… (Ctrl+Shift+S)
+12	Spremi kao
+13	Traži… (Ctrl+F)
+14	Traži
+15	Zamijeni… (Ctrl+Shift+F)
+16	Zamijeni
+17	Idi na redak… (Ctrl+G)
+18	Idi na redak
+19	Nijedna datoteka nije učitana
+20	Maks. širina stupca
+21	Font
+22	Razmak
+23	Uključi ili isključi prelamanje riječi za sve stupce (vlastiti gumb ↩ svakog stupca ima prednost)
+24	Globalno
+25	prelamanje
+26	Isklj.
+27	Smanji font (desni klik za promjenu koraka)
+28	Povećaj font (desni klik za promjenu koraka)
+29	Pismo
+30	Pretraži tekst za naslove i dodaj prijelom stupca kod svakog (odaberi vrste naslova)
+31	Automatski prijelom…
+32	Sakrij brojeve stupaca, razdjelnike, gumbe i crte prijeloma, traku za pomicanje i donju informacijsku traku (Ctrl+Tab)
+33	Čisti prikaz: Isklj.
+38	Postavke cijele aplikacije
+39	Čitajte preko stupaca
+40	Otvorite običnu tekstnu datoteku gumbom + na vrhu (ili Ctrl+O) ili je povucite u prozor. Tekst teče niz svaki stupac, a zatim se nastavlja u sljedećem. Svi stupci dijele jednu širinu, određenu najširim tekstom, do odabrane najveće širine. Stupac kojem promijenite veličinu zadržava vlastitu širinu.
+41	Prikaz nikada ne mijenja vašu datoteku.
+42	Promjene teksta (tipkanje, izrezivanje, lijepljenje, dodavanje naslova) jedino su što Spremi zapisuje u datoteku i imaju vlastito poništavanje: Ctrl+Z / Ctrl+Y. Promjene prikaza (širine stupaca, prijelomi stupaca, prelamanje riječi, pismo, veličina fonta, razmak) mijenjaju samo način prikaza datoteke. Imaju zasebno poništavanje, Ctrl+Shift+Z / Ctrl+Shift+Y, nikada se ne spremaju u datoteku i pamte se za svaku datoteku samo u vlastitim podacima aplikacije na ovom računalu.
+43	Kliknite bilo gdje u tekstu za uređivanje tog stupca, zatim kliknite drugdje ili pritisnite Esc za završetak. Desnim klikom na mjesto ondje započinjete novi stupac. Spremite gumbom Spremi ili Ctrl+S.
+44	Povucite desni rub bilo kojeg stupca za promjenu veličine. Desnim klikom na rub stupca vraćate automatsku širinu ili uklanjate prijelom stupca. Debeli rub označava stupac kojem ste promijenili veličinu; isprekidani rub označava prijelom stupca. Prelamanje riječi uključite ili isključite na alatnoj traci. Stisnite prste na dodirnoj podlozi ili držite Ctrl i pomičite kotačić za promjenu veličine fonta. Za kretanje između stupaca koristite vodoravnu traku za pomicanje, Shift + kotačić miša ili tipke sa strelicama lijevo i desno.
+45	Pomični tekstni stupci
+46	Spremno
+47	Klik: vrati ovaj stupac na automatsku širinu\nDržanje: vrati sve stupce na automatsku širinu
+48	Vrati širinu stupca
+49	Klik: ukloni prijelom stupca kod ovog retka\nDržanje: ukloni sve prijelome stupaca
+50	Ukloni prijelom stupca
+51	Spremi kao…
+52	Ponovno otvori datoteke iz prošle sesije
+53	Nova datoteka
+54	Otvori datoteku…
+55	Nedavne datoteke
+56	Otvori drugom aplikacijom…
+57	Preimenuj…
+58	Otvori mapu s datotekom
+59	Ponovno učitaj datoteku s diska
+60	Dodaj prijelom stupca kod svakog naslova, sa zadanim vrstama naslova (bez dijaloga)
+61	Automatski prijelom
+62	Vrati sve postavke prikaza za ovu datoteku
+63	O aplikaciji
+64	Zatvori (Esc)
+65	Zatvori
+66	Verzija
+67	Čita i uređuje obične tekstne datoteke složene u stupce, poput stranica knjige: tekst teče niz jedan stupac i dalje u sljedeći, a vi se pomičete bočno. Možete postaviti širine stupaca, prelamanje riječi po datoteci ili stupcu, započeti nove stupce gdje god želite (ili kod svakog naslova) i dodavati vlastite naslove.
+68	Sve se odvija na vašem računalu. Aplikacija radi izvan mreže i vaše se datoteke nikada ne prenose.
+69	© 2026 Column TXT Viewer & Editor.
+70	Prečaci
+71	Samo oni posebni za ovu aplikaciju. Uobičajeni (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C i tako dalje) rade kako očekujete.
+72	Stupci i naslovi (tijekom uređivanja stupca)
+73	Započni novi stupac kod pokazivača
+74	Započni novi stupac na početku retka
+75	Dodaj svoj naslov ispod ovog retka
+76	Započni novi stupac i dodaj svoj naslov
+77	Završi uređivanje stupca
+78	Prikaz
+79	Poništi / ponovi promjenu prikaza (širine, prelamanje, prijelomi, veličine), odvojeno od poništavanja teksta
+80	Čisti prikaz uklj. / isklj.
+81	Miš
+82	Desni klik na tekst
+83	Prijelomi stupaca, Dodaj naslov, Izbornik naslova
+84	Desni klik na crtu stupca
+85	Vrati širinu, ukloni prijelom
+86	Povlačenje crte stupca
+87	Promijeni veličinu stupca
+88	Držanje gumba ili stavke izbornika
+89	Njegova radnja „Držanje” (prikazana u opisu alata)
+90	Desni klik na karticu
+91	Otvori pomoću, preimenuj, mapa, ponovno učitaj, automatski prijelom, vrati prikaz
+92	Desni klik na upravljačku traku
+93	Neprozirnost trake i trake za pomicanje
+94	Desni klik na A− / A+
+95	Korak veličine fonta
+96	Spremiti promjene?
+97	Nemoj spremiti
+98	Odustani
+99	Dodaj naslov
+100	Odustani: zatvori i poništi promjene (Esc)
+101	Odaberite jedan od svojih naslova. „Dodaj naslov” u izborniku desnog klika zatim ga odmah dodaje ispod tog retka (držite ga da biste ujedno započeli novi stupac kod naslova). Ovamo se vratite bilo kada putem „Izbornik naslova…” u izborniku desnog klika.
+102	Izradi naslov
+103	Počni od:
+104	Puna širina:
+105	Koliko su dugi nizovi {fill}
+106	Postavke ispune:
+107	Širina stupca
+108	Postavi broj
+109	Znakova u svakom nizu {fill}
+110	Znakova u svakom nizu ispune
+111	znakova svaki
+112	Broj za sljedeći naslov {n} u ovoj datoteci:
+113	auto
+114	Ostavite prazno za nastavak brojanja od naslova iznad. Kasniji naslovi nastavljaju brojati odavde.
+115	Tekst naslova
+116	Upišite naslov ili počnite od jednog iznad. {n} postaje broj naslova; {fill:=} ponavlja = do širine trenutačnog stupca, {fill:=:10} stvara ih 10.
+117	Dodaj na popis →
+118	Vaši naslovi
+119	Zadrži promjene i zatvori
+120	Spremi i zatvori
+121	Dodaj odabrani naslov ispod retka (postaje naslov koji dodaje „Dodaj naslov”)
+122	Dodaj
+123	Dodaj prijelome stupaca kod naslova
+124	Označite vrste redaka koji se smatraju naslovima. Svaki započinje novi stupac.
+125	Odaberi sve
+126	Definiraj novu vrstu naslova
+127	Naziv
+128	Naziv (neobavezno)
+129	Način podudaranja
+130	Redak počinje s
+131	Redak sadrži
+132	Cijeli redak je
+133	Regularni izraz
+134	Tekst ili uzorak
+135	npr. Epizoda, ***, Dan
+136	Razlikuj velika i mala slova
+137	Dodaj vrstu
+138	Najprije ukloni postojeće prijelome stupaca ove datoteke
+139	Dodaj prijelome
+140	Prikaži zamjenu (Ctrl+Shift+F)
+141	Prikaži zamjenu
+142	Prethodno podudaranje (Shift+Enter)
+143	Prethodno podudaranje
+144	Sljedeće podudaranje (Enter)
+145	Sljedeće podudaranje
+146	Zamijeni s
+147	Zamijeni ovo podudaranje (Enter)
+148	Zamijeni sva podudaranja (Ctrl+Alt+Enter)
+149	Zamijeni sve
+150	Prelomi stupac na početku retka
+151	Prelomi stupac ovdje
+152	Izradite, uredite i odaberite svoje naslove te postavite sljedeći broj {n}
+153	Izbornik naslova…
+154	Izreži
+155	Kopiraj
+156	Zalijepi
+157	Poništi
+158	Ponovi
+159	Odaberi sve
+160	one={n} znak|few={n} znaka|other={n} znakova
+161	one={n} stupac|few={n} stupca|other={n} stupaca
+162	one={n} prijelom stupca|few={n} prijeloma stupaca|other={n} prijeloma stupaca
+163	one=Dodaj {n} prijelom stupca|few=Dodaj {n} prijeloma stupaca|other=Dodaj {n} prijeloma stupaca
+164	one=Ukloni {n} prijelom stupca|few=Ukloni {n} prijeloma stupaca|other=Ukloni {n} prijeloma stupaca
+165	one=Odabran {n} znak|few=Odabrana {n} znaka|other=Odabrano {n} znakova
+166	one=Dodan {n} prijelom stupca kod naslova (stari prijelomi uklonjeni)|few=Dodana {n} prijeloma stupaca kod naslova (stari prijelomi uklonjeni)|other=Dodano {n} prijeloma stupaca kod naslova (stari prijelomi uklonjeni)
+167	one=Dodan {n} prijelom stupca kod naslova|few=Dodana {n} prijeloma stupaca kod naslova|other=Dodano {n} prijeloma stupaca kod naslova
+168	one=Pronađeno: {n}|other=Pronađeno: {n}
+169	one=Bit će dodan {n} prijelom stupca umjesto postojećih.|few=Bit će dodana {n} prijeloma stupaca umjesto postojećih.|other=Bit će dodano {n} prijeloma stupaca umjesto postojećih.
+170	one=Bit će dodan {n} prijelom stupca.|few=Bit će dodana {n} prijeloma stupaca.|other=Bit će dodano {n} prijeloma stupaca.
+171	one=Nijedan naslov nije odabran; {n} postojeći prijelom bit će uklonjen.|few=Nijedan naslov nije odabran; {n} postojeća prijeloma bit će uklonjena.|other=Nijedan naslov nije odabran; {n} postojećih prijeloma bit će uklonjeno.
+172	one=Izrezan {n} znak|few=Izrezana {n} znaka|other=Izrezano {n} znakova
+173	one=Kopiran {n} znak|few=Kopirana {n} znaka|other=Kopirano {n} znakova
+174	one=Zalijepljen {n} znak|few=Zalijepljena {n} znaka|other=Zalijepljeno {n} znakova
+175	one=Ponovno otvorena {n} datoteka iz prošle sesije.|few=Ponovno otvorene {n} datoteke iz prošle sesije.|other=Ponovno otvoreno {n} datoteka iz prošle sesije.
+176	one=Zamijenjeno {n} podudaranje (Ctrl+Z poništava)|few=Zamijenjena {n} podudaranja (Ctrl+Z poništava)|other=Zamijenjeno {n} podudaranja (Ctrl+Z poništava)
+177	Povucite za promjenu veličine ovog stupca
+178	Promijeni veličinu stupca {col}
+179	Klik: vrati ovaj stupac na automatsku širinu\nDržanje: vrati sve stupce
+180	Vrati stupac {col} na automatsku širinu
+181	Prelamanje riječi uključeno je za ovaj stupac (kliknite za isključivanje)\nDržanje: svi stupci ponovno slijede postavku prelamanja na alatnoj traci
+182	Prelamanje riječi isključeno je za ovaj stupac (kliknite za uključivanje)\nDržanje: svi stupci ponovno slijede postavku prelamanja na alatnoj traci
+183	Uključi/isključi prelamanje za stupac {col}
+184	Prelamanje vraćeno za sve stupce (uklj.)
+185	Prelamanje vraćeno za sve stupce (isklj.)
+186	Klik: ukloni ovaj prijelom stupca\nDržanje: ukloni sve prijelome stupaca
+187	Ukloni prijelom stupca ispred stupca {col}
+188	Stupac {col} je skriven jer sadrži samo prazne retke
+189	Stupci {cols} su skriveni jer sadrže samo prazne retke
+190	Povucite za promjenu veličine ovog stupca.\nDesni klik za mogućnosti.
+191	Pokazivač: redak {line}
+192	Kursor: redak {line}, stup. {col}
+193	(skriveno praznih: {n})
+194	nespremljene promjene
+195	Veličina fonta
+196	Razmak stupaca
+197	Maks. širina stupca
+198	Prelamanje stupca
+199	Premjesti prijelome stupaca
+200	Samo promjene prikaza (veličina fonta, pismo, razmak, širine, prelamanje riječi, prijelomi stupaca).\nUređivanje teksta koristi Ctrl+Z / Ctrl+Y.
+201	Poništi promjenu prikaza: {what}
+202	Poništi promjenu prikaza (nema ništa za poništiti)
+203	Ponovi promjenu prikaza: {what}
+204	Ponovi promjenu prikaza (nema ništa za ponoviti)
+205	Uredi stupac {col}
+206	Uređivanje stupca {col}
+207	kliknite izvan ili pritisnite Esc za završetak · Ctrl+Enter prelama stupac ovdje · Ctrl+Shift+Enter prelama ga na početku retka · Alt+Enter dodaje naslov ispod ovog retka · Ctrl+Alt+Enter: prelomi ovdje i dodaj naslov
+208	Idi na redak (1–{max})
+209	Ctrl+C kopiraj · Ctrl+X izreži · Delete briše · tipkajte za zamjenu
+210	gumb ↶ na naslovnoj traci poništava
+211	Prvo podudaranje: {text}
+212	U ovoj datoteci nema redaka ove vrste
+213	Vaše vrste naslova
+214	(razlikuj velika i mala slova)
+215	(nevaljano)
+216	Nema novih prijeloma s ovim vrstama naslova.
+217	Naslov
+218	Ctrl+Z poništava
+219	NASLOV
+220	Poglavlje
+221	Dio
+222	Još nema naslova: dodajte jedan na popis.
+223	Svaki niz {fill} dug je {count} znakova, bez obzira na širinu stupca. Piše se kao {fill:-:{count}}.
+224	Odgovara samo širini stupca u koji ga dodate, izmjerenoj pri dodavanju. Kasnije ne mijenja veličinu.
+225	„Dodaj naslov” sada dodaje: {header}
+226	Spremanje nije uspjelo: {error}
+227	Preuzeto umjesto spremanja na mjestu jer {reason}.
+228	{name} ima nespremljene promjene. Želite li ih spremiti prije zatvaranja?
+229	Ova datoteka ima nespremljene promjene. Želite li ih spremiti prije zatvaranja?
+230	Zatvori {name}
+231	Ova je datoteka premještena, preimenovana ili izbrisana izvan aplikacije.\nUpotrijebite Spremi kao da biste zadržali ovdje prikazani tekst.
+232	{name} ima nespremljene promjene. Druga aplikacija otvorit će posljednju spremljenu verziju. Nastaviti?
+233	Traženje {name} na vašem računalu…
+234	Odaberite aplikaciju u kojoj ćete otvoriti {name}.
+235	Nije moguće prikazati Otvori pomoću: {error}
+236	Ponovno učitati {name} s diska? Vaše nespremljene promjene bit će zamijenjene (Ctrl+Z ih vraća).
+237	Nije moguće ponovno učitati {name}: {error}
+238	{name} je već ažuran
+239	{name} ponovno učitan s diska
+240	„{name}” se ne može koristiti kao naziv datoteke (ne smije biti prazan niti sadržavati \ / : * ? " < > |).
+241	Nije moguće preimenovati {name}: {error}
+242	{old} preimenovan u {name}
+243	Nije moguće otvoriti mapu: {error}
+244	ova datoteka
+245	Nije moguće otvoriti {name}: {error}
+246	Ponovno otvori datoteke iz prošle sesije ({n})
+247	Ponovno otvoreno {ok} od {total} datoteka; {failed} nije moguće otvoriti.
+248	nije pronađeno
+249	Ukloni iz nedavnih datoteka
+250	Ukloni {name} iz nedavnih datoteka
+251	Nije moguće otvoriti tu datoteku: {error}
+252	Nije moguće pročitati {name}.
+253	Veličina fonta {size}px
+254	Korak veličine fonta: {size}px
+255	Maks. širina stupca: {px} px ({pct} %)\nNajveća širina koju stupac može imati. Stupci kojima ste promijenili veličinu zadržavaju vlastitu širinu.\nPovucite za promjenu.
+256	Veličina fonta: {px} px\nPovucite za promjenu. Radi i Ctrl+kotačić ili stiskanje prstiju na dodirnoj podlozi; desni klik na A− / A+ za odabir koraka.
+257	Razmak između stupaca: {px} px\nPovucite za promjenu.
+258	Jezik
+259	Automatski (jezik računala)
+260	Nije moguće otvoriti datoteku: {error}
+261	{i} od {total}
+262	Nema rezultata
+263	Zamijenjeno 1 podudaranje
+264	Stanje širine: Promijenili ste vi
+265	Stanje širine: Zajednička automatska širina
+266	Stanje širine: Ista širina kao stupac iz kojeg se nastavlja
+267	Stanje prijeloma: Prijelom stupca započinje sljedeći stupac
+268	Stanje prijeloma: Nema prijeloma
+269	prelamanje uklj.
+270	prelamanje isklj.
+271	Prelamanje uklj.
+272	Prelamanje isklj.
+273	Nema promjene prikaza za poništavanje
+274	Nema promjene prikaza za ponavljanje
+275	Nema ništa za poništiti
+276	Nema ništa za ponoviti
+277	Dodan naslov i ondje započet novi stupac
+278	Dodan naslov
+279	Spremljeno
+280	{name} spremljen
+281	{name} preuzet
+282	Postavke prikaza za {name} vraćene na zadane i prijelomi stupaca uklonjeni
+283	Postavke prikaza za {name} vraćene na zadane
+284	Čisti prikaz: Uklj.
+285	Svi stupci vraćeni na automatsku širinu
+286	Idi
+287	Ovaj je stupac prazan: upišite nešto u njega prije početka novog stupca.
+288	Ovo je sam početak teksta: novi stupac ne može početi prije njega.
+289	Ovaj redak već započinje svoj stupac: iznad njega u stupcu nema ničega za odvajanje.
+290	Iznad ove točke u stupcu je samo prazan prostor: prijelom ovdje ostavio bi prazan stupac.
+291	Prijelom stupca ne može biti na samom početku ili kraju teksta.
+292	Dodaj prijelom stupca
+293	Retci podcrtani s === ili ---
+294	Retci koji počinju s Poglavlje, Dio, Odjeljak, Knjiga, Čin, Scena, Prolog i sličnim riječima
+295	Numerirani naslovi, poput „1. Uvod” ili „IV. Kraj”
+296	Kratki retci VELIKIM SLOVIMA
+297	Kratki retci nalik naslovima koji stoje sami između praznih redaka
+298	Prazni retci (stupac počinje prvim tekstom nakon svakog praznog retka)
+299	Nisu pronađeni naslovi za prijelom.
+300	Najprije otvorite datoteku, a zatim u njoj potražite naslove.
+301	Počinje s
+302	Sadrži
+303	Poništi odabir
+304	Spremi vrstu
+305	Upišite tekst ili uzorak koji ima redak naslova.
+306	Taj regularni izraz nije valjan.
+307	npr. ^Dan \d+$
+308	Ukloni sve prijelome stupaca
+309	Svi prijelomi stupaca uklonjeni
+310	Započnite naslov od ovoga. Crte se prilagođavaju trenutačnoj širini stupca u koji ga dodate i zadržavaju tu duljinu poslije.
+311	Započnite naslov od ovoga
+312	Dodaj naslov
+313	Najprije upišite naslov (ili počnite od jedne od vrsta iznad).
+314	Spremi promjene
+315	Izbornik naslova
+316	Najprije izradite naslov, a zatim ga odaberite.
+317	Desnom tipkom kliknite redak teksta da biste odabrali gdje počinje novi stupac
+318	Desnom tipkom kliknite redak teksta da biste odabrali gdje ide naslov
+319	Klik: odaberite ili izradite naslov za dodavanje (još nemate zadani naslov)
+320	Klik: dodaj odabrani naslov ispod ovog retka\nDržanje: započni novi stupac i ondje dodaj naslov\nPromijenite naslov putem Izbornik naslova… ispod\nTijekom tipkanja: Alt+Enter dodaje ga ispod retka s kursorom, Ctrl+Alt+Enter ondje ujedno započinje novi stupac
+321	Međuspremnik ovdje nije dostupan; upotrijebite Ctrl+C.
+322	Preglednik nije dopustio čitanje međuspremnika. Kliknite u tekst i pritisnite Ctrl+V.
+323	U međuspremniku nema teksta za lijepljenje.
+332	Tekstna datoteka
+334	Ova je datoteka promijenjena izvan aplikacije otkako ste je otvorili, ponovno učitali ili spremili.\nKliknite ikonu za učitavanje nove verzije (vaše nespremljene promjene bile bi zamijenjene).
+335	Ova je datoteka promijenjena izvan aplikacije otkako ste je otvorili, ponovno učitali ili spremili.\nKliknite ikonu za učitavanje nove verzije.
+336	Nespremljene promjene
+337	Odaberite drugi program za otvaranje ove datoteke („Otvori pomoću” u sustavu Windows)
+338	Najprije spremite ovu datoteku: još nije na vašem računalu
+339	Prikaži ovu datoteku u Eksploreru za datoteke
+340	Aplikacija ne zna u kojoj se mapi nalazi ova datoteka
+341	Preimenuj ovu datoteku na disku
+342	Promijeni naziv pod kojim će se nova datoteka spremiti
+343	Ponovno pročitaj datoteku s diska (preuzima promjene iz drugih programa)
+344	Najprije se prebacite na ovu karticu
+346	Ova datoteka još nije spremljena na vaše računalo, pa nema što ponovno učitati.
+347	Novi naziv datoteke
+350	Vrati postavke prikaza
+351	povučeno
+355	Nema nedavnih datoteka
+356	Očisti nedavne datoteke
+357	Nedavne datoteke očišćene.
+358	Nije moguće otvoriti tu datoteku.
+359	Tekstne datoteke
+360	Nije moguće pročitati tu datoteku.
+362	Uklj.
+363	Korak veličine fonta za A− / A+
+364	1 (zadano)
+365	Položaj skoka pomicanja (od lijevog ruba)
+366	Gdje prikaz postavlja crtu stupca kada se pomiče umjesto vas: kada tipkanje ili prijelom tipkovnicom započne novi stupac, kada poništavanje ili ponavljanje pomakne kursor izvan zaslona i kada se otvori nova datoteka.\n0 % = lijevi rub, 50 % = sredina zaslona. Postavka cijele aplikacije.
+367	Neprozirnost upravljačke trake i trake za pomicanje
+368	Izradite, uredite i odaberite svoje naslove
+372	Sakrij zamjenu
+373	Najprije otvorite datoteku.
+374	Otvori pomoću
+375	Poglavlje {n}
+376	Dio {n}

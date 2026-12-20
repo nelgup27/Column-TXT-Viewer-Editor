@@ -1,0 +1,354 @@
+0	Vrátit změnu zobrazení
+1	Znovu provést změnu zobrazení
+2	Otevřít soubory
+3	Nový soubor, otevřít soubor nebo nedávné soubory
+4	Nabídka nové karty
+5	Otevřít soubor TXT
+6	Otevřít soubor TXT
+7	Založit nový prázdný textový soubor
+8	Nový
+9	Uložit (Ctrl+S)\nPravé tlačítko: Uložit jako…
+10	Uložit
+11	Uložit jako… (Ctrl+Shift+S)
+12	Uložit jako
+13	Najít… (Ctrl+F)
+14	Najít
+15	Nahradit… (Ctrl+Shift+F)
+16	Nahradit
+17	Přejít na řádek… (Ctrl+G)
+18	Přejít na řádek
+19	Není načten žádný soubor
+20	Max. šířka sloupce
+21	Písmo
+22	Mezera
+23	Zapnout nebo vypnout zalamování slov pro všechny sloupce (vlastní tlačítko ↩ sloupce má přednost)
+24	Globální
+25	zalamování
+26	Vyp.
+27	Zmenšit písmo (pravým tlačítkem změníte krok)
+28	Zvětšit písmo (pravým tlačítkem změníte krok)
+29	Typ písma
+30	Projít text, najít nadpisy a u každého přidat zalomení sloupce (vyberte, jaké druhy nadpisů)
+31	Automatické zalomení…
+32	Skrýt čísla sloupců, oddělovače, tlačítka a čáry zalomení, posuvník a spodní informační lištu (Ctrl+Tab)
+33	Čisté zobrazení: Vyp.
+38	Nastavení celé aplikace
+39	Čtěte napříč sloupci
+40	Otevřete prostý textový soubor tlačítkem + nahoře (nebo Ctrl+O), nebo ho přetáhněte do okna. Text teče dolů každým sloupcem a pak pokračuje v dalším. Všechny sloupce mají společnou šířku podle nejširšího textu, nejvýše do zvolené maximální šířky. Sloupec, jehož velikost změníte, si ponechá vlastní šířku.
+41	Zobrazení nikdy nemění váš soubor.
+42	Změny textu (psaní, vyjmutí, vložení, přidání nadpisu) jsou jediné, co Uložit zapíše do souboru, a mají vlastní vrácení: Ctrl+Z / Ctrl+Y. Změny zobrazení (šířky sloupců, zalomení sloupců, zalamování slov, typ písma, velikost písma, mezera) mění jen to, jak se soubor zobrazuje. Mají samostatné vrácení, Ctrl+Shift+Z / Ctrl+Shift+Y, nikdy se neukládají do souboru a pro každý soubor se pamatují jen ve vlastních datech aplikace na tomto počítači.
+43	Klikněte kamkoli do textu a upravujte daný sloupec, pak klikněte jinam nebo stiskněte Esc. Pravým tlačítkem na místo v textu tam založíte nový sloupec. Ukládejte tlačítkem Uložit nebo Ctrl+S.
+44	Tažením pravého okraje sloupce změníte jeho velikost. Pravým tlačítkem na okraj sloupce obnovíte automatickou šířku nebo odstraníte zalomení sloupce. Silný okraj označuje sloupec, jehož velikost jste změnili; čárkovaný okraj označuje zalomení sloupce. Zalamování slov zapnete nebo vypnete na panelu nástrojů. Velikost písma změníte sevřením na touchpadu nebo posouváním se stisknutým Ctrl. Mezi sloupci se pohybujte vodorovným posuvníkem, Shift + kolečkem myši nebo šipkami vlevo a vpravo.
+45	Posouvatelné textové sloupce
+46	Připraveno
+47	Klik: obnovit automatickou šířku tohoto sloupce\nPodržet: obnovit automatickou šířku všech sloupců
+48	Obnovit šířku sloupce
+49	Klik: odstranit zalomení sloupce u tohoto řádku\nPodržet: odstranit všechna zalomení sloupců
+50	Odstranit zalomení sloupce
+51	Uložit jako…
+52	Znovu otevřít soubory z minulé relace
+53	Nový soubor
+54	Otevřít soubor…
+55	Nedávné soubory
+56	Otevřít v jiné aplikaci…
+57	Přejmenovat…
+58	Otevřít složku se souborem
+59	Znovu načíst soubor z disku
+60	Přidat zalomení sloupce u každého nadpisu s výchozími typy nadpisů (bez dialogu)
+61	Automatické zalomení
+62	Obnovit všechna nastavení zobrazení tohoto souboru
+63	O aplikaci
+64	Zavřít (Esc)
+65	Zavřít
+66	Verze
+67	Čte a upravuje prosté textové soubory rozložené do sloupců jako stránky knihy: text teče dolů jedním sloupcem a dál do dalšího a vy jím posouváte do strany. Můžete nastavit šířky sloupců, zalamování slov pro soubor nebo sloupec, začít nové sloupce kdekoli (nebo u každého nadpisu) a přidávat vlastní nadpisy.
+68	Vše probíhá ve vašem počítači. Aplikace funguje offline a vaše soubory se nikdy nenahrávají.
+69	© 2026 Column TXT Viewer & Editor.
+70	Klávesové zkratky
+71	Jen ty, které jsou specifické pro tuto aplikaci. Obvyklé (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C a další) fungují, jak čekáte.
+72	Sloupce a nadpisy (při úpravě sloupce)
+73	Začít nový sloupec u kurzoru
+74	Začít nový sloupec na začátku řádku
+75	Přidat váš nadpis pod tento řádek
+76	Začít nový sloupec a přidat váš nadpis
+77	Dokončit úpravu sloupce
+78	Zobrazení
+79	Vrátit / znovu provést změnu zobrazení (šířky, zalamování, zalomení, velikosti), odděleně od vracení textu
+80	Čisté zobrazení zap. / vyp.
+81	Myš
+82	Pravé tlačítko na text
+83	Zalomení sloupců, Přidat nadpis, Nabídka nadpisů
+84	Pravé tlačítko na čáru sloupce
+85	Obnovit šířku, odstranit zalomení
+86	Tažení čáry sloupce
+87	Změnit velikost sloupce
+88	Podržení tlačítka nebo položky nabídky
+89	Jeho akce „Podržet“ (uvedená v popisku)
+90	Pravé tlačítko na kartu
+91	Otevřít v, přejmenovat, složka, znovu načíst, automatické zalomení, obnovit zobrazení
+92	Pravé tlačítko na ovládací lištu
+93	Průhlednost lišty a posuvníku
+94	Pravé tlačítko na A− / A+
+95	Krok velikosti písma
+96	Uložit změny?
+97	Neukládat
+98	Zrušit
+99	Přidat nadpis
+100	Zrušit: zavřít a vrátit změny (Esc)
+101	Vyberte jeden ze svých nadpisů. „Přidat nadpis“ v kontextové nabídce ho pak hned přidá pod daný řádek (podržením zároveň začnete nový sloupec u nadpisu). Sem se kdykoli vrátíte přes „Nabídka nadpisů…“ v kontextové nabídce.
+102	Vytvořit nadpis
+103	Začít od:
+104	Plná šířka:
+105	Jak dlouhé jsou řady {fill}
+106	Nastavení výplně:
+107	Šířka sloupce
+108	Nastavit počet
+109	Znaků v každé řadě {fill}
+110	Znaků v každé řadě výplně
+111	znaků v každé
+112	Číslo dalšího nadpisu {n} v tomto souboru:
+113	auto
+114	Nechte prázdné, aby se pokračovalo v číslování od nadpisu výše. Další nadpisy pokračují od tohoto.
+115	Text nadpisu
+116	Napište nadpis nebo začněte od některého výše. {n} se stane číslem nadpisu; {fill:=} opakuje = do šířky aktuálního sloupce, {fill:=:10} jich vytvoří 10.
+117	Přidat do seznamu →
+118	Vaše nadpisy
+119	Ponechat změny a zavřít
+120	Uložit a zavřít
+121	Přidat vybraný nadpis pod řádek (stane se nadpisem, který přidává „Přidat nadpis“)
+122	Přidat
+123	Přidat zalomení sloupců u nadpisů
+124	Zaškrtněte druhy řádků, které se počítají jako nadpisy. Každý začne nový sloupec.
+125	Vybrat vše
+126	Definovat nový typ nadpisu
+127	Název
+128	Název (volitelný)
+129	Způsob shody
+130	Řádek začíná
+131	Řádek obsahuje
+132	Celý řádek je
+133	Regulární výraz
+134	Text nebo vzor
+135	např. Epizoda, ***, Den
+136	Rozlišovat velikost písmen
+137	Přidat typ
+138	Nejprve odstranit stávající zalomení sloupců v tomto souboru
+139	Přidat zalomení
+140	Zobrazit nahrazení (Ctrl+Shift+F)
+141	Zobrazit nahrazení
+142	Předchozí shoda (Shift+Enter)
+143	Předchozí shoda
+144	Další shoda (Enter)
+145	Další shoda
+146	Nahradit čím
+147	Nahradit tuto shodu (Enter)
+148	Nahradit všechny shody (Ctrl+Alt+Enter)
+149	Nahradit vše
+150	Zalomit sloupec na začátku řádku
+151	Zalomit sloupec zde
+152	Vytvářejte, upravujte a vybírejte nadpisy a nastavte další číslo {n}
+153	Nabídka nadpisů…
+154	Vyjmout
+155	Kopírovat
+156	Vložit
+157	Zpět
+158	Znovu
+159	Vybrat vše
+160	one={n} znak|few={n} znaky|many={n} znaku|other={n} znaků
+161	one={n} sloupec|few={n} sloupce|many={n} sloupce|other={n} sloupců
+162	one={n} zalomení sloupce|few={n} zalomení sloupců|many={n} zalomení sloupců|other={n} zalomení sloupců
+163	one=Přidat {n} zalomení sloupce|few=Přidat {n} zalomení sloupců|many=Přidat {n} zalomení sloupců|other=Přidat {n} zalomení sloupců
+164	one=Odstranit {n} zalomení sloupce|few=Odstranit {n} zalomení sloupců|many=Odstranit {n} zalomení sloupců|other=Odstranit {n} zalomení sloupců
+165	one=Vybrán {n} znak|few=Vybrány {n} znaky|many=Vybráno {n} znaku|other=Vybráno {n} znaků
+166	one=Přidáno {n} zalomení sloupce u nadpisů (stará zalomení odstraněna)|few=Přidána {n} zalomení sloupců u nadpisů (stará zalomení odstraněna)|many=Přidáno {n} zalomení sloupců u nadpisů (stará zalomení odstraněna)|other=Přidáno {n} zalomení sloupců u nadpisů (stará zalomení odstraněna)
+167	one=Přidáno {n} zalomení sloupce u nadpisů|few=Přidána {n} zalomení sloupců u nadpisů|many=Přidáno {n} zalomení sloupců u nadpisů|other=Přidáno {n} zalomení sloupců u nadpisů
+168	one=Nalezeno: {n}|other=Nalezeno: {n}
+169	one=Bude přidáno {n} zalomení sloupce místo stávajících.|few=Budou přidána {n} zalomení sloupců místo stávajících.|many=Bude přidáno {n} zalomení sloupců místo stávajících.|other=Bude přidáno {n} zalomení sloupců místo stávajících.
+170	one=Bude přidáno {n} zalomení sloupce.|few=Budou přidána {n} zalomení sloupců.|many=Bude přidáno {n} zalomení sloupců.|other=Bude přidáno {n} zalomení sloupců.
+171	one=Nejsou vybrány žádné nadpisy; {n} stávající zalomení bude odstraněno.|few=Nejsou vybrány žádné nadpisy; {n} stávající zalomení budou odstraněna.|many=Nejsou vybrány žádné nadpisy; {n} stávajících zalomení bude odstraněno.|other=Nejsou vybrány žádné nadpisy; {n} stávajících zalomení bude odstraněno.
+172	one=Vyjmut {n} znak|few=Vyjmuty {n} znaky|many=Vyjmuto {n} znaku|other=Vyjmuto {n} znaků
+173	one=Zkopírován {n} znak|few=Zkopírovány {n} znaky|many=Zkopírováno {n} znaku|other=Zkopírováno {n} znaků
+174	one=Vložen {n} znak|few=Vloženy {n} znaky|many=Vloženo {n} znaku|other=Vloženo {n} znaků
+175	one=Znovu otevřen {n} soubor z minulé relace.|few=Znovu otevřeny {n} soubory z minulé relace.|many=Znovu otevřeno {n} souboru z minulé relace.|other=Znovu otevřeno {n} souborů z minulé relace.
+176	one=Nahrazena {n} shoda (Ctrl+Z vrátí)|few=Nahrazeny {n} shody (Ctrl+Z vrátí)|many=Nahrazeno {n} shody (Ctrl+Z vrátí)|other=Nahrazeno {n} shod (Ctrl+Z vrátí)
+177	Tažením změníte velikost tohoto sloupce
+178	Změnit velikost sloupce {col}
+179	Klik: obnovit automatickou šířku tohoto sloupce\nPodržet: obnovit všechny sloupce
+180	Obnovit automatickou šířku sloupce {col}
+181	Zalamování slov je pro tento sloupec zapnuto (kliknutím vypnete)\nPodržet: všechny sloupce se znovu řídí nastavením zalamování na panelu nástrojů
+182	Zalamování slov je pro tento sloupec vypnuto (kliknutím zapnete)\nPodržet: všechny sloupce se znovu řídí nastavením zalamování na panelu nástrojů
+183	Přepnout zalamování slov pro sloupec {col}
+184	Zalamování slov obnoveno pro všechny sloupce (zap.)
+185	Zalamování slov obnoveno pro všechny sloupce (vyp.)
+186	Klik: odstranit toto zalomení sloupce\nPodržet: odstranit všechna zalomení sloupců
+187	Odstranit zalomení sloupce před sloupcem {col}
+188	Sloupec {col} je skrytý, protože obsahuje jen prázdné řádky
+189	Sloupce {cols} jsou skryté, protože obsahují jen prázdné řádky
+190	Tažením změníte velikost tohoto sloupce.\nPravým tlačítkem zobrazíte možnosti.
+191	Ukazatel: řádek {line}
+192	Kurzor: řádek {line}, sl. {col}
+193	(skryto prázdných: {n})
+194	neuložené změny
+195	Velikost písma
+196	Mezera mezi sloupci
+197	Max. šířka sloupce
+198	Zalamování slov sloupce
+199	Přesunout zalomení sloupců
+200	Jen změny zobrazení (velikost písma, typ písma, mezera, šířky, zalamování slov, zalomení sloupců).\nÚpravy textu používají Ctrl+Z / Ctrl+Y.
+201	Vrátit změnu zobrazení: {what}
+202	Vrátit změnu zobrazení (není co vrátit)
+203	Znovu provést změnu zobrazení: {what}
+204	Znovu provést změnu zobrazení (není co znovu provést)
+205	Upravit sloupec {col}
+206	Úprava sloupce {col}
+207	klikněte mimo nebo stiskněte Esc pro dokončení · Ctrl+Enter zalomí sloupec zde · Ctrl+Shift+Enter ho zalomí na začátku řádku · Alt+Enter přidá nadpis pod tento řádek · Ctrl+Alt+Enter: zalomit zde a přidat nadpis
+208	Přejít na řádek (1–{max})
+209	Ctrl+C kopírovat · Ctrl+X vyjmout · Delete odstraní · psaním nahradíte
+210	tlačítko ↶ v záhlaví okna vrátí změnu
+211	První shoda: {text}
+212	V tomto souboru nejsou žádné řádky tohoto typu
+213	Vaše typy nadpisů
+214	(rozlišovat velikost písmen)
+215	(neplatný)
+216	S těmito typy nadpisů nejsou žádná nová zalomení.
+217	Nadpis
+218	Ctrl+Z vrátí
+219	NADPIS
+220	Kapitola
+221	Část
+222	Zatím žádné nadpisy: přidejte jeden do seznamu.
+223	Každá řada {fill} má {count} znaků bez ohledu na šířku sloupce. Zapisuje se jako {fill:-:{count}}.
+224	Odpovídá jen šířce sloupce, do kterého ho přidáte, změřené při přidání. Později se velikost nemění.
+225	„Přidat nadpis“ nyní přidá: {header}
+226	Nepodařilo se uložit: {error}
+227	Staženo místo uložení na místě, protože {reason}.
+228	{name} obsahuje neuložené změny. Chcete je před zavřením uložit?
+229	Tento soubor obsahuje neuložené změny. Chcete je před zavřením uložit?
+230	Zavřít {name}
+231	Tento soubor byl mimo aplikaci přesunut, přejmenován nebo smazán.\nPoužijte Uložit jako, chcete-li zachovat zde zobrazený text.
+232	{name} obsahuje neuložené změny. Jiná aplikace otevře naposledy uloženou verzi. Pokračovat?
+233	Hledání {name} v počítači…
+234	Vyberte aplikaci, ve které se má {name} otevřít.
+235	Nabídku Otevřít v nelze zobrazit: {error}
+236	Znovu načíst {name} z disku? Neuložené změny budou nahrazeny (Ctrl+Z je vrátí).
+237	{name} nelze znovu načíst: {error}
+238	{name} je již aktuální
+239	{name} znovu načten z disku
+240	„{name}“ nelze použít jako název souboru (nesmí být prázdný ani obsahovat \ / : * ? " < > |).
+241	{name} nelze přejmenovat: {error}
+242	{old} přejmenován na {name}
+243	Složku nelze otevřít: {error}
+244	tento soubor
+245	{name} nelze otevřít: {error}
+246	Znovu otevřít soubory z minulé relace ({n})
+247	Znovu otevřeno {ok} z {total} souborů; {failed} nelze otevřít.
+248	nenalezeno
+249	Odebrat z nedávných souborů
+250	Odebrat {name} z nedávných souborů
+251	Tento soubor nelze otevřít: {error}
+252	{name} nelze přečíst.
+253	Velikost písma {size}px
+254	Krok velikosti písma: {size}px
+255	Max. šířka sloupce: {px} px ({pct} %)\nNejvětší šířka, jakou může sloupec mít. Sloupce, jejichž velikost jste změnili, si ponechají vlastní šířku.\nTažením změníte.
+256	Velikost písma: {px} px\nTažením změníte. Funguje i Ctrl+kolečko nebo sevření na touchpadu; pravým tlačítkem na A− / A+ zvolíte velikost kroku.
+257	Mezera mezi sloupci: {px} px\nTažením změníte.
+258	Jazyk
+259	Automaticky (jazyk počítače)
+260	Soubor nelze otevřít: {error}
+261	{i} z {total}
+262	Žádné výsledky
+263	Nahrazena 1 shoda
+264	Stav šířky: Změněno vámi
+265	Stav šířky: Sdílená automatická šířka
+266	Stav šířky: Stejná šířka jako sloupec, ze kterého pokračuje
+267	Stav zalomení: Zalomení sloupce začíná další sloupec
+268	Stav zalomení: Bez zalomení
+269	zalamování zap.
+270	zalamování vyp.
+271	Zalamování zap.
+272	Zalamování vyp.
+273	Žádná změna zobrazení k vrácení
+274	Žádná změna zobrazení k opakování
+275	Není co vrátit
+276	Není co znovu provést
+277	Přidán nadpis a začat nový sloupec
+278	Přidán nadpis
+279	Uloženo
+280	{name} uložen
+281	{name} stažen
+282	Nastavení zobrazení {name} obnovena na výchozí a zalomení sloupců odstraněna
+283	Nastavení zobrazení {name} obnovena na výchozí
+284	Čisté zobrazení: Zap.
+285	Všem sloupcům obnovena automatická šířka
+286	Přejít
+287	Tento sloupec je prázdný: než začnete nový sloupec, něco do něj napište.
+288	Toto je úplný začátek textu: nový sloupec nemůže začít před ním.
+289	Tento řádek už začíná svůj sloupec: nad ním ve sloupci není nic k oddělení.
+290	Nad tímto místem je ve sloupci jen prázdné místo: zalomení zde by zanechalo prázdný sloupec.
+291	Zalomení sloupce nemůže být na úplném začátku ani konci textu.
+292	Přidat zalomení sloupce
+293	Řádky podtržené === nebo ---
+294	Řádky začínající slovy Kapitola, Část, Oddíl, Kniha, Dějství, Scéna, Prolog a podobnými
+295	Číslované nadpisy, například „1. Úvod“ nebo „IV. Konec“
+296	Krátké řádky VELKÝMI PÍSMENY
+297	Krátké řádky podobné titulům, které stojí samostatně mezi prázdnými řádky
+298	Prázdné řádky (sloupec začne prvním textem po každém prázdném řádku)
+299	Nenalezeny žádné nadpisy k zalomení.
+300	Nejprve otevřete soubor a pak v něm vyhledejte nadpisy.
+301	Začíná
+302	Obsahuje
+303	Zrušit výběr
+304	Uložit typ
+305	Napište text nebo vzor, který řádek nadpisu obsahuje.
+306	Tento regulární výraz není platný.
+307	např. ^Den \d+$
+308	Odstranit všechna zalomení sloupců
+309	Všechna zalomení sloupců odstraněna
+310	Začněte nadpis od tohoto. Čáry se přizpůsobí aktuální šířce sloupce, do kterého ho přidáte, a tuto délku si pak ponechají.
+311	Začněte nadpis od tohoto
+312	Přidat nadpis
+313	Nejprve napište nadpis (nebo začněte od některého druhu výše).
+314	Uložit změny
+315	Nabídka nadpisů
+316	Nejprve vytvořte nadpis, pak ho vyberte.
+317	Pravým tlačítkem na řádek textu zvolíte, kde začne nový sloupec
+318	Pravým tlačítkem na řádek textu zvolíte, kam přijde nadpis
+319	Klik: vybrat nebo vytvořit nadpis k přidání (zatím nemáte výchozí nadpis)
+320	Klik: přidat vybraný nadpis pod tento řádek\nPodržet: začít nový sloupec a přidat tam nadpis\nNadpis změníte v Nabídka nadpisů… níže\nPři psaní: Alt+Enter ho přidá pod řádek s kurzorem, Ctrl+Alt+Enter tam zároveň začne nový sloupec
+321	Schránka zde není dostupná; použijte místo toho Ctrl+C.
+322	Prohlížeč nepovolil čtení schránky. Klikněte do textu a stiskněte Ctrl+V.
+323	Ve schránce není žádný text k vložení.
+332	Textový soubor
+334	Tento soubor byl mimo aplikaci změněn od chvíle, kdy jste ho otevřeli, znovu načetli nebo uložili.\nKliknutím na ikonu načtete novou verzi (neuložené změny by byly nahrazeny).
+335	Tento soubor byl mimo aplikaci změněn od chvíle, kdy jste ho otevřeli, znovu načetli nebo uložili.\nKliknutím na ikonu načtete novou verzi.
+336	Neuložené změny
+337	Vybrat jiný program pro otevření tohoto souboru („Otevřít v programu“ ve Windows)
+338	Nejprve tento soubor uložte: ve vašem počítači ještě není
+339	Zobrazit tento soubor v Průzkumníku souborů
+340	Aplikace neví, ve které složce tento soubor je
+341	Přejmenovat tento soubor na disku
+342	Změnit název, pod kterým se nový soubor uloží
+343	Znovu přečíst soubor z disku (načte změny provedené v jiných programech)
+344	Nejprve přepněte na tuto kartu
+346	Tento soubor ještě není uložen ve vašem počítači, takže není co znovu načíst.
+347	Nový název souboru
+350	Obnovit nastavení zobrazení
+351	přetaženo
+355	Žádné nedávné soubory
+356	Vymazat nedávné soubory
+357	Nedávné soubory vymazány.
+358	Tento soubor nelze otevřít.
+359	Textové soubory
+360	Tento soubor nelze přečíst.
+362	Zap.
+363	Krok velikosti písma pro A− / A+
+364	1 (výchozí)
+365	Pozice skoku při posunu (od levého okraje)
+366	Kam zobrazení umístí čáru sloupce, když za vás posouvá: když psaní nebo zalomení z klávesnice začne nový sloupec, když vrácení nebo opakování přesune kurzor mimo obrazovku a když se otevře nový soubor.\n0 % = levý okraj, 50 % = střed obrazovky. Nastavení celé aplikace.
+367	Průhlednost ovládací lišty a posuvníku
+368	Vytvářejte, upravujte a vybírejte nadpisy
+372	Skrýt nahrazení
+373	Nejprve otevřete soubor.
+374	Otevřít v
+375	Kapitola {n}
+376	Část {n}

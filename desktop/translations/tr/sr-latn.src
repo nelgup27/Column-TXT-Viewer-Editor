@@ -1,0 +1,354 @@
+0	Opozovi promenu prikaza
+1	Ponovi promenu prikaza
+2	Otvori datoteke
+3	Nova datoteka, otvori datoteku ili nedavne datoteke
+4	Meni nove kartice
+5	Otvori TXT datoteku
+6	Otvori TXT datoteku
+7	Započni novu, praznu tekstualnu datoteku
+8	Novo
+9	Sačuvaj (Ctrl+S)\nDesni klik: Sačuvaj kao…
+10	Sačuvaj
+11	Sačuvaj kao… (Ctrl+Shift+S)
+12	Sačuvaj kao
+13	Pronađi… (Ctrl+F)
+14	Pronađi
+15	Zameni… (Ctrl+Shift+F)
+16	Zameni
+17	Idi na red… (Ctrl+G)
+18	Idi na red
+19	Nijedna datoteka nije učitana
+20	Maks. širina kolone
+21	Font
+22	Razmak
+23	Uključi ili isključi prelamanje reči za sve kolone (sopstveno dugme ↩ svake kolone ima prednost)
+24	Globalno
+25	prelamanje
+26	Isklj.
+27	Smanji font (desni klik za promenu koraka)
+28	Povećaj font (desni klik za promenu koraka)
+29	Pismo
+30	Pretraži tekst za naslove i dodaj prelom kolone kod svakog (izaberi vrste naslova)
+31	Automatski prelom…
+32	Sakrij brojeve kolona, razdelnike, dugmad i linije preloma, traku za pomeranje i donju traku sa informacijama (Ctrl+Tab)
+33	Čist prikaz: Isklj.
+38	Podešavanja cele aplikacije
+39	Čitajte preko kolona
+40	Otvorite običnu tekstualnu datoteku dugmetom + na vrhu (ili Ctrl+O) ili je prevucite u prozor. Tekst teče niz svaku kolonu, a zatim se nastavlja u sledećoj. Sve kolone dele jednu širinu, određenu najširim tekstom, do izabrane najveće širine. Kolona kojoj promenite veličinu zadržava sopstvenu širinu.
+41	Prikaz nikada ne menja vašu datoteku.
+42	Promene teksta (kucanje, isecanje, lepljenje, dodavanje naslova) jedino su što Sačuvaj upisuje u datoteku i imaju sopstveno opozivanje: Ctrl+Z / Ctrl+Y. Promene prikaza (širine kolona, prelomi kolona, prelamanje reči, pismo, veličina fonta, razmak) menjaju samo način prikaza datoteke. Imaju zasebno opozivanje, Ctrl+Shift+Z / Ctrl+Shift+Y, nikada se ne čuvaju u datoteci i pamte se za svaku datoteku samo u sopstvenim podacima aplikacije na ovom računaru.
+43	Kliknite bilo gde u tekstu da biste uređivali tu kolonu, zatim kliknite negde drugde ili pritisnite Esc da biste završili. Desnim klikom na mesto tamo započinjete novu kolonu. Sačuvajte dugmetom Sačuvaj ili Ctrl+S.
+44	Prevucite desnu ivicu bilo koje kolone da biste promenili veličinu. Desnim klikom na ivicu kolone vraćate automatsku širinu ili uklanjate prelom kolone. Debela ivica označava kolonu kojoj ste promenili veličinu; isprekidana ivica označava prelom kolone. Prelamanje reči uključite ili isključite na traci sa alatkama. Skupite prste na tačpedu ili držite Ctrl i pomerajte točkić da biste promenili veličinu fonta. Za kretanje između kolona koristite horizontalnu traku za pomeranje, Shift + točkić miša ili tastere sa strelicama levo i desno.
+45	Pomerljive tekstualne kolone
+46	Spremno
+47	Klik: vrati ovu kolonu na automatsku širinu\nDržanje: vrati sve kolone na automatsku širinu
+48	Vrati širinu kolone
+49	Klik: ukloni prelom kolone kod ovog reda\nDržanje: ukloni sve prelome kolona
+50	Ukloni prelom kolone
+51	Sačuvaj kao…
+52	Ponovo otvori datoteke iz prošle sesije
+53	Nova datoteka
+54	Otvori datoteku…
+55	Nedavne datoteke
+56	Otvori drugom aplikacijom…
+57	Preimenuj…
+58	Otvori fasciklu sa datotekom
+59	Ponovo učitaj datoteku sa diska
+60	Dodaj prelom kolone kod svakog naslova, sa podrazumevanim vrstama naslova (bez dijaloga)
+61	Automatski prelom
+62	Vrati sva podešavanja prikaza za ovu datoteku
+63	O aplikaciji
+64	Zatvori (Esc)
+65	Zatvori
+66	Verzija
+67	Čita i uređuje obične tekstualne datoteke složene u kolone, poput stranica knjige: tekst teče niz jednu kolonu i dalje u sledeću, a vi se pomerate bočno. Možete podesiti širine kolona, prelamanje reči po datoteci ili koloni, započeti nove kolone gde god želite (ili kod svakog naslova) i dodavati sopstvene naslove.
+68	Sve se odvija na vašem računaru. Aplikacija radi van mreže i vaše datoteke se nikada ne otpremaju.
+69	© 2026 Column TXT Viewer & Editor.
+70	Prečice
+71	Samo one posebne za ovu aplikaciju. Uobičajene (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C i tako dalje) rade kako očekujete.
+72	Kolone i naslovi (tokom uređivanja kolone)
+73	Započni novu kolonu kod kursora
+74	Započni novu kolonu na početku reda
+75	Dodaj svoj naslov ispod ovog reda
+76	Započni novu kolonu i dodaj svoj naslov
+77	Završi uređivanje kolone
+78	Prikaz
+79	Opozovi / ponovi promenu prikaza (širine, prelamanje, prelomi, veličine), odvojeno od opozivanja teksta
+80	Čist prikaz uklj. / isklj.
+81	Miš
+82	Desni klik na tekst
+83	Prelomi kolona, Dodaj naslov, Meni naslova
+84	Desni klik na liniju kolone
+85	Vrati širinu, ukloni prelom
+86	Prevlačenje linije kolone
+87	Promeni veličinu kolone
+88	Držanje dugmeta ili stavke menija
+89	Njegova radnja „Držanje” (prikazana u opisu alatke)
+90	Desni klik na karticu
+91	Otvori pomoću, preimenuj, fascikla, ponovo učitaj, automatski prelom, vrati prikaz
+92	Desni klik na kontrolnu traku
+93	Neprozirnost trake i trake za pomeranje
+94	Desni klik na A− / A+
+95	Korak veličine fonta
+96	Sačuvati promene?
+97	Nemoj da čuvaš
+98	Otkaži
+99	Dodaj naslov
+100	Otkaži: zatvori i opozovi promene (Esc)
+101	Izaberite jedan od svojih naslova. „Dodaj naslov” u meniju desnog klika ga zatim odmah dodaje ispod tog reda (držite ga da biste ujedno započeli novu kolonu kod naslova). Ovde se vratite bilo kada preko „Meni naslova…” u meniju desnog klika.
+102	Napravi naslov
+103	Počni od:
+104	Puna širina:
+105	Koliko su dugi nizovi {fill}
+106	Podešavanja popune:
+107	Širina kolone
+108	Postavi broj
+109	Znakova u svakom nizu {fill}
+110	Znakova u svakom nizu popune
+111	znakova svaki
+112	Broj za sledeći naslov {n} u ovoj datoteci:
+113	auto
+114	Ostavite prazno za nastavak brojanja od naslova iznad. Kasniji naslovi nastavljaju brojanje odavde.
+115	Tekst naslova
+116	Unesite naslov ili počnite od jednog iznad. {n} postaje broj naslova; {fill:=} ponavlja = do širine trenutne kolone, {fill:=:10} pravi njih 10.
+117	Dodaj na listu →
+118	Vaši naslovi
+119	Zadrži promene i zatvori
+120	Sačuvaj i zatvori
+121	Dodaj izabrani naslov ispod reda (postaje naslov koji dodaje „Dodaj naslov”)
+122	Dodaj
+123	Dodaj prelome kolona kod naslova
+124	Označite vrste redova koji se smatraju naslovima. Svaki započinje novu kolonu.
+125	Izaberi sve
+126	Definiši novu vrstu naslova
+127	Naziv
+128	Naziv (opciono)
+129	Način podudaranja
+130	Red počinje sa
+131	Red sadrži
+132	Ceo red je
+133	Regularni izraz
+134	Tekst ili šablon
+135	npr. Epizoda, ***, Dan
+136	Razlikuj velika i mala slova
+137	Dodaj vrstu
+138	Prvo ukloni postojeće prelome kolona ove datoteke
+139	Dodaj prelome
+140	Prikaži zamenu (Ctrl+Shift+F)
+141	Prikaži zamenu
+142	Prethodno podudaranje (Shift+Enter)
+143	Prethodno podudaranje
+144	Sledeće podudaranje (Enter)
+145	Sledeće podudaranje
+146	Zameni sa
+147	Zameni ovo podudaranje (Enter)
+148	Zameni sva podudaranja (Ctrl+Alt+Enter)
+149	Zameni sve
+150	Prelomi kolonu na početku reda
+151	Prelomi kolonu ovde
+152	Pravite, uređujte i birajte svoje naslove i postavite sledeći broj {n}
+153	Meni naslova…
+154	Iseci
+155	Kopiraj
+156	Nalepi
+157	Opozovi
+158	Ponovi
+159	Izaberi sve
+160	one={n} znak|few={n} znaka|other={n} znakova
+161	one={n} kolona|few={n} kolone|other={n} kolona
+162	one={n} prelom kolone|few={n} preloma kolona|other={n} preloma kolona
+163	one=Dodaj {n} prelom kolone|few=Dodaj {n} preloma kolona|other=Dodaj {n} preloma kolona
+164	one=Ukloni {n} prelom kolone|few=Ukloni {n} preloma kolona|other=Ukloni {n} preloma kolona
+165	one=Izabran {n} znak|few=Izabrana {n} znaka|other=Izabrano {n} znakova
+166	one=Dodat {n} prelom kolone kod naslova (stari prelomi uklonjeni)|few=Dodata {n} preloma kolona kod naslova (stari prelomi uklonjeni)|other=Dodato {n} preloma kolona kod naslova (stari prelomi uklonjeni)
+167	one=Dodat {n} prelom kolone kod naslova|few=Dodata {n} preloma kolona kod naslova|other=Dodato {n} preloma kolona kod naslova
+168	one=Pronađeno: {n}|other=Pronađeno: {n}
+169	one=Biće dodat {n} prelom kolone umesto postojećih.|few=Biće dodata {n} preloma kolona umesto postojećih.|other=Biće dodato {n} preloma kolona umesto postojećih.
+170	one=Biće dodat {n} prelom kolone.|few=Biće dodata {n} preloma kolona.|other=Biće dodato {n} preloma kolona.
+171	one=Nijedan naslov nije izabran; {n} postojeći prelom biće uklonjen.|few=Nijedan naslov nije izabran; {n} postojeća preloma biće uklonjena.|other=Nijedan naslov nije izabran; {n} postojećih preloma biće uklonjeno.
+172	one=Isečen {n} znak|few=Isečena {n} znaka|other=Isečeno {n} znakova
+173	one=Kopiran {n} znak|few=Kopirana {n} znaka|other=Kopirano {n} znakova
+174	one=Nalepljen {n} znak|few=Nalepljena {n} znaka|other=Nalepljeno {n} znakova
+175	one=Ponovo otvorena {n} datoteka iz prošle sesije.|few=Ponovo otvorene {n} datoteke iz prošle sesije.|other=Ponovo otvoreno {n} datoteka iz prošle sesije.
+176	one=Zamenjeno {n} podudaranje (Ctrl+Z opoziva)|few=Zamenjena {n} podudaranja (Ctrl+Z opoziva)|other=Zamenjeno {n} podudaranja (Ctrl+Z opoziva)
+177	Prevucite da biste promenili veličinu ove kolone
+178	Promeni veličinu kolone {col}
+179	Klik: vrati ovu kolonu na automatsku širinu\nDržanje: vrati sve kolone
+180	Vrati kolonu {col} na automatsku širinu
+181	Prelamanje reči je uključeno za ovu kolonu (kliknite da biste isključili)\nDržanje: sve kolone ponovo prate podešavanje prelamanja na traci sa alatkama
+182	Prelamanje reči je isključeno za ovu kolonu (kliknite da biste uključili)\nDržanje: sve kolone ponovo prate podešavanje prelamanja na traci sa alatkama
+183	Uključi/isključi prelamanje za kolonu {col}
+184	Prelamanje vraćeno za sve kolone (uklj.)
+185	Prelamanje vraćeno za sve kolone (isklj.)
+186	Klik: ukloni ovaj prelom kolone\nDržanje: ukloni sve prelome kolona
+187	Ukloni prelom kolone ispred kolone {col}
+188	Kolona {col} je skrivena jer sadrži samo prazne redove
+189	Kolone {cols} su skrivene jer sadrže samo prazne redove
+190	Prevucite da biste promenili veličinu ove kolone.\nDesni klik za opcije.
+191	Pokazivač: red {line}
+192	Kursor: red {line}, kol. {col}
+193	(skriveno praznih: {n})
+194	nesačuvane promene
+195	Veličina fonta
+196	Razmak kolona
+197	Maks. širina kolone
+198	Prelamanje kolone
+199	Premesti prelome kolona
+200	Samo promene prikaza (veličina fonta, pismo, razmak, širine, prelamanje reči, prelomi kolona).\nUređivanje teksta koristi Ctrl+Z / Ctrl+Y.
+201	Opozovi promenu prikaza: {what}
+202	Opozovi promenu prikaza (nema ničega za opozivanje)
+203	Ponovi promenu prikaza: {what}
+204	Ponovi promenu prikaza (nema ničega za ponavljanje)
+205	Uredi kolonu {col}
+206	Uređivanje kolone {col}
+207	kliknite van ili pritisnite Esc za kraj · Ctrl+Enter prelama kolonu ovde · Ctrl+Shift+Enter je prelama na početku reda · Alt+Enter dodaje naslov ispod ovog reda · Ctrl+Alt+Enter: prelomi ovde i dodaj naslov
+208	Idi na red (1–{max})
+209	Ctrl+C kopiraj · Ctrl+X iseci · Delete briše · kucajte da biste zamenili
+210	dugme ↶ na naslovnoj traci opoziva
+211	Prvo podudaranje: {text}
+212	U ovoj datoteci nema redova ove vrste
+213	Vaše vrste naslova
+214	(razlikuj velika i mala slova)
+215	(nevažeće)
+216	Nema novih preloma sa ovim vrstama naslova.
+217	Naslov
+218	Ctrl+Z opoziva
+219	NASLOV
+220	Poglavlje
+221	Deo
+222	Još nema naslova: dodajte jedan na listu.
+223	Svaki niz {fill} dug je {count} znakova, bez obzira na širinu kolone. Piše se kao {fill:-:{count}}.
+224	Odgovara samo širini kolone u koju ga dodate, izmerenoj pri dodavanju. Kasnije ne menja veličinu.
+225	„Dodaj naslov” sada dodaje: {header}
+226	Čuvanje nije uspelo: {error}
+227	Preuzeto umesto čuvanja na mestu jer {reason}.
+228	{name} ima nesačuvane promene. Želite li da ih sačuvate pre zatvaranja?
+229	Ova datoteka ima nesačuvane promene. Želite li da ih sačuvate pre zatvaranja?
+230	Zatvori {name}
+231	Ova datoteka je premeštena, preimenovana ili izbrisana van aplikacije.\nKoristite Sačuvaj kao da biste zadržali ovde prikazani tekst.
+232	{name} ima nesačuvane promene. Druga aplikacija će otvoriti poslednju sačuvanu verziju. Nastaviti?
+233	Traženje {name} na vašem računaru…
+234	Izaberite aplikaciju u kojoj ćete otvoriti {name}.
+235	Nije moguće prikazati Otvori pomoću: {error}
+236	Ponovo učitati {name} sa diska? Vaše nesačuvane promene biće zamenjene (Ctrl+Z ih vraća).
+237	Nije moguće ponovo učitati {name}: {error}
+238	{name} je već ažuran
+239	{name} ponovo učitan sa diska
+240	„{name}” ne može da se koristi kao naziv datoteke (ne sme biti prazan niti sadržati \ / : * ? " < > |).
+241	Nije moguće preimenovati {name}: {error}
+242	{old} preimenovan u {name}
+243	Nije moguće otvoriti fasciklu: {error}
+244	ova datoteka
+245	Nije moguće otvoriti {name}: {error}
+246	Ponovo otvori datoteke iz prošle sesije ({n})
+247	Ponovo otvoreno {ok} od {total} datoteka; {failed} nije moguće otvoriti.
+248	nije pronađeno
+249	Ukloni iz nedavnih datoteka
+250	Ukloni {name} iz nedavnih datoteka
+251	Nije moguće otvoriti tu datoteku: {error}
+252	Nije moguće pročitati {name}.
+253	Veličina fonta {size}px
+254	Korak veličine fonta: {size}px
+255	Maks. širina kolone: {px} px ({pct}%)\nNajveća širina koju kolona može imati. Kolone kojima ste promenili veličinu zadržavaju sopstvenu širinu.\nPrevucite za promenu.
+256	Veličina fonta: {px} px\nPrevucite za promenu. Radi i Ctrl+točkić ili skupljanje prstiju na tačpedu; desni klik na A− / A+ za izbor koraka.
+257	Razmak između kolona: {px} px\nPrevucite za promenu.
+258	Jezik
+259	Automatski (jezik računara)
+260	Nije moguće otvoriti datoteku: {error}
+261	{i} od {total}
+262	Nema rezultata
+263	Zamenjeno 1 podudaranje
+264	Stanje širine: Promenili ste vi
+265	Stanje širine: Zajednička automatska širina
+266	Stanje širine: Ista širina kao kolona iz koje se nastavlja
+267	Stanje preloma: Prelom kolone započinje sledeću kolonu
+268	Stanje preloma: Nema preloma
+269	prelamanje uklj.
+270	prelamanje isklj.
+271	Prelamanje uklj.
+272	Prelamanje isklj.
+273	Nema promene prikaza za opozivanje
+274	Nema promene prikaza za ponavljanje
+275	Nema ničega za opozivanje
+276	Nema ničega za ponavljanje
+277	Dodat naslov i tamo započeta nova kolona
+278	Dodat naslov
+279	Sačuvano
+280	{name} sačuvan
+281	{name} preuzet
+282	Podešavanja prikaza za {name} vraćena na podrazumevana i prelomi kolona uklonjeni
+283	Podešavanja prikaza za {name} vraćena na podrazumevana
+284	Čist prikaz: Uklj.
+285	Sve kolone vraćene na automatsku širinu
+286	Idi
+287	Ova kolona je prazna: upišite nešto u nju pre nego što započnete novu kolonu.
+288	Ovo je sam početak teksta: nova kolona ne može početi pre njega.
+289	Ovaj red već započinje svoju kolonu: iznad njega u koloni nema ničega za odvajanje.
+290	Iznad ove tačke u koloni je samo prazan prostor: prelom ovde bi ostavio praznu kolonu.
+291	Prelom kolone ne može biti na samom početku ili kraju teksta.
+292	Dodaj prelom kolone
+293	Redovi podvučeni sa === ili ---
+294	Redovi koji počinju sa Poglavlje, Deo, Odeljak, Knjiga, Čin, Scena, Prolog i sličnim rečima
+295	Numerisani naslovi, poput „1. Uvod” ili „IV. Kraj”
+296	Kratki redovi VELIKIM SLOVIMA
+297	Kratki redovi nalik naslovima koji stoje sami između praznih redova
+298	Prazni redovi (kolona počinje prvim tekstom posle svakog praznog reda)
+299	Nisu pronađeni naslovi za prelom.
+300	Prvo otvorite datoteku, a zatim u njoj potražite naslove.
+301	Počinje sa
+302	Sadrži
+303	Poništi izbor
+304	Sačuvaj vrstu
+305	Unesite tekst ili šablon koji ima red naslova.
+306	Taj regularni izraz nije važeći.
+307	npr. ^Dan \d+$
+308	Ukloni sve prelome kolona
+309	Svi prelomi kolona uklonjeni
+310	Započnite naslov od ovoga. Linije se prilagođavaju trenutnoj širini kolone u koju ga dodate i zadržavaju tu dužinu posle.
+311	Započnite naslov od ovoga
+312	Dodaj naslov
+313	Prvo unesite naslov (ili počnite od jedne od vrsta iznad).
+314	Sačuvaj promene
+315	Meni naslova
+316	Prvo napravite naslov, a zatim ga izaberite.
+317	Desnim klikom na red teksta izaberite gde počinje nova kolona
+318	Desnim klikom na red teksta izaberite gde ide naslov
+319	Klik: izaberite ili napravite naslov za dodavanje (još nemate podrazumevani naslov)
+320	Klik: dodaj izabrani naslov ispod ovog reda\nDržanje: započni novu kolonu i tamo dodaj naslov\nPromenite naslov preko Meni naslova… ispod\nTokom kucanja: Alt+Enter ga dodaje ispod reda sa kursorom, Ctrl+Alt+Enter tamo ujedno započinje novu kolonu
+321	Ostava ovde nije dostupna; koristite Ctrl+C.
+322	Pregledač nije dozvolio čitanje ostave. Kliknite u tekst i pritisnite Ctrl+V.
+323	U ostavi nema teksta za lepljenje.
+332	Tekstualna datoteka
+334	Ova datoteka je promenjena van aplikacije otkako ste je otvorili, ponovo učitali ili sačuvali.\nKliknite ikonu da biste učitali novu verziju (vaše nesačuvane promene bile bi zamenjene).
+335	Ova datoteka je promenjena van aplikacije otkako ste je otvorili, ponovo učitali ili sačuvali.\nKliknite ikonu da biste učitali novu verziju.
+336	Nesačuvane promene
+337	Izaberite drugi program za otvaranje ove datoteke („Otvori pomoću” u sistemu Windows)
+338	Prvo sačuvajte ovu datoteku: još nije na vašem računaru
+339	Prikaži ovu datoteku u Istraživaču datoteka
+340	Aplikacija ne zna u kojoj se fascikli nalazi ova datoteka
+341	Preimenuj ovu datoteku na disku
+342	Promeni naziv pod kojim će se nova datoteka sačuvati
+343	Ponovo pročitaj datoteku sa diska (preuzima promene iz drugih programa)
+344	Prvo pređite na ovu karticu
+346	Ova datoteka još nije sačuvana na vašem računaru, pa nema šta da se ponovo učita.
+347	Novi naziv datoteke
+350	Vrati podešavanja prikaza
+351	prevučeno
+355	Nema nedavnih datoteka
+356	Obriši nedavne datoteke
+357	Nedavne datoteke obrisane.
+358	Nije moguće otvoriti tu datoteku.
+359	Tekstualne datoteke
+360	Nije moguće pročitati tu datoteku.
+362	Uklj.
+363	Korak veličine fonta za A− / A+
+364	1 (podrazumevano)
+365	Položaj skoka pri pomeranju (od leve ivice)
+366	Gde prikaz postavlja liniju kolone kada se pomera umesto vas: kada kucanje ili prelom tastaturom započne novu kolonu, kada opozivanje ili ponavljanje pomeri kursor van ekrana i kada se otvori nova datoteka.\n0% = leva ivica, 50% = sredina ekrana. Podešavanje cele aplikacije.
+367	Neprozirnost kontrolne trake i trake za pomeranje
+368	Pravite, uređujte i birajte svoje naslove
+372	Sakrij zamenu
+373	Prvo otvorite datoteku.
+374	Otvori pomoću
+375	Poglavlje {n}
+376	Deo {n}

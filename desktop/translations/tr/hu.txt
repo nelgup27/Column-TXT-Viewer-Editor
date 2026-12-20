@@ -1,0 +1,354 @@
+0	Nézetmódosítás visszavonása
+1	Nézetmódosítás újra
+2	Fájlok megnyitása
+3	Új fájl, fájl megnyitása vagy legutóbbi fájlok
+4	Új lap menü
+5	TXT-fájl megnyitása
+6	TXT-fájl megnyitása
+7	Új, üres szövegfájl létrehozása
+8	Új
+9	Mentés (Ctrl+S)\nJobb kattintás: Mentés másként…
+10	Mentés
+11	Mentés másként… (Ctrl+Shift+S)
+12	Mentés másként
+13	Keresés… (Ctrl+F)
+14	Keresés
+15	Csere… (Ctrl+Shift+F)
+16	Csere
+17	Ugrás sorra… (Ctrl+G)
+18	Ugrás sorra
+19	Nincs betöltött fájl
+20	Max. oszlopszélesség
+21	Betűméret
+22	Térköz
+23	Sortörés be- vagy kikapcsolása minden oszlopban (az oszlopok saját ↩ gombja felülírja)
+24	Globális
+25	sortörés
+26	Ki
+27	Betűméret csökkentése (jobb kattintással módosíthatja a lépést)
+28	Betűméret növelése (jobb kattintással módosíthatja a lépést)
+29	Betűtípus
+30	Címsorok keresése a szövegben, és oszloptörés hozzáadása mindegyiknél (válassza ki a címsorok fajtáit)
+31	Automatikus törés…
+32	Oszlopszámok, elválasztók, gombok és törésvonalak, a görgetősáv és az alsó infósáv elrejtése (Ctrl+Tab)
+33	Letisztult nézet: Ki
+38	Az egész alkalmazás beállításai
+39	Olvasás oszlopokon át
+40	Nyisson meg egy egyszerű szövegfájlt a felül lévő + gombbal (vagy Ctrl+O), vagy húzza az ablakba. A szöveg minden oszlopban lefelé halad, majd a következőben folytatódik. Minden oszlop közös szélességű, amelyet a legszélesebb szöveg határoz meg, legfeljebb a választott maximális szélességig. Az átméretezett oszlop megtartja saját szélességét.
+41	A nézet sosem módosítja a fájlt.
+42	A Mentés csak a szövegmódosításokat (gépelés, kivágás, beillesztés, címsor hozzáadása) írja a fájlba, és ezeknek saját visszavonásuk van: Ctrl+Z / Ctrl+Y. A nézetmódosítások (oszlopszélességek, oszloptörések, sortörés, betűtípus, betűméret, térköz) csak a fájl megjelenítését változtatják. Ezeknek külön visszavonásuk van, Ctrl+Shift+Z / Ctrl+Shift+Y, sosem kerülnek a fájlba, és fájlonként csak az alkalmazás saját adataiban tárolódnak ezen a számítógépen.
+43	Kattintson bárhová a szövegben az adott oszlop szerkesztéséhez, majd kattintson máshová vagy nyomja meg az Esc billentyűt a befejezéshez. Jobb kattintással egy helyen ott új oszlopot kezdhet. Mentsen a Mentés gombbal vagy a Ctrl+S billentyűkkel.
+44	Bármely oszlop jobb szélét húzva átméretezheti. Jobb kattintással az oszlop szélén visszaállíthatja az automatikus szélességet vagy eltávolíthat egy oszloptörést. A vastag szél átméretezett oszlopot jelöl; a szaggatott szél oszloptörést. A sortörést az eszköztáron kapcsolhatja be vagy ki. A betűméretet csippentéssel az érintőpadon vagy a Ctrl nyomva tartása melletti görgetéssel módosíthatja. Az oszlopok között a vízszintes görgetősávval, Shift + egérgörgővel vagy a bal és jobb nyílbillentyűkkel mozoghat.
+45	Görgethető szövegoszlopok
+46	Kész
+47	Kattintás: az oszlop visszaállítása automatikus szélességre\nNyomva tartás: minden oszlop visszaállítása automatikus szélességre
+48	Oszlopszélesség visszaállítása
+49	Kattintás: az oszloptörés eltávolítása ennél a sornál\nNyomva tartás: minden oszloptörés eltávolítása
+50	Oszloptörés eltávolítása
+51	Mentés másként…
+52	Az előző munkamenet fájljainak újbóli megnyitása
+53	Új fájl
+54	Fájl megnyitása…
+55	Legutóbbi fájlok
+56	Megnyitás másik alkalmazással…
+57	Átnevezés…
+58	Tartalmazó mappa megnyitása
+59	Fájl újratöltése a lemezről
+60	Oszloptörés hozzáadása minden címsornál, az alapértelmezett címsortípusokkal (párbeszédablak nélkül)
+61	Automatikus törés
+62	A fájl összes nézetbeállításának visszaállítása
+63	Névjegy
+64	Bezárás (Esc)
+65	Bezárás
+66	Verzió
+67	Egyszerű szövegfájlokat olvas és szerkeszt oszlopokba rendezve, mint egy könyv oldalait: a szöveg lefelé halad egy oszlopban, majd a következőben folytatódik, és oldalra görgetve olvashatja. Beállíthatja az oszlopszélességeket, a sortörést fájlonként vagy oszloponként, bárhol (vagy minden címsornál) új oszlopot kezdhet, és saját címsorokat adhat hozzá.
+68	Minden az Ön számítógépén történik. Az alkalmazás offline működik, és a fájlok sosem kerülnek feltöltésre.
+69	© 2026 Column TXT Viewer & Editor.
+70	Billentyűparancsok
+71	Csak az alkalmazásra jellemzők. A szokásosak (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C stb.) a megszokott módon működnek.
+72	Oszlopok és címsorok (oszlop szerkesztése közben)
+73	Új oszlop kezdése a kurzornál
+74	Új oszlop kezdése a sor elején
+75	Saját címsor hozzáadása a sor alá
+76	Új oszlop kezdése és saját címsor hozzáadása
+77	Az oszlop szerkesztésének befejezése
+78	Nézet
+79	Nézetmódosítás (szélességek, sortörés, törések, méretek) visszavonása / újra, a szöveg visszavonásától külön
+80	Letisztult nézet be / ki
+81	Egér
+82	Jobb kattintás a szövegen
+83	Oszloptörések, Címsor hozzáadása, Címsor menü
+84	Jobb kattintás egy oszlopvonalon
+85	Szélesség visszaállítása, törés eltávolítása
+86	Oszlopvonal húzása
+87	Az oszlop átméretezése
+88	Gomb vagy menüpont nyomva tartása
+89	Annak „Nyomva tartás” művelete (az eszköztippben látható)
+90	Jobb kattintás egy lapon
+91	Megnyitás ezzel, átnevezés, mappa, újratöltés, automatikus törés, nézet visszaállítása
+92	Jobb kattintás a vezérlősávon
+93	A sáv és a görgetősáv átlátszatlansága
+94	Jobb kattintás az A− / A+ gombon
+95	Betűméret lépése
+96	Menti a módosításokat?
+97	Nincs mentés
+98	Mégse
+99	Címsor hozzáadása
+100	Mégse: bezárás és a módosítások visszavonása (Esc)
+101	Válassza ki az egyik címsorát. A helyi menü „Címsor hozzáadása” pontja ezután azonnal a sor alá illeszti (nyomva tartva új oszlopot is kezd a címsornál). Ide bármikor visszatérhet a helyi menü „Címsor menü…” pontjával.
+102	Címsor készítése
+103	Kiindulás:
+104	Teljes szélesség:
+105	Milyen hosszúak a(z) {fill} sorozatok
+106	Kitöltési beállítások:
+107	Oszlopszélesség
+108	Darabszám
+109	Karakterek minden {fill} sorozatban
+110	Karakterek minden kitöltési sorozatban
+111	karakter egyenként
+112	A következő {n} címsor száma ebben a fájlban:
+113	auto
+114	Hagyja üresen, ha a fenti címsortól folytatná a számozást. A későbbi címsorok innen folytatják.
+115	Címsor szövege
+116	Írja be a címsort, vagy induljon ki a fentiek egyikéből. A(z) {n} a címsor száma lesz; a(z) {fill:=} az = jelet ismétli az aktuális oszlop szélességéig, a(z) {fill:=:10} 10 darabot készít.
+117	Hozzáadás a listához →
+118	Saját címsorok
+119	Módosítások megtartása és bezárás
+120	Mentés és bezárás
+121	A kiválasztott címsor hozzáadása a sor alá (ez lesz az a címsor, amelyet a „Címsor hozzáadása” beilleszt)
+122	Hozzáadás
+123	Oszloptörések hozzáadása a címsoroknál
+124	Jelölje be, milyen sorok számítanak címsornak. Mindegyik új oszlopot kezd.
+125	Összes kijelölése
+126	Új címsortípus meghatározása
+127	Név
+128	Név (nem kötelező)
+129	Egyezés módja
+130	A sor ezzel kezdődik
+131	A sor tartalmazza
+132	A teljes sor
+133	Reguláris kifejezés
+134	Szöveg vagy minta
+135	pl. Epizód, ***, Nap
+136	Kis- és nagybetűk megkülönböztetése
+137	Típus hozzáadása
+138	Előbb a fájl meglévő oszloptöréseinek eltávolítása
+139	Törések hozzáadása
+140	Csere megjelenítése (Ctrl+Shift+F)
+141	Csere megjelenítése
+142	Előző találat (Shift+Enter)
+143	Előző találat
+144	Következő találat (Enter)
+145	Következő találat
+146	Csere erre
+147	A találat cseréje (Enter)
+148	Minden találat cseréje (Ctrl+Alt+Enter)
+149	Összes cseréje
+150	Oszloptörés a sor elején
+151	Oszloptörés itt
+152	Címsorok készítése, szerkesztése és kiválasztása, valamint a következő {n} szám megadása
+153	Címsor menü…
+154	Kivágás
+155	Másolás
+156	Beillesztés
+157	Visszavonás
+158	Mégis
+159	Összes kijelölése
+160	one={n} karakter|other={n} karakter
+161	one={n} oszlop|other={n} oszlop
+162	one={n} oszloptörés|other={n} oszloptörés
+163	one={n} oszloptörés hozzáadása|other={n} oszloptörés hozzáadása
+164	one={n} oszloptörés eltávolítása|other={n} oszloptörés eltávolítása
+165	one={n} karakter kijelölve|other={n} karakter kijelölve
+166	one={n} oszloptörés hozzáadva a címsoroknál (a régi törések eltávolítva)|other={n} oszloptörés hozzáadva a címsoroknál (a régi törések eltávolítva)
+167	one={n} oszloptörés hozzáadva a címsoroknál|other={n} oszloptörés hozzáadva a címsoroknál
+168	one={n} találat|other={n} találat
+169	one={n} oszloptörés kerül hozzáadásra a meglévők helyett.|other={n} oszloptörés kerül hozzáadásra a meglévők helyett.
+170	one={n} oszloptörés kerül hozzáadásra.|other={n} oszloptörés kerül hozzáadásra.
+171	one=Nincs kijelölt címsor; {n} meglévő törés eltávolításra kerül.|other=Nincs kijelölt címsor; {n} meglévő törés eltávolításra kerül.
+172	one={n} karakter kivágva|other={n} karakter kivágva
+173	one={n} karakter másolva|other={n} karakter másolva
+174	one={n} karakter beillesztve|other={n} karakter beillesztve
+175	one={n} fájl újra megnyitva az előző munkamenetből.|other={n} fájl újra megnyitva az előző munkamenetből.
+176	one={n} találat lecserélve (Ctrl+Z visszavonja)|other={n} találat lecserélve (Ctrl+Z visszavonja)
+177	Húzza az oszlop átméretezéséhez
+178	{col}. oszlop átméretezése
+179	Kattintás: az oszlop visszaállítása automatikus szélességre\nNyomva tartás: minden oszlop visszaállítása
+180	{col}. oszlop visszaállítása automatikus szélességre
+181	A sortörés be van kapcsolva ebben az oszlopban (kattintson a kikapcsoláshoz)\nNyomva tartás: minden oszlop ismét az eszköztár sortörés-beállítását követi
+182	A sortörés ki van kapcsolva ebben az oszlopban (kattintson a bekapcsoláshoz)\nNyomva tartás: minden oszlop ismét az eszköztár sortörés-beállítását követi
+183	Sortörés be/ki a(z) {col}. oszlopban
+184	Sortörés visszaállítva minden oszlopban (be)
+185	Sortörés visszaállítva minden oszlopban (ki)
+186	Kattintás: ennek az oszloptörésnek az eltávolítása\nNyomva tartás: minden oszloptörés eltávolítása
+187	A(z) {col}. oszlop előtti oszloptörés eltávolítása
+188	A(z) {col}. oszlop rejtett, mert csak üres sorokat tartalmaz
+189	A(z) {cols}. oszlopok rejtettek, mert csak üres sorokat tartalmaznak
+190	Húzza az oszlop átméretezéséhez.\nJobb kattintás a lehetőségekért.
+191	Mutató: {line}. sor
+192	Kurzor: {line}. sor, {col}. oszlop
+193	({n} üres rejtve)
+194	nem mentett módosítások
+195	Betűméret
+196	Oszloptávolság
+197	Max. oszlopszélesség
+198	Oszlop sortörése
+199	Oszloptörések áthelyezése
+200	Csak nézetmódosítások (betűméret, betűtípus, térköz, szélességek, sortörés, oszloptörések).\nA szövegszerkesztés a Ctrl+Z / Ctrl+Y billentyűket használja.
+201	Nézetmódosítás visszavonása: {what}
+202	Nézetmódosítás visszavonása (nincs mit visszavonni)
+203	Nézetmódosítás újra: {what}
+204	Nézetmódosítás újra (nincs mit megismételni)
+205	{col}. oszlop szerkesztése
+206	{col}. oszlop szerkesztése
+207	kattintson kívülre vagy nyomja meg az Esc-et a befejezéshez · Ctrl+Enter itt töri az oszlopot · Ctrl+Shift+Enter a sor elején töri · Alt+Enter címsort ad a sor alá · Ctrl+Alt+Enter: törés itt és címsor hozzáadása
+208	Ugrás sorra (1–{max})
+209	Ctrl+C másolás · Ctrl+X kivágás · Delete törlés · gépeléssel csere
+210	a címsor ↶ gombja visszavonja
+211	Első találat: {text}
+212	Ebben a fájlban nincs ilyen típusú sor
+213	Saját címsortípusok
+214	(kis- és nagybetűk megkülönböztetése)
+215	(érvénytelen)
+216	Ezekkel a címsortípusokkal nincs új törés.
+217	Címsor
+218	Ctrl+Z visszavonja
+219	CÍMSOR
+220	Fejezet
+221	Rész
+222	Még nincs címsor: adjon hozzá egyet a listához.
+223	Minden {fill} sorozat {count} karakter hosszú, az oszlopszélességtől függetlenül. Így írandó: {fill:-:{count}}.
+224	Csak annak az oszlopnak a szélességéhez igazodik, amelyhez hozzáadja, a hozzáadáskor mérve. Később nem méreteződik át.
+225	A „Címsor hozzáadása” mostantól ezt illeszti be: {header}
+226	Nem sikerült menteni: {error}
+227	Helyben mentés helyett letöltve, mert {reason}.
+228	A(z) {name} nem mentett módosításokat tartalmaz. Menti őket bezárás előtt?
+229	A fájl nem mentett módosításokat tartalmaz. Menti őket bezárás előtt?
+230	{name} bezárása
+231	A fájlt az alkalmazáson kívül áthelyezték, átnevezték vagy törölték.\nAz itt látható szöveg megtartásához használja a Mentés másként parancsot.
+232	A(z) {name} nem mentett módosításokat tartalmaz. A másik alkalmazás a legutóbb mentett változatot nyitja meg. Folytatja?
+233	{name} keresése a számítógépen…
+234	Válasszon alkalmazást a(z) {name} megnyitásához.
+235	A Megnyitás ezzel nem jeleníthető meg: {error}
+236	Újratölti a(z) {name} fájlt a lemezről? A nem mentett módosítások lecserélődnek (Ctrl+Z visszahozza őket).
+237	A(z) {name} nem tölthető újra: {error}
+238	A(z) {name} már naprakész
+239	{name} újratöltve a lemezről
+240	A(z) „{name}” nem használható fájlnévként (nem lehet üres, és nem tartalmazhat \ / : * ? " < > | karaktert).
+241	A(z) {name} nem nevezhető át: {error}
+242	{old} átnevezve erre: {name}
+243	A mappa nem nyitható meg: {error}
+244	ez a fájl
+245	A(z) {name} nem nyitható meg: {error}
+246	Az előző munkamenet fájljainak újbóli megnyitása ({n})
+247	{total} fájlból {ok} újra megnyitva; {failed} nem nyitható meg.
+248	nem található
+249	Eltávolítás a legutóbbi fájlok közül
+250	{name} eltávolítása a legutóbbi fájlok közül
+251	A fájl nem nyitható meg: {error}
+252	A(z) {name} nem olvasható.
+253	Betűméret {size}px
+254	Betűméret lépése: {size}px
+255	Max. oszlopszélesség: {px} px ({pct}%)\nAz oszlopok legnagyobb lehetséges szélessége. Az átméretezett oszlopok megtartják saját szélességüket.\nHúzza a módosításhoz.
+256	Betűméret: {px} px\nHúzza a módosításhoz. A Ctrl+görgő vagy az érintőpados csippentés is működik; jobb kattintással az A− / A+ gombon választhat lépésközt.
+257	Oszlopok közötti térköz: {px} px\nHúzza a módosításhoz.
+258	Nyelv
+259	Automatikus (a számítógép nyelve)
+260	A fájl nem nyitható meg: {error}
+261	{i} / {total}
+262	Nincs találat
+263	1 találat lecserélve
+264	Szélesség állapota: Ön méretezte át
+265	Szélesség állapota: Közös automatikus szélesség
+266	Szélesség állapota: Ugyanolyan széles, mint az oszlop, amelyből folytatódik
+267	Törés állapota: Oszloptörés kezdi a következő oszlopot
+268	Törés állapota: Nincs törés
+269	sortörés be
+270	sortörés ki
+271	Sortörés be
+272	Sortörés ki
+273	Nincs visszavonható nézetmódosítás
+274	Nincs megismételhető nézetmódosítás
+275	Nincs mit visszavonni
+276	Nincs mit megismételni
+277	Címsor hozzáadva, és ott új oszlop kezdődött
+278	Címsor hozzáadva
+279	Mentve
+280	{name} mentve
+281	{name} letöltve
+282	A(z) {name} nézetbeállításai alaphelyzetbe állítva, az oszloptörések eltávolítva
+283	A(z) {name} nézetbeállításai alaphelyzetbe állítva
+284	Letisztult nézet: Be
+285	Minden oszlop automatikus szélességre állítva
+286	Ugrás
+287	Ez az oszlop üres: írjon bele valamit, mielőtt új oszlopot kezd.
+288	Ez a szöveg legeleje: új oszlop nem kezdődhet előtte.
+289	Ez a sor már a saját oszlopát kezdi: fölötte nincs mit leválasztani az oszlopban.
+290	E pont fölött csak üres hely van az oszlopban: az itteni törés üres oszlopot hagyna.
+291	Oszloptörés nem lehet a szöveg legelején vagy legvégén.
+292	Oszloptörés hozzáadása
+293	=== vagy --- jelekkel aláhúzott sorok
+294	Fejezet, Rész, Szakasz, Könyv, Felvonás, Jelenet, Prológus és hasonló szavakkal kezdődő sorok
+295	Számozott címsorok, például „1. Bevezetés” vagy „IV. A vég”
+296	Rövid, CSUPA NAGYBETŰS sorok
+297	Rövid, címszerű sorok, amelyek üres sorok között állnak
+298	Üres sorok (az oszlop minden üres sor utáni első szövegnél kezdődik)
+299	Nem található címsor, amelynél törni lehetne.
+300	Előbb nyisson meg egy fájlt, majd keressen benne címsorokat.
+301	Ezzel kezdődik
+302	Tartalmazza
+303	Kijelölés megszüntetése
+304	Típus mentése
+305	Írja be a címsor sorában szereplő szöveget vagy mintát.
+306	Ez a reguláris kifejezés érvénytelen.
+307	pl. ^Nap \d+$
+308	Minden oszloptörés eltávolítása
+309	Minden oszloptörés eltávolítva
+310	Induljon ki ebből a címsorhoz. A vonalak annak az oszlopnak az aktuális szélességéhez igazodnak, amelyhez hozzáadja, és később megtartják ezt a hosszt.
+311	Induljon ki ebből a címsorhoz
+312	Címsor hozzáadása
+313	Előbb írja be a címsort (vagy induljon ki a fenti fajták egyikéből).
+314	Módosítások mentése
+315	Címsor menü
+316	Előbb készítsen címsort, majd válassza ki.
+317	Jobb kattintással egy szövegsoron kiválaszthatja, hol kezdődjön az új oszlop
+318	Jobb kattintással egy szövegsoron kiválaszthatja, hová kerüljön a címsor
+319	Kattintás: a hozzáadandó címsor kiválasztása vagy elkészítése (még nincs alapértelmezett címsora)
+320	Kattintás: a kiválasztott címsor hozzáadása a sor alá\nNyomva tartás: új oszlop kezdése és a címsor hozzáadása ott\nA címsort lent a Címsor menü… pontban módosíthatja\nGépelés közben: Alt+Enter a kurzor sora alá illeszti, Ctrl+Alt+Enter ott új oszlopot is kezd
+321	A vágólap itt nem érhető el; használja helyette a Ctrl+C billentyűket.
+322	A böngésző nem engedélyezte a vágólap olvasását. Kattintson a szövegbe, és nyomja meg a Ctrl+V billentyűket.
+323	A vágólapon nincs beilleszthető szöveg.
+332	Szövegfájl
+334	A fájlt az alkalmazáson kívül módosították azóta, hogy megnyitotta, újratöltötte vagy mentette.\nKattintson az ikonra az új változat betöltéséhez (a nem mentett módosítások lecserélődnének).
+335	A fájlt az alkalmazáson kívül módosították azóta, hogy megnyitotta, újratöltötte vagy mentette.\nKattintson az ikonra az új változat betöltéséhez.
+336	Nem mentett módosítások
+337	Másik program választása a fájl megnyitásához (Windows „Társítás”)
+338	Előbb mentse a fájlt: még nincs a számítógépén
+339	A fájl megjelenítése a Fájlkezelőben
+340	Az alkalmazás nem tudja, melyik mappában van a fájl
+341	A fájl átnevezése a lemezen
+342	Annak a névnek a módosítása, amelyen az új fájl mentésre kerül
+343	A fájl újraolvasása a lemezről (más programokban végzett módosítások betöltése)
+344	Előbb váltson erre a lapra
+346	Ez a fájl még nincs mentve a számítógépén, így nincs mit újratölteni.
+347	Új fájlnév
+350	Nézetbeállítások visszaállítása
+351	behúzva
+355	Nincsenek legutóbbi fájlok
+356	Legutóbbi fájlok törlése
+357	Legutóbbi fájlok törölve.
+358	A fájl nem nyitható meg.
+359	Szövegfájlok
+360	A fájl nem olvasható.
+362	Be
+363	Betűméret lépése az A− / A+ gombokhoz
+364	1 (alapértelmezett)
+365	Görgetési ugrás helye (a bal széltől)
+366	Hová helyezi a nézet az oszlop vonalát, amikor Ön helyett görget: amikor gépelés vagy billentyűzetes törés új oszlopot kezd, amikor visszavonás vagy újra a képernyőn kívülre viszi a kurzort, és amikor új fájl nyílik meg.\n0% = bal szél, 50% = a képernyő közepe. Az egész alkalmazásra vonatkozó beállítás.
+367	A vezérlősáv és a görgetősáv átlátszatlansága
+368	Címsorok készítése, szerkesztése és kiválasztása
+372	Csere elrejtése
+373	Előbb nyisson meg egy fájlt.
+374	Megnyitás ezzel
+375	{n}. fejezet
+376	{n}. rész

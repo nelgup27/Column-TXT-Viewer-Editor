@@ -1,0 +1,354 @@
+0	Weergavewijziging ongedaan maken
+1	Weergavewijziging opnieuw uitvoeren
+2	Bestanden openen
+3	Nieuw bestand, een bestand openen of recente bestanden
+4	Menu nieuw tabblad
+5	Een TXT-bestand openen
+6	TXT-bestand openen
+7	Een nieuw, leeg tekstbestand beginnen
+8	Nieuw
+9	Opslaan (Ctrl+S)\nRechtsklik: Opslaan als…
+10	Opslaan
+11	Opslaan als… (Ctrl+Shift+S)
+12	Opslaan als
+13	Zoeken… (Ctrl+F)
+14	Zoeken
+15	Vervangen… (Ctrl+Shift+F)
+16	Vervangen
+17	Ga naar regel… (Ctrl+G)
+18	Ga naar regel
+19	Geen bestand geladen
+20	Max. kolombreedte
+21	Lettergrootte
+22	Ruimte
+23	Tekstterugloop aan- of uitzetten voor elke kolom (de eigen ↩-knop van een kolom gaat voor)
+24	Algemene
+25	tekstterugloop
+26	Uit
+27	Lettergrootte verkleinen (rechtsklik om de stap te wijzigen)
+28	Lettergrootte vergroten (rechtsklik om de stap te wijzigen)
+29	Lettertype
+30	De tekst doorzoeken op kopteksten en bij elke kop een kolomeinde toevoegen (kies welke soorten kopteksten)
+31	Automatisch afbreken…
+32	Kolomnummers, scheidingslijnen, knoppen en eindelijnen, de schuifbalk en de infobalk onderaan verbergen (Ctrl+Tab)
+33	Schone weergave: uit
+38	App-brede instellingen
+39	Lees over kolommen heen
+40	Open een tekstbestand met de +-knop bovenaan (of Ctrl+O), of sleep er een naar het venster. Tekst loopt van boven naar beneden door elke kolom en gaat dan verder in de volgende. Alle kolommen delen één breedte, bepaald door de breedste tekst, tot de gekozen maximale breedte. Een kolom waarvan je de grootte wijzigt, houdt zijn eigen breedte.
+41	Je weergave verandert nooit je bestand.
+42	Tekstwijzigingen (typen, knippen, plakken, een koptekst toevoegen) zijn het enige dat Opslaan naar het bestand schrijft, en ze hebben hun eigen ongedaan maken: Ctrl+Z / Ctrl+Y. Weergavewijzigingen (kolombreedtes, kolomeinden, tekstterugloop, lettertype, lettergrootte, ruimte) veranderen alleen hoe het bestand wordt getoond. Ze hebben een apart ongedaan maken, Ctrl+Shift+Z / Ctrl+Shift+Y, worden nooit in het bestand opgeslagen en worden per bestand alleen onthouden in de eigen gegevens van de app op deze computer.
+43	Klik ergens in de tekst om die kolom te bewerken, klik dan ergens anders of druk op Esc om te stoppen. Rechtsklik op een plek om daar een nieuwe kolom te beginnen. Sla op met de knop Opslaan of Ctrl+S.
+44	Sleep de rechterrand van een kolom om de grootte te wijzigen. Rechtsklik op een kolomrand om de automatische breedte terug te zetten of een kolomeinde te verwijderen. Een dikke rand markeert een kolom die je hebt aangepast; een gestippelde rand markeert een kolomeinde. Zet tekstterugloop aan of uit in de werkbalk. Knijp op het touchpad of houd Ctrl ingedrukt en scrol om de lettergrootte te wijzigen. Gebruik de horizontale schuifbalk, Shift + muiswiel of de pijltjestoetsen links en rechts om tussen kolommen te bewegen.
+45	Scrolbare tekstkolommen
+46	Gereed
+47	Klik: deze kolom terugzetten naar automatische breedte\nVasthouden: elke kolom terugzetten naar automatische breedte
+48	Kolombreedte terugzetten
+49	Klik: het kolomeinde bij deze regel verwijderen\nVasthouden: elk kolomeinde verwijderen
+50	Kolomeinde verwijderen
+51	Opslaan als…
+52	Bestanden van de vorige sessie opnieuw openen
+53	Nieuw bestand
+54	Bestand openen…
+55	Recente bestanden
+56	Openen met een andere app…
+57	Naam wijzigen…
+58	Bijbehorende map openen
+59	Bestand opnieuw laden van schijf
+60	Bij elke koptekst een kolomeinde toevoegen, met de standaardsoorten kopteksten (geen dialoogvenster)
+61	Automatisch afbreken
+62	Alle weergave-instellingen voor dit bestand terugzetten
+63	Info
+64	Sluiten (Esc)
+65	Sluiten
+66	Versie
+67	Leest en bewerkt platte tekstbestanden in kolommen, zoals de pagina's van een boek: de tekst loopt door de ene kolom en verder in de volgende, en je scrolt er zijwaarts doorheen. Je kunt kolombreedtes instellen, tekstterugloop per bestand of per kolom, nieuwe kolommen beginnen waar je wilt (of bij elke koptekst) en je eigen kopteksten toevoegen.
+68	Alles gebeurt op je computer. De app werkt offline en je bestanden worden nooit geüpload.
+69	© 2026 Column TXT Viewer & Editor.
+70	Sneltoetsen
+71	Alleen de sneltoetsen die specifiek zijn voor deze app. De gewone (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C enzovoort) werken zoals je verwacht.
+72	Kolommen en kopteksten (tijdens het bewerken van een kolom)
+73	Een nieuwe kolom beginnen bij de cursor
+74	Een nieuwe kolom beginnen aan het begin van de regel
+75	Je koptekst onder deze regel toevoegen
+76	Een nieuwe kolom beginnen en je koptekst toevoegen
+77	Het bewerken van de kolom beëindigen
+78	Weergave
+79	Een weergavewijziging (breedtes, terugloop, einden, groottes) ongedaan maken / opnieuw uitvoeren, los van ongedaan maken voor tekst
+80	Schone weergave aan / uit
+81	Muis
+82	Rechtsklik op tekst
+83	Kolomeinden, Koptekst toevoegen, Koptekstmenu
+84	Rechtsklik op een kolomlijn
+85	Breedte terugzetten, een einde verwijderen
+86	Een kolomlijn slepen
+87	De grootte van de kolom wijzigen
+88	Een knop of menu-item vasthouden
+89	De actie "Vasthouden" ervan (staat in de knopinfo)
+90	Rechtsklik op een tabblad
+91	Openen met, naam wijzigen, map, opnieuw laden, automatisch afbreken, weergave terugzetten
+92	Rechtsklik op de bedieningsbalk
+93	Doorzichtigheid van balk en schuifbalk
+94	Rechtsklik op A− / A+
+95	Stapgrootte lettergrootte
+96	Wijzigingen opslaan?
+97	Niet opslaan
+98	Annuleren
+99	Koptekst toevoegen
+100	Annuleren: sluiten en wijzigingen ongedaan maken (Esc)
+101	Kies een van je kopteksten. "Koptekst toevoegen" in het rechtsklikmenu voegt die dan meteen onder die regel toe (houd het vast om bij de koptekst ook een nieuwe kolom te beginnen). Kom hier altijd terug met "Koptekstmenu…" in het rechtsklikmenu.
+102	Maak een koptekst
+103	Begin met:
+104	Volle breedte:
+105	Hoe lang {fill}-reeksen zijn
+106	Vulinstellingen:
+107	Kolombreedte
+108	Aantal instellen
+109	Tekens in elke {fill}-reeks
+110	Tekens in elke vulreeks
+111	tekens per reeks
+112	Nummer voor de volgende {n}-koptekst in dit bestand:
+113	auto
+114	Laat leeg om door te tellen vanaf de koptekst erboven. Latere kopteksten tellen hiervandaan door.
+115	Koptekst
+116	Typ de koptekst of begin met een van hierboven. {n} wordt het nummer van de koptekst; {fill:=} herhaalt = tot de breedte van de huidige kolom, {fill:=:10} maakt er 10.
+117	Aan lijst toevoegen →
+118	Je kopteksten
+119	Je wijzigingen behouden en sluiten
+120	Opslaan en sluiten
+121	De gekozen koptekst onder de regel toevoegen (dit wordt de koptekst die "Koptekst toevoegen" toevoegt)
+122	Toevoegen
+123	Kolomeinden toevoegen bij kopteksten
+124	Vink aan welke soorten regels als koptekst tellen. Elke koptekst begint een nieuwe kolom.
+125	Alles selecteren
+126	Een nieuw soort koptekst definiëren
+127	Naam
+128	Naam (optioneel)
+129	Hoe te zoeken
+130	Regel begint met
+131	Regel bevat
+132	Hele regel is
+133	Reguliere expressie
+134	Tekst of patroon
+135	bijv. Aflevering, ***, Dag
+136	Hoofdlettergevoelig
+137	Soort toevoegen
+138	Eerst de bestaande kolomeinden van dit bestand verwijderen
+139	Einden toevoegen
+140	Vervangen tonen (Ctrl+Shift+F)
+141	Vervangen tonen
+142	Vorige overeenkomst (Shift+Enter)
+143	Vorige overeenkomst
+144	Volgende overeenkomst (Enter)
+145	Volgende overeenkomst
+146	Vervangen door
+147	Deze overeenkomst vervangen (Enter)
+148	Elke overeenkomst vervangen (Ctrl+Alt+Enter)
+149	Alles vervangen
+150	Kolom afbreken aan begin van regel
+151	Kolom hier afbreken
+152	Je kopteksten maken, bewerken en kiezen, en het volgende {n}-nummer instellen
+153	Koptekstmenu…
+154	Knippen
+155	Kopiëren
+156	Plakken
+157	Ongedaan maken
+158	Opnieuw
+159	Alles selecteren
+160	one={n} teken|other={n} tekens
+161	one={n} kolom|other={n} kolommen
+162	one={n} kolomeinde|other={n} kolomeinden
+163	one={n} kolomeinde toevoegen|other={n} kolomeinden toevoegen
+164	one={n} kolomeinde verwijderen|other={n} kolomeinden verwijderen
+165	one={n} teken geselecteerd|other={n} tekens geselecteerd
+166	one={n} kolomeinde toegevoegd bij kopteksten (oude einden verwijderd)|other={n} kolomeinden toegevoegd bij kopteksten (oude einden verwijderd)
+167	one={n} kolomeinde toegevoegd bij kopteksten|other={n} kolomeinden toegevoegd bij kopteksten
+168	one={n} gevonden|other={n} gevonden
+169	one={n} kolomeinde wordt toegevoegd en vervangt de bestaande.|other={n} kolomeinden worden toegevoegd en vervangen de bestaande.
+170	one={n} kolomeinde wordt toegevoegd.|other={n} kolomeinden worden toegevoegd.
+171	one=Geen kopteksten geselecteerd; {n} bestaand einde wordt verwijderd.|other=Geen kopteksten geselecteerd; {n} bestaande einden worden verwijderd.
+172	one={n} teken geknipt|other={n} tekens geknipt
+173	one={n} teken gekopieerd|other={n} tekens gekopieerd
+174	one={n} teken geplakt|other={n} tekens geplakt
+175	one={n} bestand van de vorige sessie opnieuw geopend.|other={n} bestanden van de vorige sessie opnieuw geopend.
+176	one={n} overeenkomst vervangen (Ctrl+Z maakt ongedaan)|other={n} overeenkomsten vervangen (Ctrl+Z maakt ongedaan)
+177	Sleep om de grootte van deze kolom te wijzigen
+178	Grootte van kolom {col} wijzigen
+179	Klik: deze kolom terugzetten naar automatische breedte\nVasthouden: elke kolom terugzetten
+180	Kolom {col} terugzetten naar automatische breedte
+181	Tekstterugloop staat aan voor deze kolom (klik om uit te zetten)\nVasthouden: elke kolom volgt weer de instelling Tekstterugloop in de werkbalk
+182	Tekstterugloop staat uit voor deze kolom (klik om aan te zetten)\nVasthouden: elke kolom volgt weer de instelling Tekstterugloop in de werkbalk
+183	Tekstterugloop voor kolom {col} aan/uit
+184	Tekstterugloop teruggezet voor alle kolommen (aan)
+185	Tekstterugloop teruggezet voor alle kolommen (uit)
+186	Klik: dit kolomeinde verwijderen\nVasthouden: elk kolomeinde verwijderen
+187	Het kolomeinde vóór kolom {col} verwijderen
+188	Kolom {col} is verborgen omdat die alleen lege regels heeft
+189	Kolommen {cols} zijn verborgen omdat ze alleen lege regels hebben
+190	Sleep om de grootte van deze kolom te wijzigen.\nRechtsklik voor opties.
+191	Aanwijzer: regel {line}
+192	Cursor: regel {line}, kol {col}
+193	({n} leeg verborgen)
+194	niet-opgeslagen wijzigingen
+195	Lettergrootte
+196	Kolomruimte
+197	Max. kolombreedte
+198	Tekstterugloop kolom
+199	Kolomeinden verplaatsen
+200	Alleen weergavewijzigingen (lettergrootte, lettertype, ruimte, breedtes, tekstterugloop, kolomeinden).\nTekstbewerkingen gebruiken Ctrl+Z / Ctrl+Y.
+201	Weergavewijziging ongedaan maken: {what}
+202	Weergavewijziging ongedaan maken (niets ongedaan te maken)
+203	Weergavewijziging opnieuw uitvoeren: {what}
+204	Weergavewijziging opnieuw uitvoeren (niets opnieuw uit te voeren)
+205	Kolom {col} bewerken
+206	Kolom {col} bewerken
+207	klik erbuiten of druk op Esc om te stoppen · Ctrl+Enter breekt de kolom hier af · Ctrl+Shift+Enter breekt hem af aan het begin van de regel · Alt+Enter voegt een koptekst toe onder deze regel · Ctrl+Alt+Enter: hier afbreken en koptekst toevoegen
+208	Ga naar regel (1–{max})
+209	Ctrl+C kopiëren · Ctrl+X knippen · Delete verwijdert · typ om te vervangen
+210	de knop ↶ in de titelbalk maakt ongedaan
+211	Eerste overeenkomst: {text}
+212	Geen regels van dit soort in dit bestand
+213	Je soorten kopteksten
+214	(hoofdlettergevoelig)
+215	(ongeldig)
+216	Geen nieuwe einden met deze soorten kopteksten.
+217	Kop
+218	Ctrl+Z maakt ongedaan
+219	KOP
+220	Hoofdstuk
+221	Deel
+222	Nog geen kopteksten: voeg er een toe aan de lijst.
+223	Elke {fill}-reeks is {count} tekens lang, ongeacht de kolombreedte. Geschreven als {fill:-:{count}}.
+224	Past zich alleen aan de breedte aan van de kolom waaraan je hem toevoegt, gemeten bij het toevoegen. De grootte verandert later niet.
+225	"Koptekst toevoegen" voegt nu toe: {header}
+226	Kon niet opslaan: {error}
+227	Gedownload in plaats van ter plekke opgeslagen omdat {reason}.
+228	{name} heeft niet-opgeslagen wijzigingen. Wil je ze opslaan voordat je sluit?
+229	Dit bestand heeft niet-opgeslagen wijzigingen. Wil je ze opslaan voordat je sluit?
+230	{name} sluiten
+231	Dit bestand is buiten de app verplaatst, hernoemd of verwijderd.\nGebruik Opslaan als om de hier getoonde tekst te bewaren.
+232	{name} heeft niet-opgeslagen wijzigingen. De andere app opent de laatst opgeslagen versie. Doorgaan?
+233	Zoeken naar {name} op je computer…
+234	Kies een app om {name} mee te openen.
+235	Kon Openen met niet tonen: {error}
+236	{name} opnieuw laden van schijf? Je niet-opgeslagen wijzigingen worden vervangen (Ctrl+Z haalt ze terug).
+237	Kon {name} niet opnieuw laden: {error}
+238	{name} is al up-to-date
+239	{name} opnieuw geladen van schijf
+240	"{name}" kan niet als bestandsnaam worden gebruikt (hij mag niet leeg zijn en geen \ / : * ? " < > | bevatten).
+241	Kon de naam van {name} niet wijzigen: {error}
+242	{old} hernoemd naar {name}
+243	Kon de map niet openen: {error}
+244	dit bestand
+245	Kon {name} niet openen: {error}
+246	Bestanden van de vorige sessie opnieuw openen ({n})
+247	{ok} van {total} bestanden opnieuw geopend; {failed} konden niet worden geopend.
+248	niet gevonden
+249	Verwijderen uit recente bestanden
+250	{name} verwijderen uit recente bestanden
+251	Kon dat bestand niet openen: {error}
+252	Kon {name} niet lezen.
+253	Lettergrootte {size}px
+254	Stapgrootte lettergrootte: {size}px
+255	Max. kolombreedte: {px} px ({pct}%)\nDe grootste breedte die een kolom kan krijgen. Kolommen die je hebt aangepast, houden hun eigen breedte.\nSleep om te wijzigen.
+256	Lettergrootte: {px} px\nSleep om te wijzigen. Ctrl+wiel of knijpen op het touchpad werkt ook; rechtsklik op A− / A+ om de stapgrootte te kiezen.
+257	Ruimte tussen kolommen: {px} px\nSleep om te wijzigen.
+258	Taal
+259	Automatisch (taal van de computer)
+260	Kon het bestand niet openen: {error}
+261	{i} van {total}
+262	Geen resultaten
+263	1 overeenkomst vervangen
+264	Breedtestatus: door jou aangepast
+265	Breedtestatus: gedeelde automatische breedte
+266	Breedtestatus: zelfde breedte als de kolom waaruit hij doorloopt
+267	Eindestatus: een kolomeinde begint de volgende kolom
+268	Eindestatus: geen einde
+269	tekstterugloop aan
+270	tekstterugloop uit
+271	Tekstterugloop aan
+272	Tekstterugloop uit
+273	Geen weergavewijziging om ongedaan te maken
+274	Geen weergavewijziging om opnieuw uit te voeren
+275	Niets om ongedaan te maken
+276	Niets om opnieuw uit te voeren
+277	Koptekst toegevoegd en daar een nieuwe kolom begonnen
+278	Koptekst toegevoegd
+279	Opgeslagen
+280	{name} opgeslagen
+281	{name} gedownload
+282	Weergave-instellingen teruggezet naar de standaard voor {name} en kolomeinden verwijderd
+283	Weergave-instellingen teruggezet naar de standaard voor {name}
+284	Schone weergave: aan
+285	Alle kolommen teruggezet naar automatische breedte
+286	Ga
+287	Deze kolom is leeg: typ er iets in voordat je een nieuwe kolom begint.
+288	Dit is het allereerste begin van de tekst: een nieuwe kolom kan daar niet vóór beginnen.
+289	Deze regel begint al zijn kolom: er staat niets boven in de kolom om af te breken.
+290	Boven dit punt in de kolom is alleen lege ruimte: een einde hier zou een lege kolom achterlaten.
+291	Een kolomeinde kan niet helemaal aan het begin of einde van de tekst staan.
+292	Kolomeinde toevoegen
+293	Regels onderstreept met === of ---
+294	Regels die beginnen met Hoofdstuk, Deel, Sectie, Boek, Akte, Scène, Proloog en soortgelijke woorden
+295	Genummerde koppen, zoals "1. Inleiding" of "IV. Het einde"
+296	Korte regels in HOOFDLETTERS
+297	Korte titelachtige regels die los tussen lege regels staan
+298	Lege regels (een kolom begint bij de eerste tekst na elke lege regel)
+299	Geen kopteksten gevonden om af te breken.
+300	Open eerst een bestand en doorzoek het dan op kopteksten.
+301	Begint met
+302	Bevat
+303	Niets selecteren
+304	Soort opslaan
+305	Typ de tekst of het patroon dat een koptekstregel heeft.
+306	Die reguliere expressie is niet geldig.
+307	bijv. ^Dag \d+$
+308	Alle kolomeinden verwijderen
+309	Alle kolomeinden verwijderd
+310	Begin je koptekst hiermee. De lijnen worden afgestemd op de huidige breedte van de kolom waaraan je hem toevoegt, en houden daarna die lengte.
+311	Begin je koptekst hiermee
+312	Koptekst toevoegen
+313	Typ eerst de koptekst (of begin met een van de soorten hierboven).
+314	Wijzigingen opslaan
+315	Koptekstmenu
+316	Maak eerst een koptekst en kies hem dan.
+317	Rechtsklik op een tekstregel om te kiezen waar de nieuwe kolom begint
+318	Rechtsklik op een tekstregel om te kiezen waar de koptekst komt
+319	Klik: de toe te voegen koptekst kiezen of maken (je hebt nog geen standaardkoptekst)
+320	Klik: je gekozen koptekst onder deze regel toevoegen\nVasthouden: een nieuwe kolom beginnen en daar de koptekst toevoegen\nWijzig de koptekst met Koptekstmenu… hieronder\nTijdens het typen: Alt+Enter voegt hem toe onder de regel van de cursor, Ctrl+Alt+Enter begint daar ook een nieuwe kolom
+321	Het klembord is hier niet beschikbaar; gebruik in plaats daarvan Ctrl+C.
+322	De browser stond het lezen van het klembord niet toe. Klik in de tekst en druk in plaats daarvan op Ctrl+V.
+323	Het klembord bevat geen tekst om te plakken.
+332	Tekstbestand
+334	Dit bestand is buiten de app gewijzigd sinds je het opende, opnieuw laadde of opsloeg.\nKlik op dit pictogram om de nieuwe versie te laden (je niet-opgeslagen wijzigingen worden vervangen).
+335	Dit bestand is buiten de app gewijzigd sinds je het opende, opnieuw laadde of opsloeg.\nKlik op dit pictogram om de nieuwe versie te laden.
+336	Niet-opgeslagen wijzigingen
+337	Een ander programma kiezen om dit bestand te openen (Windows "Openen met")
+338	Sla dit bestand eerst op: het staat nog niet op je computer
+339	Dit bestand tonen in Verkenner
+340	De app weet niet in welke map dit bestand staat
+341	De naam van dit bestand op schijf wijzigen
+342	De naam wijzigen waaronder dit nieuwe bestand wordt opgeslagen
+343	Het bestand opnieuw van schijf lezen (neemt wijzigingen uit andere programma's over)
+344	Ga eerst naar dit tabblad
+346	Dit bestand staat nog niet op je computer, dus er is niets om opnieuw te laden.
+347	Nieuwe bestandsnaam
+350	Weergave-instellingen terugzetten
+351	ingesleept
+355	Geen recente bestanden
+356	Recente bestanden wissen
+357	Recente bestanden gewist.
+358	Kon dat bestand niet openen.
+359	Tekstbestanden
+360	Kon dat bestand niet lezen.
+362	Aan
+363	Stapgrootte lettergrootte voor A− / A+
+364	1 (standaard)
+365	Scrolsprongpositie (vanaf de linkerrand)
+366	Waar de weergave de lijn van een kolom zet wanneer hij voor je scrolt: wanneer typen of een einde via het toetsenbord een nieuwe kolom begint, wanneer ongedaan maken of opnieuw uitvoeren de cursor buiten beeld zet, en wanneer een nieuw bestand opent.\n0% = de linkerrand, 50% = het midden van het scherm. App-brede instelling.
+367	Doorzichtigheid van bedieningsbalk en schuifbalk
+368	Je kopteksten maken, bewerken en kiezen
+372	Vervangen verbergen
+373	Open eerst een bestand.
+374	Openen met
+375	Hoofdstuk {n}
+376	Deel {n}

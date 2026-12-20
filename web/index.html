@@ -8,6 +8,38 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png" type="image/png">
 <title>Column TXT Viewer &amp; Editor</title>
+<script>
+  // Interface language: the one picked in App-Wide Settings, else the computer's language (English if the
+  // app has no translation for it). Its words are loaded before the page so nothing flashes in English.
+  (function () {
+    var have = window.CTX_LANGS = ['ar','bg','bn','ca','cs','da','de','el','es','et','fa','fi','fil','fr','he','hi','hr','hu','id','it','ja','ko','lt','lv','ms','nb','nl','pl','pt-BR','pt-PT','ro','ru','sk','sl','sr','sv','sw','th','tr','uk','ur','vi','zh-Hans','zh-Hant'];
+    window.CTX_I18N = {};
+    function match(l) {
+      l = String(l || '').toLowerCase().replace('_', '-');
+      if (!l) return null;
+      if (l === 'en' || l.indexOf('en-') === 0) return 'en';
+      if (/^zh-(tw|hk|mo|hant)/.test(l)) return 'zh-Hant';
+      if (l.indexOf('zh') === 0) return 'zh-Hans';
+      if (l === 'pt-pt' || l === 'pt-ao' || l === 'pt-mz') return 'pt-PT';
+      if (l.indexOf('pt') === 0) return 'pt-BR';
+      if (/^(no|nn|nb)\b/.test(l)) return 'nb';
+      if (/^(tl|fil)\b/.test(l)) return 'fil';
+      var base = l.split('-')[0];
+      for (var i = 0; i < have.length; i++) if (have[i].toLowerCase() === base) return have[i];
+      return null;
+    }
+    window.CTX_MATCH_LANG = match;
+    var pick = null;
+    try { pick = localStorage.getItem('column-txt-lang'); } catch (e) {}
+    var lang = pick && pick !== 'auto' && (pick === 'en' || have.indexOf(pick) >= 0) ? pick : null;
+    if (!lang) {
+      var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+      for (var j = 0; j < list.length && !lang; j++) lang = match(list[j]);
+    }
+    window.CTX_LANG = lang || 'en';
+    if (window.CTX_LANG !== 'en') document.write('<script src="lang/' + window.CTX_LANG + '.js"><\/script>');
+  })();
+</script>
 <style>
   :root {
     color-scheme: dark;
@@ -229,6 +261,11 @@
   .tab-menu .recent-folder { color: var(--muted); overflow: hidden; text-overflow: ellipsis; min-width: 0; font-size: 11.5px; direction: rtl; text-align: left; }
   .tab-menu button:hover .recent-folder { color: #101318b0; }
   .tab-menu .recent-missing .recent-name { text-decoration: line-through; }
+  .tab-menu .recent-x { margin-left: auto; flex: 0 0 auto; width: 22px; height: 22px; margin-right: -4px; display: grid; place-items: center; border-radius: 4px; font-size: 12px; color: var(--muted); }
+  .tab-menu .recent-folder + .recent-x { margin-left: 8px; }
+  .tab-menu .recent-folder { margin-right: auto; }
+  .tab-menu button:hover .recent-x { color: #101318b0; }
+  .tab-menu button .recent-x:hover { background: #10131830; color: #101318; }
   .tab-menu hr { border: 0; border-top: 1px solid #3a3f48; margin: 4px 2px; }
   #context-menu {
     position: fixed; z-index: 50; min-width: 230px; padding: 4px; background: var(--panel);
@@ -245,7 +282,7 @@
   #context-menu .ih-type { font-family: var(--font-family); white-space: pre; max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .ih-list .hd-row input[type="radio"] { accent-color: var(--accent); align-self: center; margin: 0; }
   .ih-list .ih-preview { margin-left: auto; font-family: var(--font-family); font-size: 12px; color: var(--muted); white-space: pre; background: #1b1e23; border: 1px solid #343840; border-radius: 4px; padding: 2px 6px; max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
-  .ih-list:empty::before { content: 'No headers yet: add one to the list.'; color: var(--muted); padding: 6px 8px; display: block; }
+  .ih-list:empty::before { content: attr(data-empty); color: var(--muted); padding: 6px 8px; display: block; }
   .ih-list .ih-text { font-family: var(--font-family); white-space: pre; overflow: hidden; text-overflow: ellipsis; }
   .ih-list .hd-edit { margin-left: auto; }
   .ih-cancel { background: #b3363f; border-color: #b3363f; color: #fff; }
@@ -333,6 +370,11 @@
   #popover .pop-about:hover { color: var(--text); background: #ffffff14; }
   #popover .pop-about svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   #popover .pop-wide-btn { display: block; width: 100%; margin-top: 14px; }
+  #popover .pop-lang { width: 100%; background: #1b1e23; color: var(--text); border: 1px solid #4a505b; border-radius: 6px; padding: 4px 6px; font: inherit; }
+  /* Right-to-left languages: menus, dialogs and popovers read right to left; the text columns keep the file's own layout. */
+  .rtl-ui :is(.hd-box, .tab-menu, #context-menu, #line-menu, #popover, #find-bar, footer) { direction: rtl; }
+  .rtl-ui :is(.hd-box, .tab-menu, #context-menu, #line-menu, #popover) :is(input[type="number"], input[type="text"], textarea, kbd, .ih-text, .ih-add-name, .ih-type) { direction: ltr; }
+  .rtl-ui :is(.hd-box, #popover, #find-bar) :is(textarea, input[type="text"]) { unicode-bidi: plaintext; }
   #save.dirty { border-color: var(--accent); }
   .icon-btn { padding: 6px 8px; display: inline-grid; place-items: center; line-height: 0; }
   .icon-btn svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
@@ -512,7 +554,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     <p>Drag the right edge of any column to resize it. Right-click a column edge to restore automatic width or remove a column break. A thick edge marks a column you resized; a dashed edge marks a column break. Toggle word wrap in the toolbar. Pinch the touchpad or hold Ctrl and scroll to change the font size. Use the horizontal scrollbar, Shift + mouse wheel, or the left and right arrow keys to move between columns.</p>
   </div>
   <div id="reader" tabindex="0" aria-label="Scrollable text columns" hidden><div id="columns"></div></div>
-  <footer title="Column TXT Viewer &amp; Editor, version 2026.12.18-181">
+  <footer title="Column TXT Viewer &amp; Editor, version 2026.12.18-184">
     <span id="status">Ready</span>
     <span id="position" aria-live="polite"></span>
   </footer>
@@ -610,7 +652,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     </div>
     </div><div class="ih-right">
     <div class="hd-sub ih-sub">Your headers</div>
-    <div class="hd-list ih-list" role="radiogroup" aria-label="Your headers"></div>
+    <div class="hd-list ih-list" role="radiogroup" aria-label="Your headers" data-empty="No headers yet: add one to the list."></div>
     </div></div>
     <div class="hd-foot ih-foot"><span class="hd-summary"></span><div class="ih-foot-left"><button type="button" data-ih="done" title="Keep your changes and close">Save &amp; Close</button></div><div class="ih-addrow ih-foot-right"><button type="button" class="hd-apply" data-ih="insert" title="Add the picked header below the line (it becomes the header that &quot;Add header&quot; adds)">Add</button></div></div>
   </div>
@@ -672,6 +714,95 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
 </div>
 <script>
 (() => {
+  // ---- Interface languages ----
+  // English text is the key: _t('Save') looks it up in the loaded language (lang/xx.js), {name} parts are filled in.
+  // _tn(one, other, n) picks the plural form the language needs (its entry is {one, few, many, other...}).
+  // Fixed texts in the page, and texts the code sets as plain English, are translated as they appear
+  // (a watcher swaps any text or tooltip that exactly matches an entry); file text is never touched.
+  const LANG_NAMES = {
+    en: 'English', ar: 'العربية', bg: 'Български', bn: 'বাংলা', ca: 'Català', cs: 'Čeština', da: 'Dansk', de: 'Deutsch',
+    el: 'Ελληνικά', es: 'Español', et: 'Eesti', fa: 'فارسی', fi: 'Suomi', fil: 'Filipino', fr: 'Français', he: 'עברית',
+    hi: 'हिन्दी', hr: 'Hrvatski', hu: 'Magyar', id: 'Bahasa Indonesia', it: 'Italiano', ja: '日本語', ko: '한국어',
+    lt: 'Lietuvių', lv: 'Latviešu', ms: 'Bahasa Melayu', nb: 'Norsk bokmål', nl: 'Nederlands', pl: 'Polski',
+    'pt-BR': 'Português (Brasil)', 'pt-PT': 'Português (Portugal)', ro: 'Română', ru: 'Русский', sk: 'Slovenčina',
+    sl: 'Slovenščina', sr: 'Српски', sv: 'Svenska', sw: 'Kiswahili', th: 'ไทย', tr: 'Türkçe', uk: 'Українська',
+    ur: 'اردو', vi: 'Tiếng Việt', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文',
+  };
+  const RTL_LANGS = new Set(['ar', 'fa', 'he', 'ur']);
+  let uiLang = 'en', uiDict = null, uiPlural = new Intl.PluralRules('en');
+  function useLang(code) {
+    uiLang = code; uiDict = code === 'en' ? null : ((window.CTX_I18N[code] || {}).s || null);
+    if (!uiDict) uiLang = 'en';
+    try { uiPlural = new Intl.PluralRules(uiLang); } catch (_) { uiPlural = new Intl.PluralRules('en'); }
+    document.documentElement.lang = uiLang;
+    document.documentElement.classList.toggle('rtl-ui', RTL_LANGS.has(uiLang));
+  }
+  useLang(window.CTX_LANG || 'en');
+  const fillIn = (s, v) => v ? s.replace(/\{([a-z]\w*)\}/g, (m, k) => (k in v ? v[k] : m)) : s;
+  function _t(s, v) { const x = uiDict && uiDict[s]; return fillIn(typeof x === 'string' && x ? x : s, v); }
+  function _tn(one, other, n, v) {
+    v = { n: Number(n).toLocaleString(uiLang), ...v };
+    const x = uiDict && uiDict[other];
+    if (x && typeof x === 'object') return fillIn(x[uiPlural.select(n)] || x.other || other, v);
+    return fillIn(n === 1 ? one : other, v);
+  }
+  const numFmt = n => Number(n).toLocaleString(uiLang);
+  // The watcher: swaps exact English texts and tooltips for the language's, remembering the English so a
+  // later language change (or English) can redo it.
+  const I18N_SKIP = '#columns, .tab-name, .recent-name, .recent-folder, .ih-text, .ih-add-name, .ih-type, .hd-name, .hd-detail, .ab-version, [data-no-i18n], script, style';
+  const I18N_ATTRS = ['title', 'aria-label', 'placeholder', 'alt'];
+  const i18nText = new WeakMap(), i18nAttr = new WeakMap();
+  let i18nUsed = false;
+  function i18nNode(node) {
+    const el = node.parentElement;
+    if (!el || el.closest(I18N_SKIP)) return;
+    const cur = node.nodeValue, rec = i18nText.get(node);
+    const src = rec && rec.out === cur ? rec.src : cur;
+    const m = /^(\s*)([\s\S]*?)(\s*)$/.exec(src);
+    if (!m[2] || !/\p{L}/u.test(m[2])) return;
+    const key = m[2].replace(/\s+/g, ' ');
+    const tr = _t(key);
+    const out = tr === key ? src : m[1] + tr + m[3];
+    i18nText.set(node, { src, out });
+    if (out !== cur) node.nodeValue = out;
+  }
+  function i18nAttrs(el) {
+    if (!el.hasAttribute('title') && !el.hasAttribute('aria-label') && !el.hasAttribute('placeholder') && !el.hasAttribute('alt')) return;
+    if (el.closest(I18N_SKIP)) return;
+    let rec = i18nAttr.get(el);
+    if (!rec) i18nAttr.set(el, rec = {});
+    for (const a of I18N_ATTRS) {
+      const cur = el.getAttribute(a);
+      if (cur == null || !cur) continue;
+      const r = rec[a], src = r && r.out === cur ? r.src : cur;
+      const key = src.trim(), tr = _t(key), out = tr === key ? src : tr;
+      rec[a] = { src, out };
+      if (out !== cur) el.setAttribute(a, out);
+    }
+  }
+  function i18nTree(root) {
+    if (!root) return;
+    if (root.nodeType === 3) { i18nNode(root); return; }
+    if (root.nodeType !== 1 || root.closest(I18N_SKIP)) return;
+    i18nAttrs(root);
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1 && n.matches(I18N_SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT,
+    });
+    for (let n = w.nextNode(); n; n = w.nextNode()) { if (n.nodeType === 3) i18nNode(n); else i18nAttrs(n); }
+  }
+  const i18nWatch = new MutationObserver(list => {
+    if (!uiDict && !i18nUsed) return;
+    for (const m of list) {
+      const tg = m.target;
+      if (m.type === 'characterData') { i18nNode(tg); continue; }
+      if (m.type === 'attributes') { i18nAttrs(tg); continue; }
+      for (const n of m.addedNodes) i18nTree(n);
+    }
+  });
+  function i18nStart() {
+    if (uiDict) { i18nUsed = true; i18nTree(document.body); }
+    i18nWatch.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: I18N_ATTRS });
+  }
   const fileInput = document.getElementById('file');
   const reader = document.getElementById('reader');
   const columnsEl = document.getElementById('columns');
@@ -861,16 +992,16 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       clip.appendChild(text);
       const handle = document.createElement('div');
       handle.className = 'resize-handle';
-      handle.title = 'Drag to resize this column';
+      handle.title = _t('Drag to resize this column');
       handle.setAttribute('role', 'separator');
       handle.setAttribute('aria-orientation', 'vertical');
-      handle.setAttribute('aria-label', `Resize column ${columnIndex + 1}`);
+      handle.setAttribute('aria-label', _t('Resize column {col}', { col: columnIndex + 1 }));
       const resetButton = document.createElement('button');
       resetButton.className = 'column-tool reset-width-button';
       resetButton.type = 'button';
       resetButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M8.3 12h7.4M10.3 10l-2 2 2 2M13.7 10l2 2-2 2" stroke-width="1.7"/></svg>';
-      resetButton.title = 'Click: reset this column to automatic width\nHold: reset every column';
-      resetButton.setAttribute('aria-label', `Reset column ${columnIndex + 1} to automatic width`);
+      resetButton.title = _t('Click: reset this column to automatic width\nHold: reset every column');
+      resetButton.setAttribute('aria-label', _t('Reset column {col} to automatic width', { col: columnIndex + 1 }));
       addHold(resetButton, () => {
         columnWidths = [];
         rebuild();
@@ -917,14 +1048,14 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       wrapButton.className = 'column-tool wrap-column-button' + (colWrap ? ' active' : '');
       wrapButton.type = 'button';
       wrapButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v6.5a4 4 0 0 1-4 4H6"/><path d="m9.5 12-3.5 3.5 3.5 3.5"/></svg>';
-      wrapButton.title = `Word wrap is ${colWrap ? 'on' : 'off'} for this column (click to turn ${colWrap ? 'off' : 'on'})\nHold: every column follows the toolbar Word wrap setting again`;
-      wrapButton.setAttribute('aria-label', `Toggle word wrap for column ${columnIndex + 1}`);
+      wrapButton.title = colWrap ? _t('Word wrap is on for this column (click to turn off)\nHold: every column follows the toolbar Word wrap setting again') : _t('Word wrap is off for this column (click to turn on)\nHold: every column follows the toolbar Word wrap setting again');
+      wrapButton.setAttribute('aria-label', _t('Toggle word wrap for column {col}', { col: columnIndex + 1 }));
       wrapButton.setAttribute('aria-pressed', String(colWrap));
       addHold(wrapButton, () => {
         columnWrap = [];
         rebuild();
         savePreferences();
-        updateStatus(`Word wrap reset for all columns (${wordWrap ? 'on' : 'off'})`);
+        updateStatus(wordWrap ? _t('Word wrap reset for all columns (on)') : _t('Word wrap reset for all columns (off)'));
       });
       wrapButton.addEventListener('click', event => {
         event.stopPropagation();
@@ -940,7 +1071,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         wrap: () => { columnWrap[thisColumnIndex] = !colWrap === wordWrap ? null : !colWrap; rebuild(); savePreferences(); },
         reset: hasWidthOverride ? () => { columnWidths[thisColumnIndex] = null; rebuild(); savePreferences(); } : null,
         removeBreak: null,
-        wrapAll: () => { columnWrap = []; rebuild(); savePreferences(); updateStatus(`Word wrap reset for all columns (${wordWrap ? 'on' : 'off'})`); },
+        wrapAll: () => { columnWrap = []; rebuild(); savePreferences(); updateStatus(wordWrap ? _t('Word wrap reset for all columns (on)') : _t('Word wrap reset for all columns (off)')); },
         resetAll: () => { columnWidths = []; rebuild(); savePreferences(); updateStatus('All columns reset to automatic width'); },
       };
       handle.addEventListener('contextmenu', event => {
@@ -965,8 +1096,8 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         removeButton.className = 'column-tool remove-break-button';
         removeButton.type = 'button';
         removeButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7.6v8.8" stroke-width="2" stroke-dasharray="1.4 2.2"/></svg>';
-        removeButton.title = 'Click: remove this column break\nHold: remove every column break';
-        removeButton.setAttribute('aria-label', `Remove the column break before column ${thisColumnIndex + 1}`);
+        removeButton.title = _t('Click: remove this column break\nHold: remove every column break');
+        removeButton.setAttribute('aria-label', _t('Remove the column break before column {col}', { col: thisColumnIndex + 1 }));
         addHold(removeButton, removeAllBreaks, () => removeBreakBefore(thisColumnIndex));
         removeButton.addEventListener('click', event => { event.stopPropagation(); holdFired(); });
         // Always shown on the nearest visible column line before the break (which turns dotted), with that
@@ -1006,7 +1137,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         tag.className = 'hidden-columns' + (before ? '' : ' at-start');
         tag.style.top = `${numberTop}px`;
         tag.textContent = '[' + (run.length === 1 ? run[0] : run.length === 2 ? run.join(', ') : `${run[0]}–${run[run.length - 1]}`) + ']';
-        tag.title = (run.length === 1 ? `Column ${run[0]} is` : `Columns ${tag.textContent.slice(1, -1)} are`) + ' hidden because it only has blank lines';
+        tag.title = run.length === 1 ? _t('Column {col} is hidden because it only has blank lines', { col: run[0] }) : _t('Columns {cols} are hidden because they only have blank lines', { cols: tag.textContent.slice(1, -1) });
         tag.setAttribute('aria-hidden', 'true');
         host.appendChild(tag);
       }
@@ -1025,9 +1156,9 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       const h = c.querySelector(':scope > .resize-handle');
       if (!h) continue;
       const custom = c.classList.contains('custom-width'), brk = c.classList.contains('break-after');
-      const width = custom ? 'Width status: Resized by you' : c.dataset.autoWidth ? 'Width status: Shared automatic width' : 'Width status: Same width as the column it wraps on from';
-      const kind = brk ? 'Break status: A column break starts the next column' : 'Break status: No break';
-      h.title = `Drag to resize this column.\nRight-click for options.\n${width}\n${kind}`;
+      const width = _t(custom ? 'Width status: Resized by you' : c.dataset.autoWidth ? 'Width status: Shared automatic width' : 'Width status: Same width as the column it wraps on from');
+      const kind = _t(brk ? 'Break status: A column break starts the next column' : 'Break status: No break');
+      h.title = _t('Drag to resize this column.\nRight-click for options.') + `\n${width}\n${kind}`;
     }
     columnWidths.length = columnIndex;
     columnWrap.length = columnIndex;
@@ -1128,8 +1259,8 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   let hoverLine = null, cursorPos = null;
   function renderPosition() {
     const parts = [];
-    if (hoverLine !== null) parts.push(`Hover: line ${hoverLine.toLocaleString()}`);
-    if (cursorPos !== null) parts.push(`Cursor: line ${cursorPos.line.toLocaleString()}, col ${cursorPos.col.toLocaleString()}`);
+    if (hoverLine !== null) parts.push(_t('Hover: line {line}', { line: numFmt(hoverLine) }));
+    if (cursorPos !== null) parts.push(_t('Cursor: line {line}, col {col}', { line: numFmt(cursorPos.line), col: numFmt(cursorPos.col) }));
     positionEl.textContent = parts.join(' · ');
   }
   function updateCursorPos() {
@@ -1204,10 +1335,10 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     if (message) { status.textContent = message; return; }
     const nBreaks = normalizeBreaks(breaks).length;
     const hidden = columnsEl.querySelectorAll('.column.collapsed').length;
-    status.textContent = `${sourceText.length.toLocaleString()} characters · ${columnsEl.children.length.toLocaleString()} columns` +
-      (hidden ? ` (${hidden} empty hidden)` : '') +
-      (nBreaks ? ` · ${nBreaks} column break${nBreaks === 1 ? '' : 's'}` : '') +
-      ` · ${wordWrap ? 'word wrap on' : 'word wrap off'}` + (dirty ? ' · unsaved changes' : '');
+    status.textContent = _tn('{n} character', '{n} characters', sourceText.length) + ' · ' + _tn('{n} column', '{n} columns', columnsEl.children.length) +
+      (hidden ? ' ' + _t('({n} empty hidden)', { n: numFmt(hidden) }) : '') +
+      (nBreaks ? ' · ' + _tn('{n} column break', '{n} column breaks', nBreaks) : '') +
+      ' · ' + _t(wordWrap ? 'word wrap on' : 'word wrap off') + (dirty ? ' · ' + _t('unsaved changes') : '');
   }
 
   function scheduleRebuild() {
@@ -1230,16 +1361,16 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   function describeViewChange(a, b) {
     const parts = [];
     const fam = v => { const o = [...fontFamilyControl.options].find(x => x.value === v); return o ? o.textContent : v; };
-    if (String(a.s.font) !== String(b.s.font)) parts.push(`Font size ${a.s.font} → ${b.s.font}`);
-    if (a.s.fontFamily !== b.s.fontFamily) parts.push(`Typeface ${fam(a.s.fontFamily)} → ${fam(b.s.fontFamily)}`);
-    if (String(a.s.gap) !== String(b.s.gap)) parts.push(`Column gap ${a.s.gap} → ${b.s.gap}`);
-    if (String(a.s.width) !== String(b.s.width)) parts.push(`Max column width ${a.s.width} → ${b.s.width}`);
-    if (!!a.s.wordWrap !== !!b.s.wordWrap) parts.push(`Word wrap ${b.s.wordWrap ? 'on' : 'off'}`);
-    if (!sameList(trimList(a.cw), trimList(b.cw))) parts.push('Column width');
-    if (!sameList(trimList(a.cr), trimList(b.cr))) parts.push('Column word wrap');
+    if (String(a.s.font) !== String(b.s.font)) parts.push(_t('Font size') + ` ${a.s.font} → ${b.s.font}`);
+    if (a.s.fontFamily !== b.s.fontFamily) parts.push(_t('Typeface') + ` ${fam(a.s.fontFamily)} → ${fam(b.s.fontFamily)}`);
+    if (String(a.s.gap) !== String(b.s.gap)) parts.push(_t('Column gap') + ` ${a.s.gap} → ${b.s.gap}`);
+    if (String(a.s.width) !== String(b.s.width)) parts.push(_t('Max column width') + ` ${a.s.width} → ${b.s.width}`);
+    if (!!a.s.wordWrap !== !!b.s.wordWrap) parts.push(_t(b.s.wordWrap ? 'Word wrap on' : 'Word wrap off'));
+    if (!sameList(trimList(a.cw), trimList(b.cw))) parts.push(_t('Column width'));
+    if (!sameList(trimList(a.cr), trimList(b.cr))) parts.push(_t('Column word wrap'));
     if (!sameList(a.b, b.b)) {
       const d = b.b.length - a.b.length;
-      parts.push(d > 0 ? `Add ${d} column break${d === 1 ? '' : 's'}` : d < 0 ? `Remove ${-d} column break${d === -1 ? '' : 's'}` : 'Move column breaks');
+      parts.push(d > 0 ? _tn('Add {n} column break', 'Add {n} column breaks', d) : d < 0 ? _tn('Remove {n} column break', 'Remove {n} column breaks', -d) : _t('Move column breaks'));
     }
     return parts.join(', ');
   }
@@ -1277,7 +1408,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     commitView();
     // Committing a pending change starts a new redo list: look the lists up again after it.
     from = verb === 'Undo' ? viewUndo : viewRedo; to = verb === 'Undo' ? viewRedo : viewUndo;
-    if (!from.length) { updateStatus(`No view change to ${verb.toLowerCase()}`); return; }
+    if (!from.length) { updateStatus(_t(verb === 'Undo' ? 'No view change to undo' : 'No view change to redo')); return; }
     const step = from.pop();
     to.push({ state: viewState(), label: step.label });
     restoringView = true;
@@ -1301,18 +1432,18 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       const el = k >= 0 && columnsEl.querySelector(`.column[data-index="${k}"]:not(.collapsed)`);
       if (el) { startEdit(el, caretAt); if (editing) { const r = caretAt - editing.start; editing.textarea.setSelectionRange(r, r); revealCaret(); } }
     }
-    updateStatus(`${verb} view change: ${step.label}`);
+    updateStatus(_t(verb === 'Undo' ? 'Undo view change: {what}' : 'Redo view change: {what}', { what: _t(step.label) }));
   }
   function updateViewButtons() {
-    const note = '\nView changes only (font, typeface, gap, widths, word wrap, column breaks).\nText edits use Ctrl+Z / Ctrl+Y.';
+    const note = '\n' + _t('View changes only (font, typeface, gap, widths, word wrap, column breaks).\nText edits use Ctrl+Z / Ctrl+Y.');
     const keyU = ' (Ctrl+Shift+Z)', keyR = ' (Ctrl+Shift+Y)';
     const u = viewUndo[viewUndo.length - 1], r = viewRedo[viewRedo.length - 1];
     viewUndoButton.classList.toggle('off', !u);
     viewRedoButton.classList.toggle('off', !r);
     viewUndoButton.setAttribute('aria-disabled', String(!u));
     viewRedoButton.setAttribute('aria-disabled', String(!r));
-    viewUndoButton.title = (u ? `Undo view change: ${u.label}` : 'Undo view change (nothing to undo)') + keyU + note;
-    viewRedoButton.title = (r ? `Redo view change: ${r.label}` : 'Redo view change (nothing to redo)') + keyR + note;
+    viewUndoButton.title = (u ? _t('Undo view change: {what}', { what: _t(u.label) }) : _t('Undo view change (nothing to undo)')) + keyU + note;
+    viewRedoButton.title = (r ? _t('Redo view change: {what}', { what: _t(r.label) }) : _t('Redo view change (nothing to redo)')) + keyR + note;
   }
   viewUndoButton.addEventListener('click', () => restoreView(viewUndo, viewRedo, 'Undo'));
   viewRedoButton.addEventListener('click', () => restoreView(viewRedo, viewUndo, 'Redo'));
@@ -1344,7 +1475,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   }
   function restore(from, to, label) {
     if (editing) applyEdit();
-    if (!from.length) { updateStatus(`Nothing to ${label.toLowerCase()}`); return; }
+    if (!from.length) { updateStatus(_t(label === 'Undo' ? 'Nothing to undo' : 'Nothing to redo')); return; }
     const step = from.pop();
     to.push(snapshot(step.cursor));
     const oldText = sourceText, oldCount = breaks.length;
@@ -1370,7 +1501,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     }
     saveFileState();
     updateStatus();
-    status.textContent = `${label} · ` + status.textContent;
+    status.textContent = _t(label) + ' · ' + status.textContent;
   }
   const undo = () => restore(undoStack, redoStack, 'Undo');
   const redo = () => restore(redoStack, undoStack, 'Redo');
@@ -1387,7 +1518,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     dirty = value;
     if (activeDoc) { activeDoc.dirty = dirty; activeDoc.name = sourceName; renderTabs(); }
     saveButton.classList.toggle('dirty', dirty);
-    filename.textContent = (dirty ? '● ' : '') + (sourceName || 'No file loaded');
+    filename.textContent = (dirty ? '● ' : '') + (sourceName || _t('No file loaded'));
     document.title = (dirty ? '● ' : '') + (sourceName ? sourceName + ' – ' : '') + 'Column TXT Viewer & Editor';
   }
 
@@ -1524,7 +1655,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     ta.wrap = L.colWrap ? 'soft' : 'off';
     // Wrap the editor at exactly the width the columns are laid out with, so lines break in the same places.
     if (L.colWrap) ta.style.width = `${L.wrapLimit}px`;
-    ta.setAttribute('aria-label', `Edit column ${index + 1}`);
+    ta.setAttribute('aria-label', _t('Edit column {col}', { col: index + 1 }));
     const clip = colEl.querySelector('.column-clip');
     clip.replaceChildren(ta);
     colEl.classList.add('editing');
@@ -1573,8 +1704,8 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       if (e.inputType === 'historyUndo' || e.inputType === 'historyRedo') requestAnimationFrame(revealCaret);
       // Typed past the bottom of the column: let the text flow on into the next column and keep typing there.
       if (!e.isComposing && ta.scrollHeight > ta.clientHeight + 2 && editing && editing.textarea === ta) { flowEditor(); return; }
-      growEditingColumn(colEl, ta); if (editing) editing.touched = true; if (!dirty) setDirty(true); updateStatus('Editing column ' + (index + 1) + ' · click outside or press Esc to finish · Ctrl+Enter breaks the column here · Ctrl+Shift+Enter breaks it at the beginning of the line · Alt+Enter adds a header below this line · Ctrl+Alt+Enter: break here and add header'); });
-    updateStatus('Editing column ' + (index + 1) + ' · click outside or press Esc to finish · Ctrl+Enter breaks the column here · Ctrl+Shift+Enter breaks it at the beginning of the line · Alt+Enter adds a header below this line · Ctrl+Alt+Enter: break here and add header');
+      growEditingColumn(colEl, ta); if (editing) editing.touched = true; if (!dirty) setDirty(true); updateStatus(_t('Editing column {col}', { col: index + 1 }) + ' · ' + _t('click outside or press Esc to finish · Ctrl+Enter breaks the column here · Ctrl+Shift+Enter breaks it at the beginning of the line · Alt+Enter adds a header below this line · Ctrl+Alt+Enter: break here and add header')); });
+    updateStatus(_t('Editing column {col}', { col: index + 1 }) + ' · ' + _t('click outside or press Esc to finish · Ctrl+Enter breaks the column here · Ctrl+Shift+Enter breaks it at the beginning of the line · Alt+Enter adds a header below this line · Ctrl+Alt+Enter: break here and add header'));
   }
 
   // ---------- Common text-editor shortcuts inside the column editor ----------
@@ -1688,7 +1819,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     showPopover(innerWidth, 0, el => {
       el.classList.add('at-find');
       const title = document.createElement('div');
-      title.className = 'pop-title'; title.textContent = `Go to line (1–${total.toLocaleString()})`;
+      title.className = 'pop-title'; title.textContent = _t('Go to line (1–{max})', { max: numFmt(total) });
       const row = document.createElement('div'); row.className = 'pop-row';
       const input = document.createElement('input');
       input.type = 'number'; input.min = '1'; input.max = String(total); input.value = String(cur); input.className = 'goto-input';
@@ -1784,7 +1915,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     const [an, ao] = domPoint(anchor), [fn, fo] = domPoint(focus);
     sel.setBaseAndExtent(an, ao, fn, fo);
     columnSel = anchor === focus ? null : { a: Math.min(anchor, focus), b: Math.max(anchor, focus) };
-    if (columnSel) updateStatus(`${(columnSel.b - columnSel.a).toLocaleString()} characters selected · Ctrl+C copy · Ctrl+X cut · Delete removes · type to replace`);
+    if (columnSel) updateStatus(_tn('{n} character selected', '{n} characters selected', columnSel.b - columnSel.a) + ' · ' + _t('Ctrl+C copy · Ctrl+X cut · Delete removes · type to replace'));
     else updateStatus();
   }
   function clearColumnSelection() {
@@ -2082,7 +2213,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     rebuild();
     saveFileState();
     commitView('Add column breaks at headers');
-    updateStatus(`Added ${add.length} column break${add.length === 1 ? '' : 's'} at headers${replace ? ' (old breaks removed)' : ''} · the ↶ button in the title bar undoes`);
+    updateStatus((replace ? _tn('Added {n} column break at headers (old breaks removed)', 'Added {n} column breaks at headers (old breaks removed)', add.length) : _tn('Added {n} column break at headers', 'Added {n} column breaks at headers', add.length)) + ' · ' + _t('the ↶ button in the title bar undoes'));
     return add.length;
   }
   // Tab menu "Auto break": the default header types, straight away (no dialog). One step of view undo.
@@ -2137,13 +2268,13 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       return `<div class="hd-row${custom ? ' hd-custom' : ''}" data-id="${esc(id)}">
         <label><input type="checkbox" ${hdEnabled(id) ? 'checked' : ''}><span class="hd-name">${esc(name)}</span>
         <span class="hd-detail">${esc(detail)}</span></label>
-        <span class="hd-count" title="${first ? 'First match: ' + esc(first) : 'No lines of this type in this file'}">${n} found</span>
+        <span class="hd-count" title="${first ? esc(_t('First match: {text}', { text: first })) : esc(_t('No lines of this type in this file'))}">${esc(_tn('{n} found', '{n} found', n))}</span>
         ${custom ? '<button type="button" class="hd-edit" title="Edit this header type">Edit</button><button type="button" class="hd-del" title="Delete this header type" aria-label="Delete">✕</button>' : ''}
       </div>`;
     };
-    hdList.innerHTML = HEADER_TYPES.map(t => row(t.id, t.name, t.example, false)).join('') +
-      (hdPrefs.custom.length ? '<div class="hd-sub">Your header types</div>' : '') +
-      hdPrefs.custom.map(c => row(c.id, c.name || c.pattern, `${modeLabel[c.mode] || modeLabel.starts}: ${c.pattern}${c.caseSensitive ? ' (match case)' : ''}${customMatcher(c) ? '' : ' (invalid)'}`, true)).join('');
+    hdList.innerHTML = HEADER_TYPES.map(t => row(t.id, _t(t.name), _t(t.example), false)).join('') +
+      (hdPrefs.custom.length ? '<div class="hd-sub">' + esc(_t('Your header types')) + '</div>' : '') +
+      hdPrefs.custom.map(c => row(c.id, c.name || c.pattern, `${_t(modeLabel[c.mode] || modeLabel.starts)}: ${c.pattern}${c.caseSensitive ? ' ' + _t('(match case)') : ''}${customMatcher(c) ? '' : ' ' + _t('(invalid)')}`, true)).join('');
     hdLastMatches = { matches, chosen: new Set() };
     updateHeaderSummary();
   }
@@ -2154,7 +2285,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     for (const id of Object.keys(matches)) if (hdEnabled(id)) for (const o of matches[id]) chosen.add(o);
     const replace = hdReplace.checked;
     const adding = [...chosen].filter(o => o < sourceText.length && (replace || !breaks.includes(o))).length;
-    hdSummary.textContent = adding ? `${adding} column break${adding === 1 ? '' : 's'} will be added${replace && breaks.length ? `, replacing ${breaks.length} existing` : ''}.` : (replace && breaks.length ? `No headers selected; ${breaks.length} existing break${breaks.length === 1 ? '' : 's'} will be removed.` : 'No new breaks with these header types.');
+    hdSummary.textContent = adding ? (replace && breaks.length ? _tn('{n} column break will be added, replacing the existing ones.', '{n} column breaks will be added, replacing the existing ones.', adding) : _tn('{n} column break will be added.', '{n} column breaks will be added.', adding)) : (replace && breaks.length ? _tn('No headers selected; {n} existing break will be removed.', 'No headers selected; {n} existing breaks will be removed.', breaks.length) : _t('No new breaks with these header types.'));
     hdApply.disabled = !adding && !(replace && breaks.length);
     hdLastMatches.chosen = chosen;
   }
@@ -2344,11 +2475,12 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   function headerTemplate(h, n, fit) {
     let text = h.text.replace(/\r\n?/g, '\n').replace(/\{n\}/g, String(n)).replace(/\n+$/, '');
     text = text.split('\n').map(l => IH_FILL.test(l) ? (IH_FILL.lastIndex = 0, fit ? fit(l) : ihFillPreview(l, 40)) : l).join('\n');
-    const k = text.indexOf('Heading');
+    const word = text.includes('Heading') ? 'Heading' : _t('Heading');
+    const k = text.indexOf(word);
     const titleLine = text.split('\n').findIndex(l => /[^\s=═─\-*#~_]/.test(l));
     let end = text.split('\n')[0].length;
     if (titleLine > 0) end = text.split('\n').slice(0, titleLine + 1).join('\n').length;
-    return { text, sel: k >= 0 ? [k, k + 7] : [end, end] };
+    return { text, sel: k >= 0 ? [k, k + word.length] : [end, end] };
   }
   // Width-fitting for {fill:X}: measured in the column's own font, so it works with any typeface.
   // Measured exactly as the layout measures lines, and kept within the word-wrap limit when the column wraps,
@@ -2420,7 +2552,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     replaceRange(at, at, block);
     rebuild();
     if (withBreak && headerAt > 0) addBreak(headerAt, false, withBreak === 'keys');
-    updateStatus(`Added a header${withBreak && headerAt > 0 ? ' and started a new column there' : ''} · Ctrl+Z undoes`);
+    updateStatus(_t(withBreak && headerAt > 0 ? 'Added a header and started a new column there' : 'Added a header') + ' · ' + _t('Ctrl+Z undoes'));
     // Put the cursor in the new header (with "Heading" selected), so you can type the title.
     const target = caretAt !== null ? caretAt : headerAt + tpl.sel[0];
     const ci = layout.findIndex((L, k) => target >= L.start && (target < L.end || k === layout.length - 1));
@@ -2445,18 +2577,24 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   const ihAdd = ihDialog.querySelector('[data-ih="add"]');
   const ihCancelEdit = ihDialog.querySelector('[data-ih="cancel-edit"]');
   let ihPendingLine = null, ihPendingBreak = false, ihLastFocus = null, ihEditing = null;
-  {
+  // The "Start from" chips, in the interface language (their words, like Heading or Chapter, are translated).
+  const ihWord = tpl => tpl.replace(/Chapter \{n\}/g, _t('Chapter {n}')).replace(/Part \{n\}/g, _t('Part {n}')).replace(/\bHEADING\b/g, _t('HEADING')).replace(/\bHeading\b/g, _t('Heading')).replace(/\bChapter\b/g, _t('Chapter')).replace(/\bPart\b/g, _t('Part'));
+  function buildIhChips() {
     const starts = ihDialog.querySelector('.ih-starts');
     const wide = ihDialog.querySelector('.ih-wide');
-    for (const [box, list] of [[starts, IH_STARTS], [wide, IH_WIDE]]) for (const t of list) {
+    for (const box of [starts, wide]) box.querySelectorAll('button').forEach(b => b.remove());
+    for (const [box, list] of [[starts, IH_STARTS], [wide, IH_WIDE]]) for (const t0 of list) {
+      const t = ihWord(t0), word = _t('Heading');
       const b = document.createElement('button');
       b.type = 'button'; b.textContent = ihFillPreview(t, 4).replace(/\n/g, ' / ');
       b.title = list === IH_WIDE ? 'Start your header from this. The lines are sized to the current width of the column you add it to, and keep that length afterwards.' : 'Start your header from this';
-      b.addEventListener('click', () => { const v = readIhFill(); ihText.value = ihSetFillCount(t, v.mode === 'count' ? v.count : null); ihError.textContent = ''; ihText.focus(); const k = ihText.value.indexOf('Heading'); if (k >= 0) ihText.setSelectionRange(k, k + 7); });
+      b.addEventListener('click', () => { const v = readIhFill(); ihText.value = ihSetFillCount(t, v.mode === 'count' ? v.count : null); ihError.textContent = ''; ihText.focus(); const k = ihText.value.indexOf(word); if (k >= 0) ihText.setSelectionRange(k, k + word.length); });
       box.appendChild(b);
     }
   }
+  buildIhChips();
   function renderInsertHeaders(selectId) {
+    ihList.dataset.empty = _t('No headers yet: add one to the list.');
     const list = readInsertHeaders();
     const current = (insertHeaderChoice() || {}).id;
     const chosen = selectId || current;
@@ -2521,8 +2659,8 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     ihDialog.querySelectorAll('input[name="ih-fill"]').forEach(r => { r.checked = r.value === v.mode; });
     ihFillCount.value = String(v.count); ihFillCount.disabled = v.mode !== 'count';
     ihDialog.querySelector('[data-ih="wide-note"]').textContent = v.mode === 'count'
-      ? `Each {fill} run is ${v.count} characters long, whatever the column width. Written as {fill:-:${v.count}}.`
-      : "Only matches the width of the column you add it to, measured when you add it. It won't resize later.";
+      ? _t('Each {fill} run is {count} characters long, whatever the column width. Written as {fill:-:{count}}.', { count: v.count })
+      : _t("Only matches the width of the column you add it to, measured when you add it. It won't resize later.");
   }
   // The setting is written into the header being made, as {fill:X} or {fill:X:N}.
   function applyIhFillToText() {
@@ -2556,7 +2694,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   }));
   ihFillCount.addEventListener('input', () => {
     const n = Math.round(+ihFillCount.value);
-    if (Number.isFinite(n) && n >= 1 && n <= 999) { writeIhFill({ ...readIhFill(), count: n }); const note = ihDialog.querySelector('[data-ih="wide-note"]'); note.textContent = `Each {fill} run is ${n} characters long, whatever the column width. Written as {fill:-:${n}}.`; applyIhFillToText(); }
+    if (Number.isFinite(n) && n >= 1 && n <= 999) { writeIhFill({ ...readIhFill(), count: n }); const note = ihDialog.querySelector('[data-ih="wide-note"]'); note.textContent = _t('Each {fill} run is {count} characters long, whatever the column width. Written as {fill:-:{count}}.', { count: n }); applyIhFillToText(); }
   });
   ihFillCount.addEventListener('change', showIhFill);
   let ihSnapshot = null;   // headers + default as they were when the window opened (Cancel puts them back)
@@ -2600,7 +2738,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     const line = ihPendingLine;
     closeInsertHeaderDialog();
     if (insert) insertHeaderAt(line, r.value, ihPendingBreak);
-    else updateStatus(`"Add header" now adds: ${(insertHeaderChoice() || {}).short || ''}`);
+    else updateStatus(_t('"Add header" now adds: {header}', { header: (insertHeaderChoice() || {}).short || '' }));
   }
   ihDialog.querySelector('[data-ih="insert"]').addEventListener('click', () => ihSubmit(true));
   for (const b of ihDialog.querySelectorAll('[data-ih="close"]')) b.addEventListener('click', cancelInsertHeaderDialog);
@@ -2707,8 +2845,8 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     if (!columnSel) return;
     const { a, b } = columnSel;
     if (!(await writeClipboard(selectedText()))) { updateStatus('The clipboard is not available here; use Ctrl+C instead.'); return; }
-    if (cut) { columnSel = null; replaceRange(a, b, ''); rebuild(); updateStatus(`Cut ${(b - a).toLocaleString()} characters`); }
-    else updateStatus(`Copied ${(b - a).toLocaleString()} characters`);
+    if (cut) { columnSel = null; replaceRange(a, b, ''); rebuild(); updateStatus(_tn('Cut {n} character', 'Cut {n} characters', b - a)); }
+    else updateStatus(_tn('Copied {n} character', 'Copied {n} characters', b - a));
   }
   async function pasteAt(offset) {
     let text;
@@ -2722,7 +2860,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     columnSel = null;
     replaceRange(a, b, text);
     rebuild();
-    updateStatus(`Pasted ${text.length.toLocaleString()} characters · Ctrl+Z undoes`);
+    updateStatus(_tn('Pasted {n} character', 'Pasted {n} characters', text.length) + ' · ' + _t('Ctrl+Z undoes'));
   }
   menu.addEventListener('keydown', event => {
     const items = [...menu.querySelectorAll('button:not(:disabled):not([hidden])')];
@@ -2745,7 +2883,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   // files in place. That makes saving work in every browser (Chrome and Edge can also do it themselves).
   let filePath = null; // full path of the open file, when it was opened through the local server
   const API_HEADERS = { 'X-Column-Reader': '1' };
-  const APP_VERSION = '2026.12.18-181';
+  const APP_VERSION = '2026.12.18-184';
   let serverFiles = null, serverUp = false, serverProblem = ''; // serverFiles: dialogs available; serverUp: can write files
   // Asks the local server what it can do. Checked again whenever it was not reachable, so the app recovers
   // when the server starts after the app window (for example when the installed app was opened directly).
@@ -2864,7 +3002,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       }
     } catch (err) {
       if (err && err.name === 'AbortError') return;
-      updateStatus('Could not save: ' + (err && err.message ? err.message : err));
+      updateStatus(_t('Could not save: {error}', { error: err && err.message ? err.message : err }));
       return;
     }
     sourceSize = blob.size;
@@ -2874,8 +3012,8 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     setDirty(false);
     saveFileState(); // the stored size now matches the saved file, so widths, breaks and position come back next time
     updateStatus();
-    status.textContent = `${how} ${sourceName} · ` + status.textContent;
-    if (downloadReason) status.textContent = `Downloaded instead of saving in place because ${downloadReason}.`;
+    status.textContent = _t(how === 'Saved' ? 'Saved {name}' : 'Downloaded {name}', { name: sourceName }) + ' · ' + status.textContent;
+    if (downloadReason) status.textContent = _t('Downloaded instead of saving in place because {reason}.', { reason: _t(downloadReason) });
   }
   saveButton.addEventListener('click', () => save(false));
   saveAsButton.addEventListener('click', () => save(true));
@@ -2924,7 +3062,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   let savePromptOpen = null;
   function askSave(name) {
     if (savePromptOpen) return savePromptOpen;
-    document.getElementById('sp-text').textContent = `${name || 'This file'} has unsaved changes. Do you want to save them before closing?`;
+    document.getElementById('sp-text').textContent = name ? _t('{name} has unsaved changes. Do you want to save them before closing?', { name }) : _t('This file has unsaved changes. Do you want to save them before closing?');
     savePrompt.hidden = false;
     savePrompt.querySelector('[data-sp="save"]').focus();
     savePromptOpen = new Promise(resolve => {
@@ -3016,7 +3154,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       close.className = 'tab-close';
       close.textContent = '\u2715';
       close.title = 'Close';
-      close.setAttribute('aria-label', `Close ${doc.name}`);
+      close.setAttribute('aria-label', _t('Close {name}', { name: doc.name }));
       // Pressing ✕ can end a text edit, which redraws the tabs before the button is released; so the press is
       // remembered by file (not by button) and the close happens on release over that file's ✕.
       close.tabDoc = doc;
@@ -3033,8 +3171,8 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         warn.className = 'tab-changed';
         warn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9 1.9 18a2 2 0 0 0 1.7 3h16.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4.5M12 17.5h.01"/></svg>';
         warn.title = doc.changedOutside === 'missing'
-          ? 'This file was moved, renamed or deleted outside the app.\nUse Save as to keep the text shown here.'
-          : 'This file was changed outside the app since you opened, reloaded or saved it.\nClick this icon to reload the new version' + (doc.dirty ? ' (your unsaved changes would be replaced).' : '.');
+          ? _t('This file was moved, renamed or deleted outside the app.\nUse Save as to keep the text shown here.')
+          : _t(doc.dirty ? 'This file was changed outside the app since you opened, reloaded or saved it.\nClick this icon to reload the new version (your unsaved changes would be replaced).' : 'This file was changed outside the app since you opened, reloaded or saved it.\nClick this icon to reload the new version.');
         warn.setAttribute('aria-label', warn.title);
         warn.setAttribute('role', 'button');
         // Click: a menu with just "Reload file from disk", under the icon.
@@ -3116,7 +3254,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     const of = tabContext.querySelector('[data-action="open-folder"]');
     of.disabled = !docPath(doc);
     of.title = docPath(doc) ? 'Show this file in File Explorer' : (docHandle(doc) ? 'The app doesn\'t know which folder this file is in' : 'Save this file first: it isn\'t on your computer yet');
-    tabContext.querySelector('[data-action="rename"]').title = (docPath(doc) || docHandle(doc)) ? 'Rename this file on disk' : 'Change the name this new file will be saved under';
+    tabContext.querySelector('[data-action="rename"]').title = _t((docPath(doc) || docHandle(doc)) ? 'Rename this file on disk' : 'Change the name this new file will be saved under');
     const rl = tabContext.querySelector('[data-action="reload"]');
     rl.disabled = !hasFile;
     rl.title = hasFile ? 'Read the file again from disk (picks up changes made in other programs)' : 'Save this file first: it isn\'t on your computer yet';
@@ -3137,7 +3275,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   async function openWithOtherApp(doc) {
     const path = docPath(doc), handle = docHandle(doc);
     const name = doc === activeDoc ? sourceName : doc.name;
-    if ((doc === activeDoc ? dirty : doc.dirty) && !confirm(`${name} has unsaved changes. The other app will open the last saved version. Continue?`)) return;
+    if ((doc === activeDoc ? dirty : doc.dirty) && !confirm(_t('{name} has unsaved changes. The other app will open the last saved version. Continue?', { name }))) return;
     await serverReady();
     if (!serverUp && !serverFiles) await startServer();
     if (!serverUp && !serverFiles) { updateStatus('Open with needs the local file server: run Start Column TXT Viewer and Editor.bat.'); return; }
@@ -3147,13 +3285,13 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       let size = -1, mtime = 0;
       try { const f = await handle.getFile(); size = f.size; mtime = f.lastModified; } catch (_) {}
       q = `name=${encodeURIComponent(handle ? handle.name : name)}&size=${size}&mtime=${mtime}`;
-      updateStatus('Looking for ' + name + ' on your computer…');
+      updateStatus(_t('Looking for {name} on your computer…', { name }));
     }
     try {
       const r = await fetch('/api/openwith?' + q, { method: 'POST', headers: API_HEADERS });
       const j = await r.json().catch(() => ({}));
-      updateStatus(r.ok ? `Choose an app to open ${name} in.` : `Couldn't show Open with: ${j.error || r.status}`);
-    } catch (err) { updateStatus(`Couldn't show Open with: ${err.message}`); }
+      updateStatus(r.ok ? _t('Choose an app to open {name} in.', { name }) : _t("Couldn't show Open with: {error}", { error: j.error || r.status }));
+    } catch (err) { updateStatus(_t("Couldn't show Open with: {error}", { error: err.message })); }
   }
   // Reads the file again from disk, e.g. after another program changed it. Unsaved changes are replaced
   // (after asking), but stay in text undo, so Ctrl+Z brings them back. Column breaks follow the text.
@@ -3161,7 +3299,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     if (doc !== activeDoc) activateDoc(doc);
     if (editing) { applyEdit(); rebuild(); }
     const name = sourceName;
-    if (dirty && !confirm(`Reload ${name} from disk? Your unsaved changes will be replaced (Ctrl+Z brings them back).`)) return;
+    if (dirty && !confirm(_t('Reload {name} from disk? Your unsaved changes will be replaced (Ctrl+Z brings them back).', { name }))) return;
     let text, size;
     try {
       if (fileHandle) {
@@ -3176,14 +3314,14 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         const buf = await r.arrayBuffer();
         text = new TextDecoder('utf-8').decode(buf); size = buf.byteLength;
       } else { updateStatus('This file isn\'t saved on your computer yet, so there is nothing to reload.'); return; }
-    } catch (err) { updateStatus('Could not reload ' + name + ': ' + (err && err.message ? err.message : err)); return; }
+    } catch (err) { updateStatus(_t('Could not reload {name}: {error}', { name, error: err && err.message ? err.message : err })); return; }
     eol = /\r\n/.test(text) ? '\r\n' : '\n';
     text = text.replace(/\r\n?/g, '\n');
     sourceSize = size;
     resetDiskStamp(activeDoc);
     if (text === sourceText) {
       savedText = text; setDirty(false); saveFileState(); updateStatus();
-      status.textContent = `${name} is already up to date · ` + status.textContent;
+      status.textContent = _t('{name} is already up to date', { name }) + ' · ' + status.textContent;
       return;
     }
     pushHistory(0);
@@ -3195,7 +3333,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     rebuild();
     saveFileState();
     updateStatus();
-    status.textContent = `Reloaded ${name} from disk · ` + status.textContent;
+    status.textContent = _t('Reloaded {name} from disk', { name }) + ' · ' + status.textContent;
   }
   // ---------- Notice when an open file changes on disk (another program saved, moved or deleted it) ----------
   // Each file's size and modified time are noted when it is opened, reloaded or saved here, then checked
@@ -3274,7 +3412,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     input.addEventListener('blur', () => finish(true));
   }
   async function applyRename(doc, name) {
-    if (badName(name)) { updateStatus(`"${name}" can't be used as a file name (it can't be empty or contain \\ / : * ? " < > |).`); return; }
+    if (badName(name)) { updateStatus(_t('"{name}" can\'t be used as a file name (it can\'t be empty or contain \\ / : * ? " < > |).', { name })); return; }
     if (doc !== activeDoc) activateDoc(doc);
     const old = sourceName;
     try {
@@ -3291,13 +3429,13 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         await fileHandle.move(name);
         sourceName = fileHandle.name || name;
       } else sourceName = name; // a new file: only the name it will be saved under
-    } catch (err) { updateStatus(`Could not rename ${old}: ${err && err.message ? err.message : err}`); return; }
+    } catch (err) { updateStatus(_t('Could not rename {name}: {error}', { name: old, error: _t(err && err.message ? err.message : String(err)) })); return; }
     activeDoc.name = sourceName; activeDoc.path = filePath;
     setDirty(dirty); // refreshes the tab and window title
     resetDiskStamp(activeDoc);
     saveFileState(); savePreferences(); // breaks, widths and position are kept under the new name
     updateStatus();
-    status.textContent = `Renamed ${old} to ${sourceName} · ` + status.textContent;
+    status.textContent = _t('Renamed {old} to {name}', { old, name: sourceName }) + ' · ' + status.textContent;
   }
   async function openContainingFolder(doc) {
     const path = docPath(doc);
@@ -3308,7 +3446,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       const r = await fetch('/api/openfolder?path=' + encodeURIComponent(path), { method: 'POST', headers: API_HEADERS });
       const j = await r.json().catch(() => ({}));
       if (!r.ok) throw new Error(j.error || r.statusText);
-    } catch (err) { updateStatus('Could not open the folder: ' + (err && err.message ? err.message : err)); }
+    } catch (err) { updateStatus(_t('Could not open the folder: {error}', { error: err && err.message ? err.message : err })); }
   }
   function resetViewSettings(doc) {
     if (doc !== activeDoc) activateDoc(doc);
@@ -3340,7 +3478,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     savePreferences();
     commitView('Reset view settings');
     captureDoc();
-    updateStatus('View settings reset to the defaults for ' + (sourceName || 'this file') + (hadBreaks ? ' and column breaks removed' : '') + ' · the ↶ button in the title bar undoes.');
+    updateStatus(_t(hadBreaks ? 'View settings reset to the defaults for {name} and column breaks removed' : 'View settings reset to the defaults for {name}', { name: sourceName || _t('this file') }) + ' · ' + _t('the ↶ button in the title bar undoes'));
   }
   tabContext.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
@@ -3494,7 +3632,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         return true;
       }
     } catch (err) {
-      updateStatus('Could not open ' + item.name + ': ' + (err && err.message ? err.message : err));
+      updateStatus(_t('Could not open {name}: {error}', { name: item.name, error: err && err.message ? err.message : err }));
     }
     return false;
   }
@@ -3548,7 +3686,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     const item = tabMenu.querySelector('[data-action="session"]');
     const n = lastSession ? lastSession.entries.length : 0;
     item.hidden = !(n && noFilesOpen());
-    item.textContent = `Reopen files from last session (${n})`;
+    item.textContent = _t('Reopen files from last session ({n})', { n: numFmt(n) });
   }
   async function reopenSession() {
     if (!lastSession) return;
@@ -3561,7 +3699,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     }
     if (activeTarget && activeTarget !== activeDoc && docs.includes(activeTarget)) activateDoc(activeTarget);
     const n = entries.length;
-    updateStatus(failed ? `Reopened ${n - failed} of ${n} files; ${failed} could not be opened.` : `Reopened ${n} file${n === 1 ? '' : 's'} from last session.`);
+    updateStatus(failed ? _t('Reopened {ok} of {total} files; {failed} could not be opened.', { ok: numFmt(n - failed), total: numFmt(n), failed: numFmt(failed) }) : _tn('Reopened {n} file from last session.', 'Reopened {n} files from last session.', n));
   }
   loadSession();
   async function showRecentMenu() {
@@ -3589,9 +3727,21 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         const parts = [name];
         if (item.folder || item.missing) {
           const folder = document.createElement('span'); folder.className = 'recent-folder';
-          folder.textContent = '\u200E' + (item.missing ? 'not found · ' : '') + item.folder + '\u200E';
+          folder.textContent = '\u200E' + (item.missing ? _t('not found') + ' · ' : '') + _t(item.folder) + '\u200E';
           parts.push(folder);
         }
+        // ✕ on the right forgets just this file (the file itself is not touched).
+        const x = document.createElement('span'); x.className = 'recent-x'; x.textContent = '✕';
+        x.title = _t('Remove from recent files'); x.setAttribute('aria-label', _t('Remove {name} from recent files', { name: item.name }));
+        x.addEventListener('click', async e => {
+          e.stopPropagation(); e.preventDefault();
+          try {
+            if (item.path && usesServerFiles()) await fetch('/api/recent/remove?path=' + encodeURIComponent(item.path), { method: 'POST', headers: API_HEADERS });
+            if (item.id != null && window.indexedDB) await forgetHandles(item.id);
+          } catch (_) {}
+          if (!tabMenu.hidden) showRecentMenu();
+        });
+        parts.push(x);
         const b = add(parts, () => openRecent(item));
         b.title = item.path || item.name;
         if (item.missing) b.classList.add('recent-missing');
@@ -3718,7 +3868,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         const res = await fetch('/api/open', { method: 'POST', headers: API_HEADERS });
         if ((res.headers.get('Content-Type') || '').includes('json')) {
           const j = await res.json();
-          if (!j.cancelled) updateStatus('Could not open that file: ' + (j.error || res.statusText));
+          if (!j.cancelled) updateStatus(_t('Could not open that file: {error}', { error: j.error || res.statusText }));
           return;
         }
         const buf = await res.arrayBuffer();
@@ -3792,7 +3942,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         showText(await files[n].text(), files[n].name, files[n].size, handle);
         if (handle) rememberHandle(handle);
         captureDoc(); renderTabs();
-      } catch (err) { updateStatus('Could not read ' + files[n].name + '.'); }
+      } catch (err) { updateStatus(_t('Could not read {name}.', { name: files[n].name })); }
     }
     const gotHandles = (await Promise.all(handles)).some(Boolean);
     if (!gotHandles) {
@@ -3839,7 +3989,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   function setCleanView(on) {
     cleanView = !!on;
     document.body.classList.toggle('clean', cleanView);
-    cleanButton.textContent = `Clean view: ${cleanView ? 'On' : 'Off'}`;
+    cleanButton.textContent = _t(cleanView ? 'Clean view: On' : 'Clean view: Off');
     cleanButton.setAttribute('aria-pressed', String(cleanView));
   }
   cleanButton.addEventListener('click', () => { setCleanView(!cleanView); savePreferences(); });
@@ -3901,7 +4051,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     if (next === +fontControl.value) return false;
     fontControl.value = next;
     applySettings();
-    updateStatus(`Font size ${next}px`);
+    updateStatus(_t('Font size {size}px', { size: next }));
     clearTimeout(fontSaveTimer);
     fontSaveTimer = setTimeout(savePreferences, 400);
     return true;
@@ -3989,7 +4139,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
           fontStep = v;
           row.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(+x.dataset.step === fontStep)));
           savePreferences();
-          updateStatus(`Font size step: ${v}px`);
+          updateStatus(_t('Font size step: {size}px', { size: v }));
         });
         row.appendChild(b);
       }
@@ -4005,9 +4155,9 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   // Slider tooltips show the current value and what the slider does; refreshed on hover and while dragging.
   {
     const tips = {
-      width: v => `Max Column Width: ${v} px (${Math.round((v - 280) / (1100 - 280) * 100)}%)\nThe widest a column can get. Columns you resized keep their own width.\nDrag to change.`,
-      font: v => `Font size: ${v} px\nDrag to change. Ctrl+wheel or a touchpad pinch also works; right-click A− / A+ to pick the step size.`,
-      gap: v => `Gap between columns: ${v} px\nDrag to change.`,
+      width: v => _t('Max Column Width: {px} px ({pct}%)\nThe widest a column can get. Columns you resized keep their own width.\nDrag to change.', { px: v, pct: Math.round((v - 280) / (1100 - 280) * 100) }),
+      font: v => _t('Font size: {px} px\nDrag to change. Ctrl+wheel or a touchpad pinch also works; right-click A− / A+ to pick the step size.', { px: v }),
+      gap: v => _t('Gap between columns: {px} px\nDrag to change.', { px: v }),
     };
     for (const [id, fn] of Object.entries(tips)) {
       const input = document.getElementById(id); if (!input) continue;
@@ -4081,7 +4231,42 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         openInsertHeaderDialog(null, false);
       });
       el.append(hm);
+      // Interface language: the computer's language by default, or one picked here (app-wide).
+      const lt = document.createElement('div');
+      lt.className = 'pop-title'; lt.style.marginTop = '14px'; lt.textContent = 'Language';
+      const sel = document.createElement('select');
+      sel.className = 'pop-lang'; sel.setAttribute('aria-label', _t('Language')); sel.dataset.noI18n = '';
+      const auto = document.createElement('option');
+      auto.value = 'auto'; auto.textContent = _t('Automatic (computer\'s language)') + ' · ' + LANG_NAMES[autoLang()];
+      sel.append(auto);
+      const codes = ['en', ...(window.CTX_LANGS || [])].filter(c => LANG_NAMES[c]);
+      codes.sort((a, b) => LANG_NAMES[a].localeCompare(LANG_NAMES[b], 'en'));
+      for (const c of codes) { const o = document.createElement('option'); o.value = c; o.textContent = LANG_NAMES[c]; o.lang = c; sel.append(o); }
+      sel.value = langPick();
+      sel.addEventListener('change', () => setLanguage(sel.value));
+      el.append(lt, sel);
     });
+  }
+  function langPick() { try { const v = localStorage.getItem('column-txt-lang'); if (v && (v === 'en' || (window.CTX_LANGS || []).includes(v))) return v; } catch (_) {} return 'auto'; }
+  function autoLang() {
+    const list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+    for (const l of list) { const m = window.CTX_MATCH_LANG && window.CTX_MATCH_LANG(l); if (m) return m; }
+    return 'en';
+  }
+  async function setLanguage(pick) {
+    try { localStorage.setItem('column-txt-lang', pick); } catch (_) {}
+    const code = pick === 'auto' ? autoLang() : pick;
+    if (code !== 'en' && !window.CTX_I18N[code]) {
+      await new Promise(res => { const sc = document.createElement('script'); sc.src = 'lang/' + code + '.js'; sc.onload = sc.onerror = res; document.head.appendChild(sc); });
+    }
+    useLang(code);
+    i18nUsed = true;
+    i18nTree(document.body);
+    // Texts the app builds itself are made again in the new language.
+    updateViewButtons(); renderPosition(); renderTabs(); setCleanView(cleanView); setDirty(dirty); buildIhChips();
+    if (!reader.hidden) rebuild();
+    updateStatus();
+    if (!popover.hidden && popover.classList.contains('app-settings')) appSettingsPopover(appSettingsBtn);
   }
   // Clicking the gear again closes it (note whether it was open before the outside-click handler closes it).
   let appSettingsWasOpen = false;
@@ -4091,10 +4276,9 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     if (appSettingsWasOpen) { appSettingsWasOpen = false; hidePopover(); return; }
     appSettingsPopover(e.currentTarget);
   });
-  // On the start screen (no file open) right-click does nothing: no app menu and no browser menu.
-  document.addEventListener('contextmenu', event => {
-    if (reader.hidden && !event.target.closest('input, textarea, #app-title, #tabbar, .hd-overlay')) event.preventDefault();
-  });
+  // The browser's own right-click menu never shows anywhere in the app (nel's rule). The app's own menus
+  // are opened by their elements' handlers; everywhere else (and on the start screen) right-click does nothing.
+  document.addEventListener('contextmenu', event => event.preventDefault());
   document.querySelector('header').addEventListener('contextmenu', event => {
     event.preventDefault();
     if (event.target.closest('#save')) showSaveMenu(event.target.closest('#save'));
@@ -4378,7 +4562,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
         captureDoc(); renderTabs();
         try { window.focus(); } catch (_) {}
       })
-      .catch(err => updateStatus('Could not open the file: ' + (err && err.message ? err.message : err)));
+      .catch(err => updateStatus(_t('Could not open the file: {error}', { error: err && err.message ? err.message : err })));
   }
   const openToken = new URLSearchParams(location.search).get('file');
   if (openToken) {
@@ -4427,7 +4611,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   const schedulePaint = () => { if (!findRaf) findRaf = requestAnimationFrame(paintFind); };
   function updateFindCount() {
     const q = fbFind.value;
-    fbCount.textContent = !q ? '' : findMatches.length ? `${findIndex + 1} of ${findMatches.length.toLocaleString()}` : 'No results';
+    fbCount.textContent = !q ? '' : findMatches.length ? _t('{i} of {total}', { i: numFmt(findIndex + 1), total: numFmt(findMatches.length) }) : _t('No results');
     fbFind.classList.toggle('no-match', !!q && !findMatches.length);
   }
   // Scroll sideways so the column holding this offset is on screen.
@@ -4501,7 +4685,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     replaceRange(a, a + q.length, rep);
     rebuild(); saveFileState();
     refreshFind(a + rep.length);
-    updateStatus(); status.textContent = 'Replaced 1 match · ' + status.textContent;
+    updateStatus(); status.textContent = _t('Replaced 1 match') + ' · ' + status.textContent;
   }
   function replaceAll() {
     const q = fbFind.value;
@@ -4525,7 +4709,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     setDirty(sourceText !== savedText);
     rebuild(); saveFileState();
     refreshFind(0);
-    updateStatus(); status.textContent = `Replaced ${count.toLocaleString()} match${count === 1 ? '' : 'es'} (Ctrl+Z undoes) · ` + status.textContent;
+    updateStatus(); status.textContent = _tn('Replaced {n} match (Ctrl+Z undoes)', 'Replaced {n} matches (Ctrl+Z undoes)', count) + ' · ' + status.textContent;
   }
   findBtn.addEventListener('click', () => { collapseBar(); openFind(false); });
   replaceBtn.addEventListener('click', () => { collapseBar(); openFind(true); });
@@ -4565,7 +4749,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     else if ((k === '-' || k === '_')) { e.preventDefault(); e.stopPropagation(); changeFont(-1); }
     else if (k === '0' && !e.shiftKey) {
       e.preventDefault(); e.stopPropagation();
-      if (+fontControl.value !== +fontControl.defaultValue) { fontControl.value = fontControl.defaultValue; applySettings(); updateStatus(`Font size ${fontControl.value}px`); savePreferences(); }
+      if (+fontControl.value !== +fontControl.defaultValue) { fontControl.value = fontControl.defaultValue; applySettings(); updateStatus(_t('Font size {size}px', { size: fontControl.value })); savePreferences(); }
     }
     else if (lk === 'h' && !e.shiftKey) { e.preventDefault(); e.stopPropagation(); openFind(true); }
     else if (lk === 'g' && !e.shiftKey) { e.preventDefault(); e.stopPropagation(); goToLinePopover(); }
@@ -4582,6 +4766,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     .observe(columnsEl, { childList: true });
   const observer = new MutationObserver(savePreferences);
   observer.observe(columnsEl, {childList:true});
+  i18nStart();
 })();
 </script>
 </body>

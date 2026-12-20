@@ -1,10 +1,11 @@
 ; Column TXT Viewer & Editor - Windows installer (NSIS 3)
 ; Build (Linux or Windows):
-;   makensis -DVERSION=2026.12.18-181 -DEXE=<path to ColumnTxtViewer.exe> \
+;   makensis -DVERSION=<version> -DEXE=<path to ColumnTxtViewer.exe> \
 ;            -DDLL=<path to WebView2Loader.dll> -DOUTFILE=<setup.exe> installer.nsi
 ; Installs for the current user only (no admin prompt) into %LOCALAPPDATA%\Programs.
 
 Unicode true
+ManifestDPIAware true
 SetCompressor /SOLID lzma
 !include "MUI2.nsh"
 
@@ -49,7 +50,47 @@ VIAddVersionKey "LegalCopyright" "(c) 2026 nelgup27, MIT License"
 !insertmacro MUI_PAGE_FINISH
 !insertmacro MUI_UNPAGE_CONFIRM
 !insertmacro MUI_UNPAGE_INSTFILES
+; The installer's own pages follow the Windows language when NSIS has it.
 !insertmacro MUI_LANGUAGE "English"
+!insertmacro MUI_LANGUAGE "German"
+!insertmacro MUI_LANGUAGE "Spanish"
+!insertmacro MUI_LANGUAGE "French"
+!insertmacro MUI_LANGUAGE "PortugueseBR"
+!insertmacro MUI_LANGUAGE "Portuguese"
+!insertmacro MUI_LANGUAGE "Italian"
+!insertmacro MUI_LANGUAGE "Japanese"
+!insertmacro MUI_LANGUAGE "SimpChinese"
+!insertmacro MUI_LANGUAGE "TradChinese"
+!insertmacro MUI_LANGUAGE "Korean"
+!insertmacro MUI_LANGUAGE "Russian"
+!insertmacro MUI_LANGUAGE "Ukrainian"
+!insertmacro MUI_LANGUAGE "Polish"
+!insertmacro MUI_LANGUAGE "Dutch"
+!insertmacro MUI_LANGUAGE "Swedish"
+!insertmacro MUI_LANGUAGE "Danish"
+!insertmacro MUI_LANGUAGE "Norwegian"
+!insertmacro MUI_LANGUAGE "Finnish"
+!insertmacro MUI_LANGUAGE "Czech"
+!insertmacro MUI_LANGUAGE "Slovak"
+!insertmacro MUI_LANGUAGE "Hungarian"
+!insertmacro MUI_LANGUAGE "Romanian"
+!insertmacro MUI_LANGUAGE "Bulgarian"
+!insertmacro MUI_LANGUAGE "Greek"
+!insertmacro MUI_LANGUAGE "Turkish"
+!insertmacro MUI_LANGUAGE "Arabic"
+!insertmacro MUI_LANGUAGE "Hebrew"
+!insertmacro MUI_LANGUAGE "Farsi"
+!insertmacro MUI_LANGUAGE "Thai"
+!insertmacro MUI_LANGUAGE "Vietnamese"
+!insertmacro MUI_LANGUAGE "Indonesian"
+!insertmacro MUI_LANGUAGE "Malay"
+!insertmacro MUI_LANGUAGE "Croatian"
+!insertmacro MUI_LANGUAGE "Serbian"
+!insertmacro MUI_LANGUAGE "Slovenian"
+!insertmacro MUI_LANGUAGE "Estonian"
+!insertmacro MUI_LANGUAGE "Latvian"
+!insertmacro MUI_LANGUAGE "Lithuanian"
+!insertmacro MUI_LANGUAGE "Catalan"
 
 ; Text file types offered under "Open with" (default apps are not changed).
 !macro ForEachExt CMD
@@ -82,6 +123,9 @@ VIAddVersionKey "LegalCopyright" "(c) 2026 nelgup27, MIT License"
 
 Section "${APPNAME_UI} (required)" SecMain
   SectionIn RO
+  ; Close a running copy so its files can be replaced.
+  nsExec::Exec 'taskkill /IM "${APPEXE}" /F'
+  Sleep 300
   SetOutPath "$INSTDIR"
   File "/oname=${APPEXE}" "${EXE}"
   File "/oname=WebView2Loader.dll" "${DLL}"

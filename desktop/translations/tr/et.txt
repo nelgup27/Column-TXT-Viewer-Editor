@@ -1,0 +1,354 @@
+0	Võta vaate muudatus tagasi
+1	Tee vaate muudatus uuesti
+2	Ava failid
+3	Uus fail, ava fail või hiljutised failid
+4	Uue vahekaardi menüü
+5	Ava TXT-fail
+6	Ava TXT-fail
+7	Alusta uut tühja tekstifaili
+8	Uus
+9	Salvesta (Ctrl+S)\nParemklõps: Salvesta nimega…
+10	Salvesta
+11	Salvesta nimega… (Ctrl+Shift+S)
+12	Salvesta nimega
+13	Otsi… (Ctrl+F)
+14	Otsi
+15	Asenda… (Ctrl+Shift+F)
+16	Asenda
+17	Mine reale… (Ctrl+G)
+18	Mine reale
+19	Ühtegi faili pole laaditud
+20	Veeru max laius
+21	Font
+22	Vahe
+23	Lülita reamurdmine kõigis veergudes sisse või välja (iga veeru enda nupp ↩ on eelisjärjekorras)
+24	Üldine
+25	reamurdmine
+26	Väljas
+27	Vähenda fonti (paremklõpsuga muudad sammu)
+28	Suurenda fonti (paremklõpsuga muudad sammu)
+29	Kirjatüüp
+30	Otsi tekstist pealkirju ja lisa igaühe juurde veerupiir (vali, millised pealkirjad)
+31	Automaatne veerupiir…
+32	Peida veerunumbrid, eraldajad, nupud ja piirijooned, kerimisriba ja alumine teaberiba (Ctrl+Tab)
+33	Puhas vaade: Väljas
+38	Kogu rakenduse sätted
+39	Lugege üle veergude
+40	Avage lihttekstifail ülal oleva nupuga + (või Ctrl+O) või lohistage see aknasse. Tekst voolab igas veerus alla ja jätkub siis järgmises. Kõigil veergudel on ühine laius, mille määrab kõige laiem tekst, kuni teie valitud maksimaalse laiuseni. Veerg, mille suurust muudate, säilitab oma laiuse.
+41	Vaade ei muuda kunagi teie faili.
+42	Tekstimuudatused (tippimine, lõikamine, kleepimine, pealkirja lisamine) on ainus, mida Salvesta faili kirjutab, ja neil on oma tagasivõtmine: Ctrl+Z / Ctrl+Y. Vaate muudatused (veergude laiused, veerupiirid, reamurdmine, kirjatüüp, fondi suurus, vahe) muudavad ainult faili kuvamist. Neil on eraldi tagasivõtmine, Ctrl+Shift+Z / Ctrl+Shift+Y, neid ei salvestata kunagi faili ja need jäetakse iga faili jaoks meelde ainult rakenduse enda andmetesse selles arvutis.
+43	Klõpsake tekstis ükskõik kuhu, et seda veergu muuta, seejärel klõpsake mujal või vajutage lõpetamiseks Esc. Paremklõpsake kohal, et alustada seal uut veergu. Salvestage nupuga Salvesta või Ctrl+S.
+44	Lohistage veeru paremat serva, et selle suurust muuta. Paremklõpsake veeru serval, et taastada automaatne laius või eemaldada veerupiir. Paks serv tähistab veergu, mille suurust muutsite; katkendlik serv tähistab veerupiiri. Lülitage reamurdmine tööriistaribal sisse või välja. Fondi suuruse muutmiseks näpistage puuteplaati või hoidke all Ctrl ja kerige. Veergude vahel liikumiseks kasutage horisontaalset kerimisriba, Shift + hiireratast või vasak- ja paremnooleklahvi.
+45	Keritavad tekstiveerud
+46	Valmis
+47	Klõps: lähtesta selle veeru laius automaatseks\nHoidmine: lähtesta kõigi veergude laius automaatseks
+48	Lähtesta veeru laius
+49	Klõps: eemalda selle rea veerupiir\nHoidmine: eemalda kõik veerupiirid
+50	Eemalda veerupiir
+51	Salvesta nimega…
+52	Ava viimase seansi failid uuesti
+53	Uus fail
+54	Ava fail…
+55	Hiljutised failid
+56	Ava muu rakendusega…
+57	Nimeta ümber…
+58	Ava faili sisaldav kaust
+59	Laadi fail kettalt uuesti
+60	Lisa vaikimisi pealkirjatüüpidega igale pealkirjale veerupiir (ilma dialoogita)
+61	Automaatne veerupiir
+62	Lähtesta selle faili kõik vaate sätted
+63	Teave
+64	Sulge (Esc)
+65	Sulge
+66	Versioon
+67	Loeb ja redigeerib lihttekstifaile, mis on paigutatud veergudesse nagu raamatu leheküljed: tekst voolab ühes veerus alla ja edasi järgmisse ning te kerite seda külgsuunas. Saate määrata veergude laiused, reamurdmise faili või veeru kaupa, alustada uusi veerge kus tahes (või iga pealkirja juures) ja lisada oma pealkirju.
+68	Kõik toimub teie arvutis. Rakendus töötab võrguühenduseta ja teie faile ei laadita kunagi üles.
+69	© 2026 Column TXT Viewer & Editor.
+70	Kiirklahvid
+71	Ainult sellele rakendusele omased. Tavalised (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C jne) töötavad ootuspäraselt.
+72	Veerud ja pealkirjad (veeru redigeerimise ajal)
+73	Alusta kursori kohalt uut veergu
+74	Alusta rea algusest uut veergu
+75	Lisa oma pealkiri selle rea alla
+76	Alusta uut veergu ja lisa oma pealkiri
+77	Lõpeta veeru redigeerimine
+78	Vaade
+79	Võta tagasi / tee uuesti vaate muudatus (laiused, reamurdmine, piirid, suurused), tekstist eraldi
+80	Puhas vaade sees / väljas
+81	Hiir
+82	Paremklõps tekstil
+83	Veerupiirid, Lisa pealkiri, Pealkirjade menüü
+84	Paremklõps veerujoonel
+85	Lähtesta laius, eemalda piir
+86	Lohista veerujoont
+87	Muuda veeru suurust
+88	Hoia all nuppu või menüükäsku
+89	Selle toiming „Hoidmine” (näha kohtspikris)
+90	Paremklõps vahekaardil
+91	Ava rakendusega, nimeta ümber, kaust, laadi uuesti, automaatne veerupiir, lähtesta vaade
+92	Paremklõps juhtribal
+93	Riba ja kerimisriba läbipaistmatus
+94	Paremklõps nupul A− / A+
+95	Fondi suuruse samm
+96	Kas salvestada muudatused?
+97	Ära salvesta
+98	Loobu
+99	Lisa pealkiri
+100	Loobu: sulge ja võta muudatused tagasi (Esc)
+101	Valige üks oma pealkirjadest. Paremklõpsumenüü „Lisa pealkiri” lisab selle siis kohe selle rea alla (hoidke all, et alustada pealkirja juures ka uut veergu). Siia saate igal ajal tagasi paremklõpsumenüü käsuga „Pealkirjade menüü…”.
+102	Loo pealkiri
+103	Alusta mallist:
+104	Täislaius:
+105	Kui pikad on {fill}-jadad
+106	Täite sätted:
+107	Veeru laius
+108	Määra arv
+109	Märke igas {fill}-jadas
+110	Märke igas täitejadas
+111	märki igas
+112	Selle faili järgmise {n}-pealkirja number:
+113	auto
+114	Jätke tühjaks, et loendamine jätkuks ülemisest pealkirjast. Hilisemad pealkirjad jätkavad siit.
+115	Pealkirja tekst
+116	Tippige pealkiri või alustage mõnest ülaltoodust. {n} saab pealkirja numbriks; {fill:=} kordab märki = praeguse veeru laiuseni, {fill:=:10} teeb neid 10.
+117	Lisa loendisse →
+118	Teie pealkirjad
+119	Säilita muudatused ja sulge
+120	Salvesta ja sulge
+121	Lisa valitud pealkiri rea alla (sellest saab pealkiri, mille „Lisa pealkiri” lisab)
+122	Lisa
+123	Lisa pealkirjade juurde veerupiirid
+124	Märkige read, mis loetakse pealkirjadeks. Iga pealkiri alustab uut veergu.
+125	Vali kõik
+126	Määra uus pealkirjatüüp
+127	Nimi
+128	Nimi (valikuline)
+129	Kuidas sobitada
+130	Rida algab
+131	Rida sisaldab
+132	Kogu rida on
+133	Regulaaravaldis
+134	Tekst või muster
+135	nt Osa, ***, Päev
+136	Tõstutundlik
+137	Lisa tüüp
+138	Eemalda esmalt selle faili olemasolevad veerupiirid
+139	Lisa piirid
+140	Näita asendamist (Ctrl+Shift+F)
+141	Näita asendamist
+142	Eelmine vaste (Shift+Enter)
+143	Eelmine vaste
+144	Järgmine vaste (Enter)
+145	Järgmine vaste
+146	Asenda tekstiga
+147	Asenda see vaste (Enter)
+148	Asenda kõik vasted (Ctrl+Alt+Enter)
+149	Asenda kõik
+150	Veerupiir rea algusesse
+151	Veerupiir siia
+152	Looge, muutke ja valige oma pealkirju ning määrake järgmine {n}-number
+153	Pealkirjade menüü…
+154	Lõika
+155	Kopeeri
+156	Kleebi
+157	Võta tagasi
+158	Tee uuesti
+159	Vali kõik
+160	one={n} märk|other={n} märki
+161	one={n} veerg|other={n} veergu
+162	one={n} veerupiir|other={n} veerupiiri
+163	one=Lisa {n} veerupiir|other=Lisa {n} veerupiiri
+164	one=Eemalda {n} veerupiir|other=Eemalda {n} veerupiiri
+165	one={n} märk valitud|other={n} märki valitud
+166	one=Pealkirjade juurde lisati {n} veerupiir (vanad piirid eemaldati)|other=Pealkirjade juurde lisati {n} veerupiiri (vanad piirid eemaldati)
+167	one=Pealkirjade juurde lisati {n} veerupiir|other=Pealkirjade juurde lisati {n} veerupiiri
+168	one=Leitud: {n}|other=Leitud: {n}
+169	one=Olemasolevate asemel lisatakse {n} veerupiir.|other=Olemasolevate asemel lisatakse {n} veerupiiri.
+170	one=Lisatakse {n} veerupiir.|other=Lisatakse {n} veerupiiri.
+171	one=Pealkirju pole valitud; eemaldatakse {n} olemasolev piir.|other=Pealkirju pole valitud; eemaldatakse {n} olemasolevat piiri.
+172	one=Lõigati {n} märk|other=Lõigati {n} märki
+173	one=Kopeeriti {n} märk|other=Kopeeriti {n} märki
+174	one=Kleebiti {n} märk|other=Kleebiti {n} märki
+175	one=Viimasest seansist avati uuesti {n} fail.|other=Viimasest seansist avati uuesti {n} faili.
+176	one=Asendati {n} vaste (Ctrl+Z võtab tagasi)|other=Asendati {n} vastet (Ctrl+Z võtab tagasi)
+177	Lohistage selle veeru suuruse muutmiseks
+178	Muuda veeru {col} suurust
+179	Klõps: lähtesta selle veeru laius automaatseks\nHoidmine: lähtesta kõik veerud
+180	Lähtesta veeru {col} laius automaatseks
+181	Selle veeru reamurdmine on sees (klõpsake väljalülitamiseks)\nHoidmine: kõik veerud järgivad taas tööriistariba reamurdmise sätet
+182	Selle veeru reamurdmine on väljas (klõpsake sisselülitamiseks)\nHoidmine: kõik veerud järgivad taas tööriistariba reamurdmise sätet
+183	Lülita veeru {col} reamurdmine
+184	Kõigi veergude reamurdmine lähtestati (sees)
+185	Kõigi veergude reamurdmine lähtestati (väljas)
+186	Klõps: eemalda see veerupiir\nHoidmine: eemalda kõik veerupiirid
+187	Eemalda veerule {col} eelnev veerupiir
+188	Veerg {col} on peidetud, sest selles on ainult tühjad read
+189	Veerud {cols} on peidetud, sest neis on ainult tühjad read
+190	Lohistage selle veeru suuruse muutmiseks.\nParemklõps valikute jaoks.
+191	Kursor: rida {line}
+192	Kursor: rida {line}, veerg {col}
+193	({n} tühja peidetud)
+194	salvestamata muudatused
+195	Fondi suurus
+196	Veergude vahe
+197	Veeru max laius
+198	Veeru reamurdmine
+199	Teisalda veerupiire
+200	Ainult vaate muudatused (fondi suurus, kirjatüüp, vahe, laiused, reamurdmine, veerupiirid).\nTeksti muutmiseks kasutatakse Ctrl+Z / Ctrl+Y.
+201	Võta vaate muudatus tagasi: {what}
+202	Võta vaate muudatus tagasi (pole midagi tagasi võtta)
+203	Tee vaate muudatus uuesti: {what}
+204	Tee vaate muudatus uuesti (pole midagi uuesti teha)
+205	Muuda veergu {col}
+206	Veeru {col} muutmine
+207	lõpetamiseks klõpsake väljas või vajutage Esc · Ctrl+Enter teeb siia veerupiiri · Ctrl+Shift+Enter teeb piiri rea algusesse · Alt+Enter lisab selle rea alla pealkirja · Ctrl+Alt+Enter: piir siia ja lisa pealkiri
+208	Mine reale (1–{max})
+209	Ctrl+C kopeeri · Ctrl+X lõika · Delete kustutab · asendamiseks tippige
+210	tiitliriba nupp ↶ võtab tagasi
+211	Esimene vaste: {text}
+212	Selles failis pole seda tüüpi ridu
+213	Teie pealkirjatüübid
+214	(tõstutundlik)
+215	(sobimatu)
+216	Nende pealkirjatüüpidega uusi piire pole.
+217	Pealkiri
+218	Ctrl+Z võtab tagasi
+219	PEALKIRI
+220	Peatükk
+221	Osa
+222	Pealkirju veel pole: lisage üks loendisse.
+223	Iga {fill}-jada on {count} märki pikk, olenemata veeru laiusest. Kirjutatakse kujul {fill:-:{count}}.
+224	Sobitub ainult veeru laiusega, kuhu selle lisate, mõõdetuna lisamise ajal. Hiljem suurus ei muutu.
+225	„Lisa pealkiri” lisab nüüd: {header}
+226	Salvestamine ebaõnnestus: {error}
+227	Laaditi alla, mitte ei salvestatud kohapeal, sest {reason}.
+228	Failis {name} on salvestamata muudatusi. Kas soovite need enne sulgemist salvestada?
+229	Selles failis on salvestamata muudatusi. Kas soovite need enne sulgemist salvestada?
+230	Sulge {name}
+231	See fail teisaldati, nimetati ümber või kustutati väljaspool rakendust.\nSiin kuvatud teksti säilitamiseks kasutage käsku Salvesta nimega.
+232	Failis {name} on salvestamata muudatusi. Teine rakendus avab viimati salvestatud versiooni. Kas jätkata?
+233	Faili {name} otsimine arvutist…
+234	Valige rakendus, millega {name} avada.
+235	Käsku Ava rakendusega ei saanud kuvada: {error}
+236	Kas laadida {name} kettalt uuesti? Teie salvestamata muudatused asendatakse (Ctrl+Z toob need tagasi).
+237	Faili {name} ei saanud uuesti laadida: {error}
+238	{name} on juba ajakohane
+239	{name} laaditi kettalt uuesti
+240	„{name}” ei saa olla failinimi (see ei tohi olla tühi ega sisaldada märke \ / : * ? " < > |).
+241	Faili {name} ei saanud ümber nimetada: {error}
+242	{old} nimetati ümber: {name}
+243	Kausta ei saanud avada: {error}
+244	see fail
+245	Faili {name} ei saanud avada: {error}
+246	Ava viimase seansi failid uuesti ({n})
+247	Uuesti avati {ok}/{total} faili; {failed} ei saanud avada.
+248	ei leitud
+249	Eemalda hiljutistest failidest
+250	Eemalda {name} hiljutistest failidest
+251	Seda faili ei saanud avada: {error}
+252	Faili {name} ei saanud lugeda.
+253	Fondi suurus {size}px
+254	Fondi suuruse samm: {size}px
+255	Veeru max laius: {px} px ({pct}%)\nSuurim laius, mis veerul võib olla. Veerud, mille suurust muutsite, säilitavad oma laiuse.\nMuutmiseks lohistage.
+256	Fondi suurus: {px} px\nMuutmiseks lohistage. Töötab ka Ctrl+ratas või puuteplaadil näpistamine; sammu valimiseks paremklõpsake nuppu A− / A+.
+257	Veergude vahe: {px} px\nMuutmiseks lohistage.
+258	Keel
+259	Automaatne (arvuti keel)
+260	Faili ei saanud avada: {error}
+261	{i}/{total}
+262	Tulemusi pole
+263	Asendati 1 vaste
+264	Laiuse olek: teie muudetud
+265	Laiuse olek: ühine automaatne laius
+266	Laiuse olek: sama laius kui veerul, millest see jätkub
+267	Piiri olek: veerupiir alustab järgmist veergu
+268	Piiri olek: piiri pole
+269	reamurdmine sees
+270	reamurdmine väljas
+271	Reamurdmine sees
+272	Reamurdmine väljas
+273	Pole vaate muudatust, mida tagasi võtta
+274	Pole vaate muudatust, mida uuesti teha
+275	Pole midagi tagasi võtta
+276	Pole midagi uuesti teha
+277	Lisati pealkiri ja alustati seal uut veergu
+278	Lisati pealkiri
+279	Salvestatud
+280	{name} salvestatud
+281	{name} alla laaditud
+282	Faili {name} vaate sätted lähtestati vaikeväärtustele ja veerupiirid eemaldati
+283	Faili {name} vaate sätted lähtestati vaikeväärtustele
+284	Puhas vaade: Sees
+285	Kõigi veergude laius lähtestati automaatseks
+286	Mine
+287	See veerg on tühi: kirjutage sinna midagi, enne kui uue veeru alustate.
+288	See on teksti päris algus: uus veerg ei saa alata sellest eespool.
+289	See rida juba alustab oma veergu: selle kohal pole veerus midagi eraldada.
+290	Selle koha kohal on veerus ainult tühi ruum: siia tehtud piir jätaks tühja veeru.
+291	Veerupiir ei saa olla teksti päris alguses ega lõpus.
+292	Lisa veerupiir
+293	Read, mis on alla joonitud === või ---
+294	Read, mis algavad sõnadega Peatükk, Osa, Jaotis, Raamat, Vaatus, Stseen, Proloog ja sarnastega
+295	Nummerdatud pealkirjad, nt „1. Sissejuhatus” või „IV. Lõpp”
+296	Lühikesed AINULT SUURTÄHTEDEGA read
+297	Lühikesed pealkirjasarnased read, mis seisavad üksi tühjade ridade vahel
+298	Tühjad read (veerg algab iga tühja rea järel esimesest tekstist)
+299	Pealkirju, mille juures veergu poolitada, ei leitud.
+300	Avage esmalt fail ja seejärel otsige sealt pealkirju.
+301	Algab
+302	Sisaldab
+303	Tühista valik
+304	Salvesta tüüp
+305	Tippige tekst või muster, mis pealkirjareal on.
+306	See regulaaravaldis ei ole sobiv.
+307	nt ^Päev \d+$
+308	Eemalda kõik veerupiirid
+309	Kõik veerupiirid eemaldati
+310	Alustage pealkirja sellest. Jooned sobitatakse veeru praeguse laiusega, kuhu selle lisate, ja säilitavad hiljem selle pikkuse.
+311	Alustage pealkirja sellest
+312	Lisa pealkiri
+313	Tippige esmalt pealkiri (või alustage mõnest ülaltoodud tüübist).
+314	Salvesta muudatused
+315	Pealkirjade menüü
+316	Looge esmalt pealkiri ja seejärel valige see.
+317	Paremklõpsake tekstireal, et valida, kust uus veerg algab
+318	Paremklõpsake tekstireal, et valida, kuhu pealkiri läheb
+319	Klõps: valige või looge lisatav pealkiri (teil pole veel vaikepealkirja)
+320	Klõps: lisa valitud pealkiri selle rea alla\nHoidmine: alusta uut veergu ja lisa sinna pealkiri\nMuutke pealkirja allpool menüüs Pealkirjade menüü…\nTippimise ajal: Alt+Enter lisab selle kursori rea alla, Ctrl+Alt+Enter alustab seal ka uut veergu
+321	Lõikelaud pole siin saadaval; kasutage selle asemel Ctrl+C.
+322	Brauser ei lubanud lõikelauda lugeda. Klõpsake tekstis ja vajutage selle asemel Ctrl+V.
+323	Lõikelaual pole kleebitavat teksti.
+332	Tekstifail
+334	Seda faili muudeti väljaspool rakendust pärast seda, kui selle avasite, uuesti laadisite või salvestasite.\nUue versiooni laadimiseks klõpsake ikooni (teie salvestamata muudatused asendataks).
+335	Seda faili muudeti väljaspool rakendust pärast seda, kui selle avasite, uuesti laadisite või salvestasite.\nUue versiooni laadimiseks klõpsake ikooni.
+336	Salvestamata muudatused
+337	Valige selle faili avamiseks muu programm (Windowsi „Ava rakendusega”)
+338	Salvestage see fail esmalt: seda pole veel teie arvutis
+339	Näita seda faili failihalduris
+340	Rakendus ei tea, millises kaustas see fail on
+341	Nimeta see fail kettal ümber
+342	Muuda nime, millega uus fail salvestatakse
+343	Loe fail kettalt uuesti (toob teistes programmides tehtud muudatused)
+344	Lülituge esmalt sellele vahekaardile
+346	Seda faili pole veel teie arvutisse salvestatud, seega pole midagi uuesti laadida.
+347	Uus failinimi
+350	Lähtesta vaate sätted
+351	lohistatud
+355	Hiljutisi faile pole
+356	Tühjenda hiljutised failid
+357	Hiljutised failid tühjendati.
+358	Seda faili ei saanud avada.
+359	Tekstifailid
+360	Seda faili ei saanud lugeda.
+362	Sees
+363	Fondi suuruse samm nuppudele A− / A+
+364	1 (vaikimisi)
+365	Kerimishüppe asukoht (vasakust servast)
+366	Kuhu vaade paigutab veeru joone, kui see teie eest kerib: kui tippimine või klaviatuuriga tehtud piir alustab uut veergu, kui tagasivõtmine või uuesti tegemine viib kursori ekraanilt välja ja kui avatakse uus fail.\n0% = vasak serv, 50% = ekraani keskkoht. Kogu rakenduse säte.
+367	Juhtriba ja kerimisriba läbipaistmatus
+368	Looge, muutke ja valige oma pealkirju
+372	Peida asendamine
+373	Avage esmalt fail.
+374	Ava rakendusega
+375	{n}. peatükk
+376	{n}. osa

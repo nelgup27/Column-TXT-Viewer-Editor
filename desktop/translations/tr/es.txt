@@ -1,0 +1,352 @@
+0	Deshacer cambio de vista
+1	Rehacer cambio de vista
+2	Abrir archivos
+3	Archivo nuevo, abrir un archivo o archivos recientes
+4	Menú de pestaña nueva
+5	Abrir un archivo TXT
+6	Abrir archivo TXT
+7	Crear un archivo de texto nuevo y vacío
+8	Nuevo
+9	Guardar (Ctrl+S)\nClic derecho: Guardar como…
+10	Guardar
+11	Guardar como… (Ctrl+Mayús+S)
+12	Guardar como
+13	Buscar… (Ctrl+F)
+14	Buscar
+15	Reemplazar… (Ctrl+Mayús+F)
+16	Reemplazar
+17	Ir a la línea… (Ctrl+G)
+18	Ir a la línea
+19	Ningún archivo cargado
+20	Ancho máx. de columna
+21	Fuente
+22	Espacio
+23	Activar o desactivar el ajuste de línea en todas las columnas (el botón ↩ de cada columna tiene prioridad)
+24	Ajuste de línea
+25	global
+26	No
+27	Reducir el tamaño de fuente (clic derecho para cambiar el paso)
+28	Aumentar el tamaño de fuente (clic derecho para cambiar el paso)
+29	Tipo de letra
+30	Buscar encabezados en el texto y añadir un salto de columna en cada uno (elige qué tipos de encabezados)
+31	Salto automático…
+32	Ocultar números de columna, divisores, botones y líneas de salto, la barra de desplazamiento y la barra de información inferior (Ctrl+Tab)
+33	Vista limpia: No
+38	Ajustes de toda la app
+39	Lee a lo largo de columnas
+40	Abre un archivo de texto con el botón + de arriba (o Ctrl+O), o arrástralo a la ventana. El texto baja por cada columna y continúa en la siguiente. Todas las columnas comparten un ancho, fijado por el texto más ancho, hasta el ancho máximo que elijas. Una columna que redimensionas conserva su propio ancho.
+41	Tu vista nunca cambia tu archivo.
+42	Los cambios de texto (escribir, cortar, pegar, añadir un encabezado) son lo único que Guardar escribe en el archivo, y tienen su propio deshacer: Ctrl+Z / Ctrl+Y. Los cambios de vista (anchos de columna, saltos de columna, ajuste de línea, tipo de letra, tamaño de fuente, espacio) solo cambian cómo se muestra el archivo. Tienen un deshacer aparte, Ctrl+Mayús+Z / Ctrl+Mayús+Y, nunca se guardan en el archivo y se recuerdan para cada archivo solo en los datos propios de la app en este equipo.
+43	Haz clic en cualquier parte del texto para editar esa columna; luego haz clic en otro sitio o pulsa Esc para terminar. Haz clic derecho en un punto para empezar ahí una columna nueva. Guarda con el botón Guardar o Ctrl+S.
+44	Arrastra el borde derecho de una columna para cambiar su tamaño. Haz clic derecho en el borde de una columna para restaurar el ancho automático o quitar un salto de columna. Un borde grueso marca una columna que redimensionaste; un borde discontinuo marca un salto de columna. Activa o desactiva el ajuste de línea en la barra de herramientas. Pellizca el panel táctil o mantén Ctrl y desplaza para cambiar el tamaño de fuente. Usa la barra de desplazamiento horizontal, Mayús + rueda del ratón o las flechas izquierda y derecha para moverte entre columnas.
+45	Columnas de texto desplazables
+46	Listo
+47	Clic: restablecer esta columna al ancho automático\nMantener: restablecer todas las columnas al ancho automático
+48	Restablecer ancho de columna
+49	Clic: quitar el salto de columna en esta línea\nMantener: quitar todos los saltos de columna
+50	Quitar salto de columna
+51	Guardar como…
+52	Reabrir archivos de la última sesión
+53	Archivo nuevo
+54	Abrir archivo…
+55	Archivos recientes
+56	Abrir con otra app…
+57	Cambiar nombre…
+58	Abrir carpeta contenedora
+59	Volver a cargar el archivo del disco
+60	Añadir un salto de columna en cada encabezado, con los tipos de encabezado predeterminados (sin diálogo)
+61	Salto automático
+62	Restablecer todos los ajustes de vista de este archivo
+63	Acerca de
+64	Cerrar (Esc)
+65	Cerrar
+66	Versión
+67	Lee y edita archivos de texto sin formato dispuestos en columnas, como las páginas de un libro: el texto baja por una columna y sigue en la siguiente, y lo recorres desplazándote de lado. Puedes fijar anchos de columna, el ajuste de línea por archivo o por columna, empezar columnas nuevas donde quieras (o en cada encabezado) y añadir tus propios encabezados.
+68	Todo ocurre en tu equipo. La app funciona sin conexión y tus archivos nunca se suben.
+69	© 2026 Column TXT Viewer & Editor.
+70	Atajos
+71	Solo los propios de esta app. Los habituales (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C, etc.) funcionan como esperas.
+72	Columnas y encabezados (al editar una columna)
+73	Empezar una columna nueva en el cursor
+74	Empezar una columna nueva al principio de la línea
+75	Añadir tu encabezado debajo de esta línea
+76	Empezar una columna nueva y añadir tu encabezado
+77	Terminar de editar la columna
+78	Vista
+79	Deshacer / rehacer un cambio de vista (anchos, ajuste, saltos, tamaños), aparte del deshacer del texto
+80	Vista limpia sí / no
+81	Ratón
+82	Clic derecho en el texto
+83	Saltos de columna, Añadir encabezado, Menú de encabezados
+84	Clic derecho en una línea de columna
+85	Restablecer ancho, quitar un salto
+86	Arrastrar una línea de columna
+87	Cambiar el tamaño de la columna
+88	Mantener pulsado un botón o elemento de menú
+89	Su acción «Mantener» (indicada en su información)
+90	Clic derecho en una pestaña
+91	Abrir con, cambiar nombre, carpeta, volver a cargar, salto automático, restablecer vista
+92	Clic derecho en la barra de control
+93	Opacidad de la barra y de la barra de desplazamiento
+94	Clic derecho en A− / A+
+95	Paso del tamaño de fuente
+96	¿Guardar los cambios?
+97	No guardar
+98	Cancelar
+99	Añadir encabezado
+100	Cancelar: cerrar y deshacer los cambios (Esc)
+101	Elige uno de tus encabezados. «Añadir encabezado» en el menú del clic derecho lo añade enseguida debajo de esa línea (mantenlo pulsado para empezar también una columna nueva en el encabezado). Vuelve aquí cuando quieras con «Menú de encabezados…» en el menú del clic derecho.
+102	Crear un encabezado
+103	Empezar con:
+104	Ancho completo:
+105	Longitud de las series {fill}
+106	Ajustes de relleno:
+107	Ancho de columna
+108	Cantidad fija
+109	Caracteres en cada serie {fill}
+110	Caracteres en cada serie de relleno
+111	caracteres cada una
+112	Número para el próximo encabezado {n} de este archivo:
+113	auto
+114	Déjalo vacío para seguir contando desde el encabezado de arriba. Los encabezados posteriores siguen contando desde este.
+115	Texto del encabezado
+116	Escribe el encabezado o empieza con uno de arriba. {n} se convierte en el número del encabezado; {fill:=} repite = hasta el ancho actual de la columna, {fill:=:10} pone 10.
+117	Añadir a la lista →
+118	Tus encabezados
+119	Conservar los cambios y cerrar
+120	Guardar y cerrar
+121	Añadir el encabezado elegido debajo de la línea (pasa a ser el encabezado que añade «Añadir encabezado»)
+122	Añadir
+123	Añadir saltos de columna en los encabezados
+124	Marca los tipos de líneas que cuentan como encabezados. Cada uno empieza una columna nueva.
+125	Seleccionar todo
+126	Definir un tipo de encabezado nuevo
+127	Nombre
+128	Nombre (opcional)
+129	Cómo coincidir
+130	La línea empieza por
+131	La línea contiene
+132	La línea entera es
+133	Expresión regular
+134	Texto o patrón
+135	p. ej. Episodio, ***, Día
+136	Coincidir mayúsculas y minúsculas
+137	Añadir tipo
+138	Quitar primero los saltos de columna existentes de este archivo
+139	Añadir saltos
+140	Mostrar reemplazar (Ctrl+Mayús+F)
+141	Mostrar reemplazar
+142	Coincidencia anterior (Mayús+Intro)
+143	Coincidencia anterior
+144	Coincidencia siguiente (Intro)
+145	Coincidencia siguiente
+146	Reemplazar con
+147	Reemplazar esta coincidencia (Intro)
+148	Reemplazar todas las coincidencias (Ctrl+Alt+Intro)
+149	Reemplazar todo
+150	Saltar columna al principio de la línea
+151	Saltar columna aquí
+152	Crea, edita y elige tus encabezados, y fija el próximo número {n}
+153	Menú de encabezados…
+154	Cortar
+155	Copiar
+156	Pegar
+157	Deshacer
+158	Rehacer
+159	Seleccionar todo
+160	one={n} carácter|other={n} caracteres
+161	one={n} columna|other={n} columnas
+162	one={n} salto de columna|other={n} saltos de columna
+163	one=Añadir {n} salto de columna|other=Añadir {n} saltos de columna
+164	one=Quitar {n} salto de columna|other=Quitar {n} saltos de columna
+165	one={n} carácter seleccionado|other={n} caracteres seleccionados
+166	one=Se añadió {n} salto de columna en los encabezados (saltos antiguos quitados)|other=Se añadieron {n} saltos de columna en los encabezados (saltos antiguos quitados)
+167	one=Se añadió {n} salto de columna en los encabezados|other=Se añadieron {n} saltos de columna en los encabezados
+168	one={n} encontrado|other={n} encontrados
+169	one=Se añadirá {n} salto de columna, que sustituye a los existentes.|other=Se añadirán {n} saltos de columna, que sustituyen a los existentes.
+170	one=Se añadirá {n} salto de columna.|other=Se añadirán {n} saltos de columna.
+171	one=No hay encabezados seleccionados; se quitará {n} salto existente.|other=No hay encabezados seleccionados; se quitarán {n} saltos existentes.
+172	one={n} carácter cortado|other={n} caracteres cortados
+173	one={n} carácter copiado|other={n} caracteres copiados
+174	one={n} carácter pegado|other={n} caracteres pegados
+175	one=Se reabrió {n} archivo de la última sesión.|other=Se reabrieron {n} archivos de la última sesión.
+176	one={n} coincidencia reemplazada (Ctrl+Z deshace)|other={n} coincidencias reemplazadas (Ctrl+Z deshace)
+177	Arrastra para cambiar el tamaño de esta columna
+178	Cambiar el tamaño de la columna {col}
+179	Clic: restablecer esta columna al ancho automático\nMantener: restablecer todas las columnas
+180	Restablecer la columna {col} al ancho automático
+181	El ajuste de línea está activado en esta columna (clic para desactivarlo)\nMantener: todas las columnas vuelven a seguir el ajuste de línea de la barra de herramientas
+182	El ajuste de línea está desactivado en esta columna (clic para activarlo)\nMantener: todas las columnas vuelven a seguir el ajuste de línea de la barra de herramientas
+183	Activar o desactivar el ajuste de línea de la columna {col}
+184	Ajuste de línea restablecido en todas las columnas (activado)
+185	Ajuste de línea restablecido en todas las columnas (desactivado)
+186	Clic: quitar este salto de columna\nMantener: quitar todos los saltos de columna
+187	Quitar el salto de columna antes de la columna {col}
+188	La columna {col} está oculta porque solo tiene líneas en blanco
+189	Las columnas {cols} están ocultas porque solo tienen líneas en blanco
+190	Arrastra para cambiar el tamaño de esta columna.\nClic derecho para ver opciones.
+191	Puntero: línea {line}
+192	Cursor: línea {line}, col. {col}
+193	({n} vacías ocultas)
+194	cambios sin guardar
+195	Tamaño de fuente
+196	Espacio entre columnas
+197	Ancho máx. de columna
+198	Ajuste de línea de la columna
+199	Mover saltos de columna
+200	Solo cambios de vista (fuente, tipo de letra, espacio, anchos, ajuste de línea, saltos de columna).\nLas ediciones de texto usan Ctrl+Z / Ctrl+Y.
+201	Deshacer cambio de vista: {what}
+202	Deshacer cambio de vista (nada que deshacer)
+203	Rehacer cambio de vista: {what}
+204	Rehacer cambio de vista (nada que rehacer)
+205	Editar la columna {col}
+206	Editando la columna {col}
+207	haz clic fuera o pulsa Esc para terminar · Ctrl+Intro salta la columna aquí · Ctrl+Mayús+Intro la salta al principio de la línea · Alt+Intro añade un encabezado debajo de esta línea · Ctrl+Alt+Intro: saltar aquí y añadir encabezado
+208	Ir a la línea (1–{max})
+209	Ctrl+C copia · Ctrl+X corta · Supr elimina · escribe para reemplazar
+210	el botón ↶ de la barra de título lo deshace
+211	Primera coincidencia: {text}
+212	No hay líneas de este tipo en este archivo
+213	Tus tipos de encabezado
+214	(coincidir mayúsculas y minúsculas)
+215	(no válido)
+216	No hay saltos nuevos con estos tipos de encabezado.
+217	Encabezado
+218	Ctrl+Z deshace
+219	ENCABEZADO
+220	Capítulo
+221	Parte
+222	Aún no hay encabezados: añade uno a la lista.
+223	Cada serie {fill} tiene {count} caracteres, sea cual sea el ancho de la columna. Se escribe {fill:-:{count}}.
+224	Solo coincide con el ancho de la columna donde lo añades, medido al añadirlo. No cambia de tamaño después.
+225	«Añadir encabezado» ahora añade: {header}
+226	No se pudo guardar: {error}
+227	Se descargó en lugar de guardarse en su sitio porque {reason}.
+228	{name} tiene cambios sin guardar. ¿Quieres guardarlos antes de cerrar?
+229	Este archivo tiene cambios sin guardar. ¿Quieres guardarlos antes de cerrar?
+230	Cerrar {name}
+231	Este archivo se movió, se renombró o se eliminó fuera de la app.\nUsa Guardar como para conservar el texto que se ve aquí.
+232	{name} tiene cambios sin guardar. La otra app abrirá la última versión guardada. ¿Continuar?
+233	Buscando {name} en tu equipo…
+234	Elige una app para abrir {name}.
+235	No se pudo mostrar Abrir con: {error}
+236	¿Volver a cargar {name} del disco? Tus cambios sin guardar se reemplazarán (Ctrl+Z los recupera).
+237	No se pudo volver a cargar {name}: {error}
+238	{name} ya está actualizado
+239	{name} se volvió a cargar del disco
+240	«{name}» no se puede usar como nombre de archivo (no puede estar vacío ni contener \ / : * ? " < > |).
+241	No se pudo cambiar el nombre de {name}: {error}
+242	{old} pasó a llamarse {name}
+243	No se pudo abrir la carpeta: {error}
+244	este archivo
+245	No se pudo abrir {name}: {error}
+246	Reabrir archivos de la última sesión ({n})
+247	Se reabrieron {ok} de {total} archivos; {failed} no se pudieron abrir.
+248	no encontrado
+249	Quitar de archivos recientes
+250	Quitar {name} de archivos recientes
+251	No se pudo abrir ese archivo: {error}
+252	No se pudo leer {name}.
+253	Tamaño de fuente {size}px
+254	Paso del tamaño de fuente: {size}px
+255	Ancho máx. de columna: {px} px ({pct} %)\nEl ancho máximo que puede tener una columna. Las columnas que redimensionaste conservan su propio ancho.\nArrastra para cambiarlo.
+256	Tamaño de fuente: {px} px\nArrastra para cambiarlo. También sirven Ctrl+rueda o pellizcar el panel táctil; clic derecho en A− / A+ para elegir el paso.
+257	Espacio entre columnas: {px} px\nArrastra para cambiarlo.
+258	Idioma
+259	Automático (idioma del equipo)
+260	No se pudo abrir el archivo: {error}
+261	{i} de {total}
+262	Sin resultados
+263	1 coincidencia reemplazada
+264	Estado del ancho: Redimensionada por ti
+265	Estado del ancho: Ancho automático compartido
+266	Estado del ancho: Mismo ancho que la columna desde la que continúa el texto
+267	Estado del salto: Un salto de columna empieza la columna siguiente
+268	Estado del salto: Sin salto
+269	ajuste de línea activado
+270	ajuste de línea desactivado
+271	Ajuste de línea activado
+272	Ajuste de línea desactivado
+273	No hay ningún cambio de vista que deshacer
+274	No hay ningún cambio de vista que rehacer
+275	Nada que deshacer
+276	Nada que rehacer
+277	Se añadió un encabezado y se empezó ahí una columna nueva
+278	Se añadió un encabezado
+279	Guardado
+280	{name} guardado
+281	{name} descargado
+282	Ajustes de vista de {name} restablecidos a los valores predeterminados y saltos de columna quitados
+283	Ajustes de vista de {name} restablecidos a los valores predeterminados
+284	Vista limpia: Sí
+285	Todas las columnas restablecidas al ancho automático
+286	Ir
+287	Esta columna está vacía: escribe algo en ella antes de empezar una columna nueva.
+288	Este es el principio del texto: no puede empezar una columna nueva antes.
+289	Esta línea ya empieza su columna: no hay nada encima en la columna que separar.
+290	Solo hay espacio vacío por encima de este punto en la columna: un salto aquí dejaría una columna vacía.
+291	Un salto de columna no puede ir justo al principio ni al final del texto.
+292	Añadir salto de columna
+293	Líneas subrayadas con === o ---
+294	Líneas que empiezan por Chapter, Part, Section, Book, Act, Scene, Prologue y palabras parecidas
+295	Encabezados numerados, como «1. Introducción» o «IV. El final»
+296	Líneas cortas EN MAYÚSCULAS
+297	Líneas cortas tipo título que están solas entre líneas en blanco
+298	Líneas vacías (una columna empieza en el primer texto tras cada línea vacía)
+299	No se encontraron encabezados donde saltar.
+300	Primero abre un archivo y luego busca sus encabezados.
+301	Empieza por
+302	Contiene
+303	No seleccionar ninguno
+304	Guardar tipo
+305	Escribe el texto o patrón que tiene una línea de encabezado.
+306	Esa expresión regular no es válida.
+307	p. ej. ^Día \d+$
+308	Quitar todos los saltos de columna
+309	Se quitaron todos los saltos de columna
+310	Empieza tu encabezado con esto. Las líneas se ajustan al ancho actual de la columna donde lo añades y conservan esa longitud después.
+311	Empieza tu encabezado con esto
+312	Añadir encabezado
+313	Escribe primero el encabezado (o empieza con uno de los tipos de arriba).
+314	Guardar cambios
+315	Menú de encabezados
+316	Primero crea un encabezado y luego elígelo.
+317	Haz clic derecho en una línea de texto para elegir dónde empieza la columna nueva
+318	Haz clic derecho en una línea de texto para elegir dónde va el encabezado
+319	Clic: elegir o crear el encabezado que se añadirá (aún no tienes encabezado predeterminado)
+320	Clic: añadir el encabezado elegido debajo de esta línea\nMantener: empezar una columna nueva y añadir ahí el encabezado\nCambia el encabezado con Menú de encabezados… abajo\nAl escribir: Alt+Intro lo añade debajo de la línea del cursor, Ctrl+Alt+Intro también empieza ahí una columna nueva
+321	El portapapeles no está disponible aquí; usa Ctrl+C.
+322	El navegador no permitió leer el portapapeles. Haz clic en el texto y pulsa Ctrl+V.
+323	El portapapeles no tiene texto para pegar.
+332	Archivo de texto
+334	Este archivo cambió fuera de la app desde que lo abriste, lo volviste a cargar o lo guardaste.\nHaz clic en este icono para cargar la versión nueva (tus cambios sin guardar se reemplazarían).
+335	Este archivo cambió fuera de la app desde que lo abriste, lo volviste a cargar o lo guardaste.\nHaz clic en este icono para cargar la versión nueva.
+336	Cambios sin guardar
+337	Elegir otro programa para abrir este archivo («Abrir con» de Windows)
+338	Guarda primero este archivo: aún no está en tu equipo
+339	Mostrar este archivo en el Explorador de archivos
+340	La app no sabe en qué carpeta está este archivo
+341	Cambiar el nombre de este archivo en el disco
+342	Cambiar el nombre con el que se guardará este archivo nuevo
+343	Volver a leer el archivo del disco (recoge los cambios hechos en otros programas)
+344	Primero cambia a esta pestaña
+346	Este archivo aún no está guardado en tu equipo, así que no hay nada que volver a cargar.
+347	Nombre del archivo nuevo
+350	Restablecer ajustes de vista
+351	arrastrado
+355	No hay archivos recientes
+356	Borrar archivos recientes
+357	Archivos recientes borrados.
+358	No se pudo abrir ese archivo.
+359	Archivos de texto
+360	No se pudo leer ese archivo.
+362	Sí
+363	Paso del tamaño de fuente para A− / A+
+364	1 (predeterminado)
+365	Posición del salto de desplazamiento (desde el borde izquierdo)
+366	Dónde coloca la vista la línea de una columna cuando se desplaza por ti: cuando al escribir o con un salto de teclado empieza una columna nueva, cuando deshacer o rehacer saca el cursor de la pantalla y cuando se abre un archivo nuevo.\n0 % = el borde izquierdo, 50 % = el centro de la pantalla. Ajuste de toda la app.
+367	Opacidad de la barra de control y de la barra de desplazamiento
+368	Crea, edita y elige tus encabezados
+372	Ocultar reemplazar
+373	Primero abre un archivo.
+374	Abrir con

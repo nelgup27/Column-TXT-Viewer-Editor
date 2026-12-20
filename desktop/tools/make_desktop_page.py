@@ -9,6 +9,8 @@ if dist.exists(): shutil.rmtree(dist)
 dist.mkdir(parents=True)
 for f in ['icon-192.png', 'icon-512.png', 'icon.ico']:
     shutil.copy(src / f, dist / f)
+if (src / 'lang').is_dir():  # interface translations, loaded by the page as lang/<code>.js
+    shutil.copytree(src / 'lang', dist / 'lang')
 html = (src / 'index.html').read_text(encoding='utf-8')
 m = re.search(r"const APP_VERSION = '([^']+)';", html)
 version = m.group(1) + '-desktop'

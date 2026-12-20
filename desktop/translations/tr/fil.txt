@@ -1,0 +1,354 @@
+0	I-undo ang pagbabago sa view
+1	I-redo ang pagbabago sa view
+2	Magbukas ng mga file
+3	Bagong file, magbukas ng file, o mga kamakailang file
+4	Menu ng bagong tab
+5	Magbukas ng TXT file
+6	Buksan ang TXT file
+7	Magsimula ng bago at walang lamang text file
+8	Bago
+9	I-save (Ctrl+S)\nRight-click: I-save bilang…
+10	I-save
+11	I-save bilang… (Ctrl+Shift+S)
+12	I-save bilang
+13	Hanapin… (Ctrl+F)
+14	Hanapin
+15	Palitan… (Ctrl+Shift+F)
+16	Palitan
+17	Pumunta sa linya… (Ctrl+G)
+18	Pumunta sa linya
+19	Walang naka-load na file
+20	Max na lapad ng column
+21	Font
+22	Pagitan
+23	I-on o i-off ang word wrap sa bawat column (nangingibabaw ang sariling ↩ button ng bawat column)
+24	Global
+25	word wrap
+26	Off
+27	Paliitin ang font (i-right-click para baguhin ang hakbang)
+28	Palakihin ang font (i-right-click para baguhin ang hakbang)
+29	Typeface
+30	Hanapin ang mga heading sa text at magdagdag ng column break sa bawat isa (piliin kung anong uri ng heading)
+31	Auto break…
+32	Itago ang mga numero ng column, divider, button at break line, ang scrollbar at ang info bar sa ibaba (Ctrl+Tab)
+33	Malinis na view: Off
+38	Mga Setting ng Buong App
+39	Magbasa sa mga column
+40	Magbukas ng plain text file gamit ang + button sa itaas (o Ctrl+O), o i-drag ito sa window. Dumadaloy ang text pababa sa bawat column, saka nagpapatuloy sa susunod. Iisa ang lapad ng lahat ng column, batay sa pinakamalapad na text, hanggang sa napili mong max na lapad. Pinananatili ng column na binago mo ang laki ang sarili nitong lapad.
+41	Hindi kailanman binabago ng view ang iyong file.
+42	Ang mga pagbabago sa text (pag-type, pag-cut, pag-paste, pagdagdag ng heading) lang ang isinusulat ng I-save sa file, at may sarili silang undo: Ctrl+Z / Ctrl+Y. Ang mga pagbabago sa view (lapad ng column, column break, word wrap, typeface, laki ng font, pagitan) ay nagbabago lang kung paano ipinapakita ang file. May hiwalay silang undo, Ctrl+Shift+Z / Ctrl+Shift+Y, hindi kailanman sine-save sa file, at tinatandaan para sa bawat file sa sariling data lang ng app sa computer na ito.
+43	Mag-click kahit saan sa text para i-edit ang column na iyon, saka mag-click sa ibang lugar o pindutin ang Esc para matapos. Mag-right-click sa isang lugar para magsimula ng bagong column doon. Mag-save gamit ang Save button o Ctrl+S.
+44	I-drag ang kanang gilid ng anumang column para baguhin ang laki nito. Mag-right-click sa gilid ng column para ibalik ang awtomatikong lapad o alisin ang column break. Ang makapal na gilid ay column na binago mo ang laki; ang putol-putol na gilid ay column break. I-on o i-off ang word wrap sa toolbar. Mag-pinch sa touchpad o pindutin nang matagal ang Ctrl at mag-scroll para baguhin ang laki ng font. Gamitin ang pahalang na scrollbar, Shift + mouse wheel, o ang kaliwa at kanang arrow key para lumipat sa pagitan ng mga column.
+45	Mga column ng text na nai-scroll
+46	Handa
+47	Click: ibalik ang column na ito sa awtomatikong lapad\nHold: ibalik ang bawat column sa awtomatikong lapad
+48	I-reset ang lapad ng column
+49	Click: alisin ang column break sa linyang ito\nHold: alisin ang bawat column break
+50	Alisin ang column break
+51	I-save bilang…
+52	Buksan muli ang mga file mula sa huling session
+53	Bagong file
+54	Magbukas ng file…
+55	Mga kamakailang file
+56	Buksan gamit ang ibang app…
+57	Palitan ang pangalan…
+58	Buksan ang folder na naglalaman nito
+59	I-reload ang file mula sa disk
+60	Magdagdag ng column break sa bawat heading, gamit ang mga default na uri ng heading (walang dialog)
+61	Auto break
+62	I-reset ang lahat ng setting ng view para sa file na ito
+63	Tungkol dito
+64	Isara (Esc)
+65	Isara
+66	Bersyon
+67	Nagbabasa at nag-e-edit ng mga plain text file na nakaayos sa mga column, gaya ng mga pahina ng libro: dumadaloy ang text pababa sa isang column at tuloy sa susunod, at nag-i-scroll ka patagilid. Maaari mong itakda ang lapad ng mga column, ang word wrap bawat file o bawat column, magsimula ng bagong column kahit saan (o sa bawat heading), at magdagdag ng sarili mong mga heading.
+68	Nangyayari ang lahat sa iyong computer. Gumagana ang app nang offline at hindi kailanman ina-upload ang iyong mga file.
+69	© 2026 Column TXT Viewer & Editor.
+70	Mga shortcut
+71	Iyong mga natatangi lang sa app na ito. Gumagana ang mga karaniwan (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C at iba pa) gaya ng inaasahan mo.
+72	Mga column at heading (habang nag-e-edit ng column)
+73	Magsimula ng bagong column sa cursor
+74	Magsimula ng bagong column sa simula ng linya
+75	Idagdag ang iyong heading sa ilalim ng linyang ito
+76	Magsimula ng bagong column at idagdag ang iyong heading
+77	Tapusin ang pag-edit ng column
+78	View
+79	I-undo / i-redo ang pagbabago sa view (lapad, wrap, break, laki), hiwalay sa undo ng text
+80	Malinis na view on / off
+81	Mouse
+82	I-right-click ang text
+83	Column break, Magdagdag ng heading, Menu ng heading
+84	I-right-click ang linya ng column
+85	I-reset ang lapad, alisin ang break
+86	I-drag ang linya ng column
+87	Baguhin ang laki ng column
+88	Pindutin nang matagal ang button o menu item
+89	Ang "Hold" na aksyon nito (makikita sa tooltip)
+90	I-right-click ang tab
+91	Buksan gamit, palitan ang pangalan, folder, i-reload, auto break, i-reset ang view
+92	I-right-click ang control bar
+93	Opacity ng bar at scrollbar
+94	I-right-click ang A− / A+
+95	Hakbang ng laki ng font
+96	I-save ang mga pagbabago?
+97	Huwag i-save
+98	Kanselahin
+99	Magdagdag ng heading
+100	Kanselahin: isara at i-undo ang mga pagbabago (Esc)
+101	Pumili ng isa sa iyong mga heading. Ang "Magdagdag ng heading" sa right-click menu ay agad na idadagdag ito sa ilalim ng linyang iyon (pindutin nang matagal para magsimula rin ng bagong column sa heading). Bumalik dito anumang oras gamit ang "Menu ng heading…" sa right-click menu.
+102	Gumawa ng heading
+103	Magsimula sa:
+104	Buong lapad:
+105	Gaano kahaba ang mga {fill} run
+106	Mga setting ng fill:
+107	Lapad ng column
+108	Itakda ang bilang
+109	Mga character sa bawat {fill} run
+110	Mga character sa bawat fill run
+111	character bawat isa
+112	Numero para sa susunod na {n} heading sa file na ito:
+113	auto
+114	Iwanang walang laman para ituloy ang bilang mula sa heading sa itaas. Itutuloy ng mga susunod na heading ang bilang mula rito.
+115	Text ng heading
+116	I-type ang heading, o magsimula sa isa sa itaas. Ang {n} ang magiging numero ng heading; inuulit ng {fill:=} ang = hanggang sa lapad ng kasalukuyang column, gumagawa ang {fill:=:10} ng 10.
+117	Idagdag sa listahan →
+118	Iyong mga heading
+119	Panatilihin ang mga pagbabago at isara
+120	I-save at Isara
+121	Idagdag ang napiling heading sa ilalim ng linya (ito ang magiging heading na idinadagdag ng "Magdagdag ng heading")
+122	Idagdag
+123	Magdagdag ng mga column break sa mga heading
+124	Lagyan ng tsek ang mga uri ng linyang itinuturing na heading. Bawat isa ay nagsisimula ng bagong column.
+125	Piliin lahat
+126	Magtakda ng bagong uri ng heading
+127	Pangalan
+128	Pangalan (opsyonal)
+129	Paano itutugma
+130	Nagsisimula ang linya sa
+131	Naglalaman ang linya ng
+132	Ang buong linya ay
+133	Regular expression
+134	Text o pattern
+135	hal. Episode, ***, Araw
+136	Itugma ang case
+137	Idagdag ang uri
+138	Alisin muna ang mga kasalukuyang column break ng file na ito
+139	Magdagdag ng mga break
+140	Ipakita ang palitan (Ctrl+Shift+F)
+141	Ipakita ang palitan
+142	Nakaraang tugma (Shift+Enter)
+143	Nakaraang tugma
+144	Susunod na tugma (Enter)
+145	Susunod na tugma
+146	Palitan ng
+147	Palitan ang tugmang ito (Enter)
+148	Palitan ang bawat tugma (Ctrl+Alt+Enter)
+149	Palitan lahat
+150	I-break ang column sa simula ng linya
+151	I-break ang column dito
+152	Gumawa, mag-edit at pumili ng iyong mga heading, at itakda ang susunod na {n} numero
+153	Menu ng heading…
+154	I-cut
+155	Kopyahin
+156	I-paste
+157	I-undo
+158	I-redo
+159	Piliin Lahat
+160	one={n} character|other={n} character
+161	one={n} column|other={n} column
+162	one={n} column break|other={n} column break
+163	one=Magdagdag ng {n} column break|other=Magdagdag ng {n} column break
+164	one=Alisin ang {n} column break|other=Alisin ang {n} column break
+165	one={n} character ang napili|other={n} character ang napili
+166	one=Nagdagdag ng {n} column break sa mga heading (inalis ang mga lumang break)|other=Nagdagdag ng {n} column break sa mga heading (inalis ang mga lumang break)
+167	one=Nagdagdag ng {n} column break sa mga heading|other=Nagdagdag ng {n} column break sa mga heading
+168	one={n} ang nahanap|other={n} ang nahanap
+169	one={n} column break ang idadagdag, papalitan ang mga kasalukuyan.|other={n} column break ang idadagdag, papalitan ang mga kasalukuyan.
+170	one={n} column break ang idadagdag.|other={n} column break ang idadagdag.
+171	one=Walang napiling heading; aalisin ang {n} kasalukuyang break.|other=Walang napiling heading; aalisin ang {n} kasalukuyang break.
+172	one=Na-cut ang {n} character|other=Na-cut ang {n} character
+173	one=Nakopya ang {n} character|other=Nakopya ang {n} character
+174	one=Na-paste ang {n} character|other=Na-paste ang {n} character
+175	one=Muling nabuksan ang {n} file mula sa huling session.|other=Muling nabuksan ang {n} file mula sa huling session.
+176	one=Napalitan ang {n} tugma (ina-undo ng Ctrl+Z)|other=Napalitan ang {n} tugma (ina-undo ng Ctrl+Z)
+177	I-drag para baguhin ang laki ng column na ito
+178	Baguhin ang laki ng column {col}
+179	Click: ibalik ang column na ito sa awtomatikong lapad\nHold: i-reset ang bawat column
+180	Ibalik ang column {col} sa awtomatikong lapad
+181	Naka-on ang word wrap sa column na ito (i-click para i-off)\nHold: susundin muli ng bawat column ang setting ng Word wrap sa toolbar
+182	Naka-off ang word wrap sa column na ito (i-click para i-on)\nHold: susundin muli ng bawat column ang setting ng Word wrap sa toolbar
+183	I-toggle ang word wrap para sa column {col}
+184	Na-reset ang word wrap para sa lahat ng column (on)
+185	Na-reset ang word wrap para sa lahat ng column (off)
+186	Click: alisin ang column break na ito\nHold: alisin ang bawat column break
+187	Alisin ang column break bago ang column {col}
+188	Nakatago ang column {col} dahil mga blangkong linya lang ang laman nito
+189	Nakatago ang mga column {cols} dahil mga blangkong linya lang ang laman nila
+190	I-drag para baguhin ang laki ng column na ito.\nI-right-click para sa mga opsyon.
+191	Hover: linya {line}
+192	Cursor: linya {line}, col {col}
+193	({n} blangkong nakatago)
+194	may hindi na-save na pagbabago
+195	Laki ng font
+196	Pagitan ng column
+197	Max na lapad ng column
+198	Word wrap ng column
+199	Ilipat ang mga column break
+200	Mga pagbabago lang sa view (font, typeface, pagitan, lapad, word wrap, column break).\nGumagamit ng Ctrl+Z / Ctrl+Y ang pag-edit ng text.
+201	I-undo ang pagbabago sa view: {what}
+202	I-undo ang pagbabago sa view (walang ma-undo)
+203	I-redo ang pagbabago sa view: {what}
+204	I-redo ang pagbabago sa view (walang ma-redo)
+205	I-edit ang column {col}
+206	Ine-edit ang column {col}
+207	mag-click sa labas o pindutin ang Esc para matapos · Ctrl+Enter: i-break ang column dito · Ctrl+Shift+Enter: i-break sa simula ng linya · Alt+Enter: magdagdag ng heading sa ilalim ng linyang ito · Ctrl+Alt+Enter: i-break dito at magdagdag ng heading
+208	Pumunta sa linya (1–{max})
+209	Ctrl+C kopyahin · Ctrl+X i-cut · Delete nag-aalis · mag-type para palitan
+210	ina-undo ng ↶ button sa title bar
+211	Unang tugma: {text}
+212	Walang linyang ganitong uri sa file na ito
+213	Iyong mga uri ng heading
+214	(itugma ang case)
+215	(hindi wasto)
+216	Walang bagong break sa mga uri ng heading na ito.
+217	Heading
+218	Ina-undo ng Ctrl+Z
+219	HEADING
+220	Kabanata
+221	Bahagi
+222	Wala pang heading: magdagdag ng isa sa listahan.
+223	Ang bawat {fill} run ay may habang {count} character, anuman ang lapad ng column. Isinusulat bilang {fill:-:{count}}.
+224	Tumutugma lang sa lapad ng column kung saan mo ito idinagdag, sinukat noong idinagdag mo. Hindi na ito magbabago ng laki.
+225	Ang idinadagdag na ngayon ng "Magdagdag ng heading": {header}
+226	Hindi ma-save: {error}
+227	Na-download sa halip na i-save sa lugar dahil {reason}.
+228	May hindi na-save na pagbabago ang {name}. Gusto mo ba itong i-save bago isara?
+229	May hindi na-save na pagbabago ang file na ito. Gusto mo ba itong i-save bago isara?
+230	Isara ang {name}
+231	Inilipat, pinalitan ang pangalan, o binura ang file na ito sa labas ng app.\nGamitin ang I-save bilang para panatilihin ang text na ipinapakita rito.
+232	May hindi na-save na pagbabago ang {name}. Bubuksan ng ibang app ang huling na-save na bersyon. Ituloy?
+233	Hinahanap ang {name} sa iyong computer…
+234	Pumili ng app kung saan bubuksan ang {name}.
+235	Hindi maipakita ang Buksan gamit: {error}
+236	I-reload ang {name} mula sa disk? Papalitan ang iyong hindi na-save na pagbabago (ibinabalik ng Ctrl+Z).
+237	Hindi ma-reload ang {name}: {error}
+238	Napapanahon na ang {name}
+239	Na-reload ang {name} mula sa disk
+240	Hindi magagamit ang "{name}" bilang pangalan ng file (hindi ito puwedeng walang laman o may \ / : * ? " < > |).
+241	Hindi mapalitan ang pangalan ng {name}: {error}
+242	Pinalitan ang pangalan ng {old} at ginawang {name}
+243	Hindi mabuksan ang folder: {error}
+244	ang file na ito
+245	Hindi mabuksan ang {name}: {error}
+246	Buksan muli ang mga file mula sa huling session ({n})
+247	Muling nabuksan ang {ok} sa {total} file; {failed} ang hindi nabuksan.
+248	hindi nahanap
+249	Alisin sa mga kamakailang file
+250	Alisin ang {name} sa mga kamakailang file
+251	Hindi mabuksan ang file na iyon: {error}
+252	Hindi mabasa ang {name}.
+253	Laki ng font {size}px
+254	Hakbang ng laki ng font: {size}px
+255	Max na lapad ng column: {px} px ({pct}%)\nAng pinakamalapad na maaaring maging column. Pinananatili ng mga column na binago mo ang laki ang sarili nilang lapad.\nI-drag para baguhin.
+256	Laki ng font: {px} px\nI-drag para baguhin. Gumagana rin ang Ctrl+wheel o pag-pinch sa touchpad; i-right-click ang A− / A+ para piliin ang laki ng hakbang.
+257	Pagitan ng mga column: {px} px\nI-drag para baguhin.
+258	Wika
+259	Awtomatiko (wika ng computer)
+260	Hindi mabuksan ang file: {error}
+261	{i} sa {total}
+262	Walang resulta
+263	Napalitan ang 1 tugma
+264	Status ng lapad: Binago mo
+265	Status ng lapad: Pinagsasaluhang awtomatikong lapad
+266	Status ng lapad: Kapareho ng lapad ng column na pinagpapatuluyan nito
+267	Status ng break: Nagsisimula ng susunod na column ang column break
+268	Status ng break: Walang break
+269	naka-on ang word wrap
+270	naka-off ang word wrap
+271	Naka-on ang word wrap
+272	Naka-off ang word wrap
+273	Walang pagbabago sa view na ma-undo
+274	Walang pagbabago sa view na ma-redo
+275	Walang ma-undo
+276	Walang ma-redo
+277	Nagdagdag ng heading at nagsimula ng bagong column doon
+278	Nagdagdag ng heading
+279	Na-save
+280	Na-save ang {name}
+281	Na-download ang {name}
+282	Na-reset sa default ang mga setting ng view para sa {name} at inalis ang mga column break
+283	Na-reset sa default ang mga setting ng view para sa {name}
+284	Malinis na view: On
+285	Ibinalik sa awtomatikong lapad ang lahat ng column
+286	Pumunta
+287	Walang laman ang column na ito: mag-type muna rito bago magsimula ng bagong column.
+288	Ito ang pinakasimula ng text: hindi puwedeng magsimula ang bagong column bago ito.
+289	Sinisimulan na ng linyang ito ang column nito: walang nasa itaas nito sa column na puwedeng ihiwalay.
+290	Puro blangko ang nasa itaas ng puntong ito sa column: mag-iiwan ng blangkong column ang break dito.
+291	Hindi puwedeng ilagay ang column break sa pinakasimula o pinakadulo ng text.
+292	Magdagdag ng column break
+293	Mga linyang may salungguhit na === o ---
+294	Mga linyang nagsisimula sa Kabanata, Bahagi, Seksyon, Aklat, Yugto, Eksena, Prologo at mga katulad na salita
+295	Mga heading na may numero, gaya ng "1. Panimula" o "IV. Ang Wakas"
+296	Maiikling linyang PURO MALALAKING TITIK
+297	Maiikling linyang parang pamagat na nag-iisa sa pagitan ng mga blangkong linya
+298	Mga blangkong linya (nagsisimula ang column sa unang text pagkatapos ng bawat blangkong linya)
+299	Walang nahanap na heading na mapag-bre-break-an.
+300	Magbukas muna ng file, saka hanapin ang mga heading nito.
+301	Nagsisimula sa
+302	Naglalaman ng
+303	Walang pipiliin
+304	I-save ang uri
+305	I-type ang text o pattern na mayroon ang linya ng heading.
+306	Hindi wasto ang regular expression na iyon.
+307	hal. ^Araw \d+$
+308	Alisin ang lahat ng column break
+309	Inalis ang lahat ng column break
+310	Simulan ang iyong heading mula rito. Iniaangkop ang mga linya sa kasalukuyang lapad ng column kung saan mo ito idaragdag, at pinananatili ang habang iyon pagkatapos.
+311	Simulan ang iyong heading mula rito
+312	Magdagdag ng Heading
+313	I-type muna ang heading (o magsimula sa isa sa mga uri sa itaas).
+314	I-save ang mga pagbabago
+315	Menu ng heading
+316	Gumawa muna ng heading, saka ito piliin.
+317	Mag-right-click sa isang linya ng text para piliin kung saan magsisimula ang bagong column
+318	Mag-right-click sa isang linya ng text para piliin kung saan ilalagay ang heading
+319	Click: pumili o gumawa ng heading na idaragdag (wala ka pang default na heading)
+320	Click: idagdag ang napili mong heading sa ilalim ng linyang ito\nHold: magsimula ng bagong column at idagdag doon ang heading\nPalitan ang heading gamit ang Menu ng heading… sa ibaba\nHabang nagta-type: idinadagdag ito ng Alt+Enter sa ilalim ng linya ng cursor, nagsisimula rin ng bagong column doon ang Ctrl+Alt+Enter
+321	Hindi available dito ang clipboard; gamitin na lang ang Ctrl+C.
+322	Hindi pinayagan ng browser ang pagbasa ng clipboard. Mag-click sa text at pindutin na lang ang Ctrl+V.
+323	Walang text na mai-paste sa clipboard.
+332	Text file
+334	Binago ang file na ito sa labas ng app mula nang buksan, i-reload o i-save mo ito.\nI-click ang icon na ito para i-load ang bagong bersyon (papalitan ang iyong hindi na-save na pagbabago).
+335	Binago ang file na ito sa labas ng app mula nang buksan, i-reload o i-save mo ito.\nI-click ang icon na ito para i-load ang bagong bersyon.
+336	Hindi na-save na pagbabago
+337	Pumili ng ibang program para buksan ang file na ito ("Open with" ng Windows)
+338	I-save muna ang file na ito: wala pa ito sa iyong computer
+339	Ipakita ang file na ito sa File Explorer
+340	Hindi alam ng app kung saang folder nakalagay ang file na ito
+341	Palitan ang pangalan ng file na ito sa disk
+342	Baguhin ang pangalang gagamitin sa pag-save ng bagong file na ito
+343	Basahin muli ang file mula sa disk (kinukuha ang mga pagbabagong ginawa sa ibang program)
+344	Lumipat muna sa tab na ito
+346	Hindi pa naka-save sa iyong computer ang file na ito, kaya walang mare-reload.
+347	Bagong pangalan ng file
+350	I-reset ang mga setting ng view
+351	na-drag papasok
+355	Walang kamakailang file
+356	I-clear ang mga kamakailang file
+357	Na-clear ang mga kamakailang file.
+358	Hindi mabuksan ang file na iyon.
+359	Mga text file
+360	Hindi mabasa ang file na iyon.
+362	On
+363	Hakbang ng laki ng font para sa A− / A+
+364	1 (default)
+365	Posisyon ng scroll jump (mula sa kaliwang gilid)
+366	Kung saan inilalagay ng view ang linya ng column kapag nag-i-scroll ito para sa iyo: kapag ang pag-type o keyboard break ay nagsimula ng bagong column, kapag inilipat ng undo o redo ang cursor palabas ng screen, at kapag nagbukas ng bagong file.\n0% = ang kaliwang gilid, 50% = ang gitna ng screen. Setting ng buong app.
+367	Opacity ng control bar at scrollbar
+368	Gumawa, mag-edit at pumili ng iyong mga heading
+372	Itago ang palitan
+373	Magbukas muna ng file.
+374	Buksan gamit
+375	Kabanata {n}
+376	Bahagi {n}

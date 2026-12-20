@@ -1,0 +1,352 @@
+0	Annulla modifica alla vista
+1	Ripeti modifica alla vista
+2	Apri file
+3	Nuovo file, apri un file o file recenti
+4	Menu nuova scheda
+5	Apri un file TXT
+6	Apri file TXT
+7	Crea un nuovo file di testo vuoto
+8	Nuovo
+9	Salva (Ctrl+S)\nClic destro: Salva con nome…
+10	Salva
+11	Salva con nome… (Ctrl+Maiusc+S)
+12	Salva con nome
+13	Trova… (Ctrl+F)
+14	Trova
+15	Sostituisci… (Ctrl+Maiusc+F)
+16	Sostituisci
+17	Vai alla riga… (Ctrl+G)
+18	Vai alla riga
+19	Nessun file caricato
+20	Larghezza max colonna
+21	Carattere
+22	Spazio
+23	Attiva o disattiva il ritorno a capo per tutte le colonne (il pulsante ↩ di ogni colonna ha la precedenza)
+24	A capo
+25	globale
+26	No
+27	Riduci il carattere (clic destro per cambiare il passo)
+28	Ingrandisci il carattere (clic destro per cambiare il passo)
+29	Tipo di carattere
+30	Cerca i titoli nel testo e aggiungi un'interruzione di colonna a ciascuno (scegli i tipi di titolo)
+31	Interruzione automatica…
+32	Nascondi numeri di colonna, divisori, pulsanti e linee di interruzione, la barra di scorrimento e la barra informazioni in basso (Ctrl+Tab)
+33	Vista pulita: No
+38	Impostazioni dell'app
+39	Leggi in colonne
+40	Apri un file di testo con il pulsante + in alto (o Ctrl+O), oppure trascinalo nella finestra. Il testo scende lungo ogni colonna e continua nella successiva. Tutte le colonne condividono una larghezza, data dal testo più largo, fino alla larghezza massima scelta. Una colonna che ridimensioni mantiene la propria larghezza.
+41	La vista non modifica mai il tuo file.
+42	Le modifiche al testo (digitare, tagliare, incollare, aggiungere un titolo) sono l'unica cosa che Salva scrive nel file, e hanno il loro annullamento: Ctrl+Z / Ctrl+Y. Le modifiche alla vista (larghezze delle colonne, interruzioni di colonna, ritorno a capo, tipo di carattere, dimensione del carattere, spazio) cambiano solo come viene mostrato il file. Hanno un annullamento separato, Ctrl+Maiusc+Z / Ctrl+Maiusc+Y, non vengono mai salvate nel file e vengono ricordate per ogni file solo nei dati dell'app su questo computer.
+43	Fai clic in un punto qualsiasi del testo per modificare quella colonna, poi fai clic altrove o premi Esc per finire. Fai clic destro in un punto per iniziare lì una nuova colonna. Salva con il pulsante Salva o Ctrl+S.
+44	Trascina il bordo destro di una colonna per ridimensionarla. Fai clic destro sul bordo di una colonna per ripristinare la larghezza automatica o rimuovere un'interruzione di colonna. Un bordo spesso indica una colonna che hai ridimensionato; un bordo tratteggiato indica un'interruzione di colonna. Attiva o disattiva il ritorno a capo nella barra degli strumenti. Pizzica il touchpad o tieni premuto Ctrl e scorri per cambiare la dimensione del carattere. Usa la barra di scorrimento orizzontale, Maiusc + rotellina del mouse o le frecce sinistra e destra per spostarti tra le colonne.
+45	Colonne di testo scorrevoli
+46	Pronto
+47	Clic: riporta questa colonna alla larghezza automatica\nTieni premuto: riporta tutte le colonne alla larghezza automatica
+48	Ripristina larghezza colonna
+49	Clic: rimuovi l'interruzione di colonna a questa linea\nTieni premuto: rimuovi tutte le interruzioni di colonna
+50	Rimuovi interruzione di colonna
+51	Salva con nome…
+52	Riapri i file dell'ultima sessione
+53	Nuovo file
+54	Apri file…
+55	File recenti
+56	Apri con un'altra app…
+57	Rinomina…
+58	Apri cartella che lo contiene
+59	Ricarica il file dal disco
+60	Aggiungi un'interruzione di colonna a ogni titolo, con i tipi di titolo predefiniti (senza finestra)
+61	Interruzione automatica
+62	Ripristina tutte le impostazioni di vista di questo file
+63	Informazioni
+64	Chiudi (Esc)
+65	Chiudi
+66	Versione
+67	Legge e modifica file di testo semplice disposti in colonne, come le pagine di un libro: il testo scende lungo una colonna e prosegue nella successiva, e lo scorri lateralmente. Puoi impostare la larghezza delle colonne, il ritorno a capo per file o per colonna, iniziare nuove colonne dove vuoi (o a ogni titolo) e aggiungere i tuoi titoli.
+68	Tutto avviene sul tuo computer. L'app funziona offline e i tuoi file non vengono mai caricati online.
+69	© 2026 Column TXT Viewer & Editor.
+70	Scorciatoie
+71	Solo quelle specifiche di questa app. Quelle comuni (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C e così via) funzionano come ti aspetti.
+72	Colonne e titoli (mentre modifichi una colonna)
+73	Inizia una nuova colonna al cursore
+74	Inizia una nuova colonna all'inizio della riga
+75	Aggiungi il tuo titolo sotto questa riga
+76	Inizia una nuova colonna e aggiungi il tuo titolo
+77	Termina la modifica della colonna
+78	Vista
+79	Annulla / ripeti una modifica alla vista (larghezze, a capo, interruzioni, dimensioni), separata dall'annullamento del testo
+80	Vista pulita sì / no
+81	Mouse
+82	Clic destro sul testo
+83	Interruzioni di colonna, Aggiungi titolo, Menu titoli
+84	Clic destro su una linea di colonna
+85	Ripristina larghezza, rimuovi un'interruzione
+86	Trascina una linea di colonna
+87	Ridimensiona la colonna
+88	Tieni premuto un pulsante o una voce di menu
+89	La sua azione «Tieni premuto» (indicata nel suggerimento)
+90	Clic destro su una scheda
+91	Apri con, rinomina, cartella, ricarica, interruzione automatica, ripristina vista
+92	Clic destro sulla barra dei comandi
+93	Opacità della barra e della barra di scorrimento
+94	Clic destro su A− / A+
+95	Passo della dimensione del carattere
+96	Salvare le modifiche?
+97	Non salvare
+98	Annulla
+99	Aggiungi titolo
+100	Annulla: chiudi e annulla le modifiche (Esc)
+101	Scegli uno dei tuoi titoli. «Aggiungi titolo» nel menu del clic destro lo aggiunge subito sotto quella riga (tienilo premuto per iniziare anche una nuova colonna al titolo). Torna qui quando vuoi con «Menu titoli…» nel menu del clic destro.
+102	Crea un titolo
+103	Parti da:
+104	Larghezza piena:
+105	Lunghezza delle sequenze {fill}
+106	Impostazioni di riempimento:
+107	Larghezza colonna
+108	Numero fisso
+109	Caratteri in ogni sequenza {fill}
+110	Caratteri in ogni sequenza di riempimento
+111	caratteri ciascuna
+112	Numero per il prossimo titolo {n} in questo file:
+113	auto
+114	Lascia vuoto per continuare a contare dal titolo sopra. I titoli successivi continuano a contare da questo.
+115	Testo del titolo
+116	Scrivi il titolo o parti da uno di quelli sopra. {n} diventa il numero del titolo; {fill:=} ripete = fino alla larghezza attuale della colonna, {fill:=:10} ne mette 10.
+117	Aggiungi alla lista →
+118	I tuoi titoli
+119	Mantieni le modifiche e chiudi
+120	Salva e chiudi
+121	Aggiungi il titolo scelto sotto la riga (diventa il titolo che aggiunge «Aggiungi titolo»)
+122	Aggiungi
+123	Aggiungi interruzioni di colonna ai titoli
+124	Seleziona i tipi di righe che contano come titoli. Ognuno inizia una nuova colonna.
+125	Seleziona tutto
+126	Definisci un nuovo tipo di titolo
+127	Nome
+128	Nome (facoltativo)
+129	Come confrontare
+130	La riga inizia con
+131	La riga contiene
+132	La riga intera è
+133	Espressione regolare
+134	Testo o modello
+135	es. Episodio, ***, Giorno
+136	Maiuscole/minuscole
+137	Aggiungi tipo
+138	Rimuovi prima le interruzioni di colonna esistenti di questo file
+139	Aggiungi interruzioni
+140	Mostra sostituzione (Ctrl+Maiusc+F)
+141	Mostra sostituzione
+142	Risultato precedente (Maiusc+Invio)
+143	Risultato precedente
+144	Risultato successivo (Invio)
+145	Risultato successivo
+146	Sostituisci con
+147	Sostituisci questo risultato (Invio)
+148	Sostituisci tutti i risultati (Ctrl+Alt+Invio)
+149	Sostituisci tutto
+150	Interrompi colonna a inizio riga
+151	Interrompi colonna qui
+152	Crea, modifica e scegli i tuoi titoli e imposta il prossimo numero {n}
+153	Menu titoli…
+154	Taglia
+155	Copia
+156	Incolla
+157	Annulla
+158	Ripeti
+159	Seleziona tutto
+160	one={n} carattere|other={n} caratteri
+161	one={n} colonna|other={n} colonne
+162	one={n} interruzione di colonna|other={n} interruzioni di colonna
+163	one=Aggiungi {n} interruzione di colonna|other=Aggiungi {n} interruzioni di colonna
+164	one=Rimuovi {n} interruzione di colonna|other=Rimuovi {n} interruzioni di colonna
+165	one={n} carattere selezionato|other={n} caratteri selezionati
+166	one=Aggiunta {n} interruzione di colonna ai titoli (vecchie interruzioni rimosse)|other=Aggiunte {n} interruzioni di colonna ai titoli (vecchie interruzioni rimosse)
+167	one=Aggiunta {n} interruzione di colonna ai titoli|other=Aggiunte {n} interruzioni di colonna ai titoli
+168	one={n} trovato|other={n} trovati
+169	one=Verrà aggiunta {n} interruzione di colonna, al posto di quelle esistenti.|other=Verranno aggiunte {n} interruzioni di colonna, al posto di quelle esistenti.
+170	one=Verrà aggiunta {n} interruzione di colonna.|other=Verranno aggiunte {n} interruzioni di colonna.
+171	one=Nessun titolo selezionato; verrà rimossa {n} interruzione esistente.|other=Nessun titolo selezionato; verranno rimosse {n} interruzioni esistenti.
+172	one={n} carattere tagliato|other={n} caratteri tagliati
+173	one={n} carattere copiato|other={n} caratteri copiati
+174	one={n} carattere incollato|other={n} caratteri incollati
+175	one=Riaperto {n} file dell'ultima sessione.|other=Riaperti {n} file dell'ultima sessione.
+176	one={n} risultato sostituito (Ctrl+Z annulla)|other={n} risultati sostituiti (Ctrl+Z annulla)
+177	Trascina per ridimensionare questa colonna
+178	Ridimensiona la colonna {col}
+179	Clic: riporta questa colonna alla larghezza automatica\nTieni premuto: riporta tutte le colonne
+180	Riporta la colonna {col} alla larghezza automatica
+181	Il ritorno a capo è attivo per questa colonna (clic per disattivarlo)\nTieni premuto: tutte le colonne seguono di nuovo l'impostazione A capo della barra degli strumenti
+182	Il ritorno a capo è disattivato per questa colonna (clic per attivarlo)\nTieni premuto: tutte le colonne seguono di nuovo l'impostazione A capo della barra degli strumenti
+183	Attiva o disattiva il ritorno a capo per la colonna {col}
+184	Ritorno a capo ripristinato per tutte le colonne (attivo)
+185	Ritorno a capo ripristinato per tutte le colonne (disattivato)
+186	Clic: rimuovi questa interruzione di colonna\nTieni premuto: rimuovi tutte le interruzioni di colonna
+187	Rimuovi l'interruzione di colonna prima della colonna {col}
+188	La colonna {col} è nascosta perché contiene solo righe vuote
+189	Le colonne {cols} sono nascoste perché contengono solo righe vuote
+190	Trascina per ridimensionare questa colonna.\nClic destro per le opzioni.
+191	Puntatore: riga {line}
+192	Cursore: riga {line}, col. {col}
+193	({n} vuote nascoste)
+194	modifiche non salvate
+195	Dimensione carattere
+196	Spazio tra colonne
+197	Larghezza max colonna
+198	A capo della colonna
+199	Sposta interruzioni di colonna
+200	Solo modifiche alla vista (carattere, tipo di carattere, spazio, larghezze, a capo, interruzioni di colonna).\nLe modifiche al testo usano Ctrl+Z / Ctrl+Y.
+201	Annulla modifica alla vista: {what}
+202	Annulla modifica alla vista (niente da annullare)
+203	Ripeti modifica alla vista: {what}
+204	Ripeti modifica alla vista (niente da ripetere)
+205	Modifica la colonna {col}
+206	Modifica della colonna {col}
+207	fai clic fuori o premi Esc per finire · Ctrl+Invio interrompe la colonna qui · Ctrl+Maiusc+Invio la interrompe a inizio riga · Alt+Invio aggiunge un titolo sotto questa riga · Ctrl+Alt+Invio: interrompi qui e aggiungi titolo
+208	Vai alla riga (1–{max})
+209	Ctrl+C copia · Ctrl+X taglia · Canc elimina · scrivi per sostituire
+210	il pulsante ↶ nella barra del titolo annulla
+211	Primo risultato: {text}
+212	Nessuna riga di questo tipo in questo file
+213	I tuoi tipi di titolo
+214	(maiuscole/minuscole)
+215	(non valido)
+216	Nessuna nuova interruzione con questi tipi di titolo.
+217	Titolo
+218	Ctrl+Z annulla
+219	TITOLO
+220	Capitolo
+221	Parte
+222	Ancora nessun titolo: aggiungine uno alla lista.
+223	Ogni sequenza {fill} è lunga {count} caratteri, qualunque sia la larghezza della colonna. Si scrive {fill:-:{count}}.
+224	Corrisponde solo alla larghezza della colonna in cui lo aggiungi, misurata al momento. Non si ridimensiona dopo.
+225	«Aggiungi titolo» ora aggiunge: {header}
+226	Impossibile salvare: {error}
+227	Scaricato invece di essere salvato sul posto perché {reason}.
+228	{name} ha modifiche non salvate. Vuoi salvarle prima di chiudere?
+229	Questo file ha modifiche non salvate. Vuoi salvarle prima di chiudere?
+230	Chiudi {name}
+231	Questo file è stato spostato, rinominato o eliminato fuori dall'app.\nUsa Salva con nome per tenere il testo mostrato qui.
+232	{name} ha modifiche non salvate. L'altra app aprirà l'ultima versione salvata. Continuare?
+233	Ricerca di {name} sul tuo computer…
+234	Scegli un'app per aprire {name}.
+235	Impossibile mostrare Apri con: {error}
+236	Ricaricare {name} dal disco? Le modifiche non salvate verranno sostituite (Ctrl+Z le recupera).
+237	Impossibile ricaricare {name}: {error}
+238	{name} è già aggiornato
+239	{name} ricaricato dal disco
+240	«{name}» non può essere usato come nome di file (non può essere vuoto né contenere \ / : * ? " < > |).
+241	Impossibile rinominare {name}: {error}
+242	{old} rinominato in {name}
+243	Impossibile aprire la cartella: {error}
+244	questo file
+245	Impossibile aprire {name}: {error}
+246	Riapri i file dell'ultima sessione ({n})
+247	Riaperti {ok} file su {total}; {failed} non è stato possibile aprirli.
+248	non trovato
+249	Rimuovi dai file recenti
+250	Rimuovi {name} dai file recenti
+251	Impossibile aprire quel file: {error}
+252	Impossibile leggere {name}.
+253	Dimensione carattere {size}px
+254	Passo della dimensione del carattere: {size}px
+255	Larghezza max colonna: {px} px ({pct}%)\nLa larghezza massima di una colonna. Le colonne che hai ridimensionato mantengono la loro larghezza.\nTrascina per cambiarla.
+256	Dimensione carattere: {px} px\nTrascina per cambiarla. Funzionano anche Ctrl+rotellina o il pizzico sul touchpad; clic destro su A− / A+ per scegliere il passo.
+257	Spazio tra le colonne: {px} px\nTrascina per cambiarlo.
+258	Lingua
+259	Automatica (lingua del computer)
+260	Impossibile aprire il file: {error}
+261	{i} di {total}
+262	Nessun risultato
+263	1 risultato sostituito
+264	Stato larghezza: ridimensionata da te
+265	Stato larghezza: larghezza automatica condivisa
+266	Stato larghezza: stessa larghezza della colonna da cui prosegue il testo
+267	Stato interruzione: un'interruzione di colonna inizia la colonna successiva
+268	Stato interruzione: nessuna interruzione
+269	a capo attivo
+270	a capo disattivato
+271	A capo attivo
+272	A capo disattivato
+273	Nessuna modifica alla vista da annullare
+274	Nessuna modifica alla vista da ripetere
+275	Niente da annullare
+276	Niente da ripetere
+277	Titolo aggiunto e nuova colonna iniziata lì
+278	Titolo aggiunto
+279	Salvato
+280	{name} salvato
+281	{name} scaricato
+282	Impostazioni di vista di {name} riportate ai valori predefiniti e interruzioni di colonna rimosse
+283	Impostazioni di vista di {name} riportate ai valori predefiniti
+284	Vista pulita: Sì
+285	Tutte le colonne riportate alla larghezza automatica
+286	Vai
+287	Questa colonna è vuota: scrivici qualcosa prima di iniziare una nuova colonna.
+288	Questo è l'inizio del testo: una nuova colonna non può iniziare prima.
+289	Questa riga inizia già la sua colonna: non c'è niente sopra nella colonna da separare.
+290	Sopra questo punto nella colonna c'è solo spazio vuoto: un'interruzione qui lascerebbe una colonna vuota.
+291	Un'interruzione di colonna non può stare proprio all'inizio o alla fine del testo.
+292	Aggiungi interruzione di colonna
+293	Righe sottolineate con === o ---
+294	Righe che iniziano con Chapter, Part, Section, Book, Act, Scene, Prologue e parole simili
+295	Titoli numerati, come «1. Introduzione» o «IV. La fine»
+296	Righe brevi IN MAIUSCOLO
+297	Righe brevi simili a titoli, isolate tra righe vuote
+298	Righe vuote (una colonna inizia dal primo testo dopo ogni riga vuota)
+299	Nessun titolo trovato dove interrompere.
+300	Apri prima un file, poi cerca i titoli.
+301	Inizia con
+302	Contiene
+303	Deseleziona tutto
+304	Salva tipo
+305	Scrivi il testo o il modello di una riga di titolo.
+306	Questa espressione regolare non è valida.
+307	es. ^Giorno \d+$
+308	Rimuovi tutte le interruzioni di colonna
+309	Tutte le interruzioni di colonna rimosse
+310	Parti da qui per il tuo titolo. Le linee prendono la larghezza attuale della colonna in cui lo aggiungi e poi mantengono quella lunghezza.
+311	Parti da qui per il tuo titolo
+312	Aggiungi titolo
+313	Scrivi prima il titolo (o parti da uno dei tipi sopra).
+314	Salva modifiche
+315	Menu titoli
+316	Crea prima un titolo, poi sceglilo.
+317	Fai clic destro su una riga di testo per scegliere dove inizia la nuova colonna
+318	Fai clic destro su una riga di testo per scegliere dove va il titolo
+319	Clic: scegli o crea il titolo da aggiungere (non hai ancora un titolo predefinito)
+320	Clic: aggiungi il titolo scelto sotto questa riga\nTieni premuto: inizia una nuova colonna e aggiungi lì il titolo\nCambia il titolo con Menu titoli… qui sotto\nMentre scrivi: Alt+Invio lo aggiunge sotto la riga del cursore, Ctrl+Alt+Invio inizia anche lì una nuova colonna
+321	Gli appunti non sono disponibili qui; usa Ctrl+C.
+322	Il browser non ha permesso di leggere gli appunti. Fai clic nel testo e premi Ctrl+V.
+323	Gli appunti non contengono testo da incollare.
+332	File di testo
+334	Questo file è stato modificato fuori dall'app da quando l'hai aperto, ricaricato o salvato.\nFai clic su questa icona per caricare la nuova versione (le modifiche non salvate verrebbero sostituite).
+335	Questo file è stato modificato fuori dall'app da quando l'hai aperto, ricaricato o salvato.\nFai clic su questa icona per caricare la nuova versione.
+336	Modifiche non salvate
+337	Scegli un altro programma per aprire questo file («Apri con» di Windows)
+338	Salva prima questo file: non è ancora sul tuo computer
+339	Mostra questo file in Esplora file
+340	L'app non sa in quale cartella si trova questo file
+341	Rinomina questo file sul disco
+342	Cambia il nome con cui verrà salvato questo nuovo file
+343	Rileggi il file dal disco (include le modifiche fatte in altri programmi)
+344	Passa prima a questa scheda
+346	Questo file non è ancora salvato sul tuo computer, quindi non c'è niente da ricaricare.
+347	Nome del nuovo file
+350	Ripristina impostazioni di vista
+351	trascinato
+355	Nessun file recente
+356	Cancella file recenti
+357	File recenti cancellati.
+358	Impossibile aprire quel file.
+359	File di testo
+360	Impossibile leggere quel file.
+362	Sì
+363	Passo della dimensione del carattere per A− / A+
+364	1 (predefinito)
+365	Posizione del salto di scorrimento (dal bordo sinistro)
+366	Dove la vista mette la linea di una colonna quando scorre per te: quando la scrittura o un'interruzione da tastiera inizia una nuova colonna, quando annulla o ripeti porta il cursore fuori schermo e quando si apre un nuovo file.\n0% = il bordo sinistro, 50% = il centro dello schermo. Impostazione di tutta l'app.
+367	Opacità della barra dei comandi e della barra di scorrimento
+368	Crea, modifica e scegli i tuoi titoli
+372	Nascondi sostituzione
+373	Apri prima un file.
+374	Apri con

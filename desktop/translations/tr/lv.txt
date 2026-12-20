@@ -1,0 +1,354 @@
+0	Atsaukt skata izmaiņas
+1	Atcelt skata izmaiņu atsaukšanu
+2	Atvērt failus
+3	Jauns fails, atvērt failu vai nesenie faili
+4	Jaunas cilnes izvēlne
+5	Atvērt TXT failu
+6	Atvērt TXT failu
+7	Sākt jaunu, tukšu teksta failu
+8	Jauns
+9	Saglabāt (Ctrl+S)\nLabais klikšķis: Saglabāt kā…
+10	Saglabāt
+11	Saglabāt kā… (Ctrl+Shift+S)
+12	Saglabāt kā
+13	Meklēt… (Ctrl+F)
+14	Meklēt
+15	Aizstāt… (Ctrl+Shift+F)
+16	Aizstāt
+17	Pāriet uz rindu… (Ctrl+G)
+18	Pāriet uz rindu
+19	Nav ielādēts neviens fails
+20	Maks. kolonnas platums
+21	Fonts
+22	Atstarpe
+23	Ieslēgt vai izslēgt teksta aplaušanu visām kolonnām (katras kolonnas pogai ↩ ir priekšroka)
+24	Vispārējā
+25	aplaušana
+26	Izsl.
+27	Samazināt fontu (ar labo klikšķi maina soli)
+28	Palielināt fontu (ar labo klikšķi maina soli)
+29	Burtveidols
+30	Meklēt tekstā virsrakstus un pie katra pievienot kolonnas pārtraukumu (izvēlieties virsrakstu veidus)
+31	Automātisks pārtraukums…
+32	Paslēpt kolonnu numurus, atdalītājus, pogas un pārtraukumu līnijas, ritjoslu un apakšējo informācijas joslu (Ctrl+Tab)
+33	Tīrs skats: Izsl.
+38	Visas lietotnes iestatījumi
+39	Lasiet pāri kolonnām
+40	Atveriet vienkārša teksta failu ar pogu + augšā (vai Ctrl+O) vai ievelciet to logā. Teksts plūst lejup pa katru kolonnu un turpinās nākamajā. Visām kolonnām ir kopīgs platums, ko nosaka platākais teksts, līdz jūsu izvēlētajam maksimālajam platumam. Kolonna, kurai maināt izmēru, saglabā savu platumu.
+41	Skats nekad nemaina jūsu failu.
+42	Teksta izmaiņas (rakstīšana, izgriešana, ielīmēšana, virsraksta pievienošana) ir vienīgais, ko Saglabāt ieraksta failā, un tām ir sava atsaukšana: Ctrl+Z / Ctrl+Y. Skata izmaiņas (kolonnu platumi, kolonnu pārtraukumi, teksta aplaušana, burtveidols, fonta lielums, atstarpe) maina tikai to, kā fails tiek rādīts. Tām ir atsevišķa atsaukšana, Ctrl+Shift+Z / Ctrl+Shift+Y, tās nekad netiek saglabātas failā un katram failam tiek atcerētas tikai lietotnes datos šajā datorā.
+43	Noklikšķiniet jebkur tekstā, lai rediģētu šo kolonnu, pēc tam noklikšķiniet citur vai nospiediet Esc, lai pabeigtu. Ar labo klikšķi uz vietas tur sāciet jaunu kolonnu. Saglabājiet ar pogu Saglabāt vai Ctrl+S.
+44	Velciet jebkuras kolonnas labo malu, lai mainītu tās izmēru. Ar labo klikšķi uz kolonnas malas atjaunojiet automātisko platumu vai noņemiet kolonnas pārtraukumu. Bieza mala apzīmē kolonnu, kurai mainījāt izmēru; svītrota mala apzīmē kolonnas pārtraukumu. Teksta aplaušanu ieslēdziet vai izslēdziet rīkjoslā. Savelciet pirkstus uz skārienpaliktņa vai turiet Ctrl un ritiniet, lai mainītu fonta lielumu. Pārvietojieties starp kolonnām ar horizontālo ritjoslu, Shift + peles ritenīti vai bultiņu taustiņiem pa kreisi un pa labi.
+45	Ritināmas teksta kolonnas
+46	Gatavs
+47	Klikšķis: atjaunot šai kolonnai automātisko platumu\nTurēšana: atjaunot visām kolonnām automātisko platumu
+48	Atiestatīt kolonnas platumu
+49	Klikšķis: noņemt kolonnas pārtraukumu pie šīs rindas\nTurēšana: noņemt visus kolonnu pārtraukumus
+50	Noņemt kolonnas pārtraukumu
+51	Saglabāt kā…
+52	Atkārtoti atvērt pēdējās sesijas failus
+53	Jauns fails
+54	Atvērt failu…
+55	Nesenie faili
+56	Atvērt ar citu lietotni…
+57	Pārdēvēt…
+58	Atvērt mapi ar failu
+59	Atkārtoti ielādēt failu no diska
+60	Pievienot kolonnas pārtraukumu pie katra virsraksta, izmantojot noklusējuma virsrakstu veidus (bez dialoga)
+61	Automātisks pārtraukums
+62	Atiestatīt visus šī faila skata iestatījumus
+63	Par
+64	Aizvērt (Esc)
+65	Aizvērt
+66	Versija
+67	Lasa un rediģē vienkārša teksta failus, kas izkārtoti kolonnās kā grāmatas lappuses: teksts plūst lejup pa vienu kolonnu un tālāk nākamajā, un jūs ritināt uz sāniem. Varat iestatīt kolonnu platumus, teksta aplaušanu failam vai kolonnai, sākt jaunas kolonnas jebkur (vai pie katra virsraksta) un pievienot savus virsrakstus.
+68	Viss notiek jūsu datorā. Lietotne darbojas bezsaistē, un jūsu faili nekad netiek augšupielādēti.
+69	© 2026 Column TXT Viewer & Editor.
+70	Īsinājumtaustiņi
+71	Tikai šai lietotnei raksturīgie. Parastie (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C un tā tālāk) darbojas, kā gaidāt.
+72	Kolonnas un virsraksti (rediģējot kolonnu)
+73	Sākt jaunu kolonnu pie kursora
+74	Sākt jaunu kolonnu rindas sākumā
+75	Pievienot savu virsrakstu zem šīs rindas
+76	Sākt jaunu kolonnu un pievienot savu virsrakstu
+77	Pabeigt kolonnas rediģēšanu
+78	Skats
+79	Atsaukt / atkārtot skata izmaiņas (platumi, aplaušana, pārtraukumi, izmēri), atsevišķi no teksta atsaukšanas
+80	Tīrs skats iesl. / izsl.
+81	Pele
+82	Labais klikšķis uz teksta
+83	Kolonnu pārtraukumi, Pievienot virsrakstu, Virsrakstu izvēlne
+84	Labais klikšķis uz kolonnas līnijas
+85	Atiestatīt platumu, noņemt pārtraukumu
+86	Vilkt kolonnas līniju
+87	Mainīt kolonnas izmēru
+88	Turēt pogu vai izvēlnes vienumu
+89	Tās darbība „Turēšana” (redzama rīka padomā)
+90	Labais klikšķis uz cilnes
+91	Atvērt ar, pārdēvēt, mape, ielādēt no jauna, automātisks pārtraukums, atiestatīt skatu
+92	Labais klikšķis uz vadības joslas
+93	Joslas un ritjoslas necaurredzamība
+94	Labais klikšķis uz A− / A+
+95	Fonta lieluma solis
+96	Saglabāt izmaiņas?
+97	Nesaglabāt
+98	Atcelt
+99	Pievienot virsrakstu
+100	Atcelt: aizvērt un atsaukt izmaiņas (Esc)
+101	Izvēlieties vienu no saviem virsrakstiem. Konteksta izvēlnes „Pievienot virsrakstu” tad uzreiz pievieno to zem šīs rindas (turiet, lai pie virsraksta sāktu arī jaunu kolonnu). Šeit atgriezieties jebkurā laikā ar „Virsrakstu izvēlne…” konteksta izvēlnē.
+102	Izveidot virsrakstu
+103	Sākt no:
+104	Pilns platums:
+105	Cik garas ir {fill} virknes
+106	Aizpildes iestatījumi:
+107	Kolonnas platums
+108	Iestatīt skaitu
+109	Rakstzīmes katrā {fill} virknē
+110	Rakstzīmes katrā aizpildes virknē
+111	rakstzīmes katrā
+112	Nākamā {n} virsraksta numurs šajā failā:
+113	auto
+114	Atstājiet tukšu, lai turpinātu skaitīt no virsraksta augstāk. Vēlākie virsraksti turpina no šī.
+115	Virsraksta teksts
+116	Ierakstiet virsrakstu vai sāciet no kāda augstāk. {n} kļūst par virsraksta numuru; {fill:=} atkārto = līdz pašreizējās kolonnas platumam, {fill:=:10} izveido 10.
+117	Pievienot sarakstam →
+118	Jūsu virsraksti
+119	Saglabāt izmaiņas un aizvērt
+120	Saglabāt un aizvērt
+121	Pievienot izvēlēto virsrakstu zem rindas (tas kļūst par virsrakstu, ko pievieno „Pievienot virsrakstu”)
+122	Pievienot
+123	Pievienot kolonnu pārtraukumus pie virsrakstiem
+124	Atzīmējiet rindu veidus, kas tiek uzskatīti par virsrakstiem. Katrs sāk jaunu kolonnu.
+125	Atlasīt visu
+126	Definēt jaunu virsraksta veidu
+127	Nosaukums
+128	Nosaukums (nav obligāts)
+129	Kā salīdzināt
+130	Rinda sākas ar
+131	Rinda satur
+132	Visa rinda ir
+133	Regulārā izteiksme
+134	Teksts vai paraugs
+135	piem. Sērija, ***, Diena
+136	Reģistrjutīgs
+137	Pievienot veidu
+138	Vispirms noņemt šī faila esošos kolonnu pārtraukumus
+139	Pievienot pārtraukumus
+140	Rādīt aizstāšanu (Ctrl+Shift+F)
+141	Rādīt aizstāšanu
+142	Iepriekšējā atbilstība (Shift+Enter)
+143	Iepriekšējā atbilstība
+144	Nākamā atbilstība (Enter)
+145	Nākamā atbilstība
+146	Aizstāt ar
+147	Aizstāt šo atbilstību (Enter)
+148	Aizstāt visas atbilstības (Ctrl+Alt+Enter)
+149	Aizstāt visu
+150	Pārtraukt kolonnu rindas sākumā
+151	Pārtraukt kolonnu šeit
+152	Veidojiet, rediģējiet un izvēlieties virsrakstus un iestatiet nākamo {n} numuru
+153	Virsrakstu izvēlne…
+154	Izgriezt
+155	Kopēt
+156	Ielīmēt
+157	Atsaukt
+158	Atcelt atsaukšanu
+159	Atlasīt visu
+160	zero={n} rakstzīmju|one={n} rakstzīme|other={n} rakstzīmes
+161	zero={n} kolonnu|one={n} kolonna|other={n} kolonnas
+162	zero={n} kolonnu pārtraukumu|one={n} kolonnas pārtraukums|other={n} kolonnu pārtraukumi
+163	zero=Pievienot {n} kolonnu pārtraukumu|one=Pievienot {n} kolonnas pārtraukumu|other=Pievienot {n} kolonnu pārtraukumus
+164	zero=Noņemt {n} kolonnu pārtraukumu|one=Noņemt {n} kolonnas pārtraukumu|other=Noņemt {n} kolonnu pārtraukumus
+165	zero=Atlasītas {n} rakstzīmes|one=Atlasīta {n} rakstzīme|other=Atlasītas {n} rakstzīmes
+166	zero=Pievienoti {n} kolonnu pārtraukumi pie virsrakstiem (vecie pārtraukumi noņemti)|one=Pievienots {n} kolonnas pārtraukums pie virsrakstiem (vecie pārtraukumi noņemti)|other=Pievienoti {n} kolonnu pārtraukumi pie virsrakstiem (vecie pārtraukumi noņemti)
+167	zero=Pievienoti {n} kolonnu pārtraukumi pie virsrakstiem|one=Pievienots {n} kolonnas pārtraukums pie virsrakstiem|other=Pievienoti {n} kolonnu pārtraukumi pie virsrakstiem
+168	zero=Atrasts: {n}|one=Atrasts: {n}|other=Atrasts: {n}
+169	zero=Tiks pievienoti {n} kolonnu pārtraukumi esošo vietā.|one=Tiks pievienots {n} kolonnas pārtraukums esošo vietā.|other=Tiks pievienoti {n} kolonnu pārtraukumi esošo vietā.
+170	zero=Tiks pievienoti {n} kolonnu pārtraukumi.|one=Tiks pievienots {n} kolonnas pārtraukums.|other=Tiks pievienoti {n} kolonnu pārtraukumi.
+171	zero=Nav atlasītu virsrakstu; tiks noņemti {n} esošie pārtraukumi.|one=Nav atlasītu virsrakstu; tiks noņemts {n} esošais pārtraukums.|other=Nav atlasītu virsrakstu; tiks noņemti {n} esošie pārtraukumi.
+172	zero=Izgrieztas {n} rakstzīmes|one=Izgriezta {n} rakstzīme|other=Izgrieztas {n} rakstzīmes
+173	zero=Nokopētas {n} rakstzīmes|one=Nokopēta {n} rakstzīme|other=Nokopētas {n} rakstzīmes
+174	zero=Ielīmētas {n} rakstzīmes|one=Ielīmēta {n} rakstzīme|other=Ielīmētas {n} rakstzīmes
+175	zero=Atkārtoti atvērti {n} pēdējās sesijas faili.|one=Atkārtoti atvērts {n} pēdējās sesijas fails.|other=Atkārtoti atvērti {n} pēdējās sesijas faili.
+176	zero=Aizstātas {n} atbilstības (Ctrl+Z atsauc)|one=Aizstāta {n} atbilstība (Ctrl+Z atsauc)|other=Aizstātas {n} atbilstības (Ctrl+Z atsauc)
+177	Velciet, lai mainītu šīs kolonnas izmēru
+178	Mainīt {col}. kolonnas izmēru
+179	Klikšķis: atjaunot šai kolonnai automātisko platumu\nTurēšana: atiestatīt visas kolonnas
+180	Atjaunot {col}. kolonnai automātisko platumu
+181	Teksta aplaušana šai kolonnai ir ieslēgta (noklikšķiniet, lai izslēgtu)\nTurēšana: visas kolonnas atkal seko rīkjoslas aplaušanas iestatījumam
+182	Teksta aplaušana šai kolonnai ir izslēgta (noklikšķiniet, lai ieslēgtu)\nTurēšana: visas kolonnas atkal seko rīkjoslas aplaušanas iestatījumam
+183	Pārslēgt teksta aplaušanu {col}. kolonnai
+184	Teksta aplaušana atiestatīta visām kolonnām (iesl.)
+185	Teksta aplaušana atiestatīta visām kolonnām (izsl.)
+186	Klikšķis: noņemt šo kolonnas pārtraukumu\nTurēšana: noņemt visus kolonnu pārtraukumus
+187	Noņemt kolonnas pārtraukumu pirms {col}. kolonnas
+188	{col}. kolonna ir paslēpta, jo tajā ir tikai tukšas rindas
+189	Kolonnas {cols} ir paslēptas, jo tajās ir tikai tukšas rindas
+190	Velciet, lai mainītu šīs kolonnas izmēru.\nLabais klikšķis opcijām.
+191	Rādītājs: {line}. rinda
+192	Kursors: {line}. rinda, {col}. kol.
+193	(paslēptas tukšas: {n})
+194	nesaglabātas izmaiņas
+195	Fonta lielums
+196	Kolonnu atstarpe
+197	Maks. kolonnas platums
+198	Kolonnas teksta aplaušana
+199	Pārvietot kolonnu pārtraukumus
+200	Tikai skata izmaiņas (fonta lielums, burtveidols, atstarpe, platumi, teksta aplaušana, kolonnu pārtraukumi).\nTeksta rediģēšanai izmanto Ctrl+Z / Ctrl+Y.
+201	Atsaukt skata izmaiņas: {what}
+202	Atsaukt skata izmaiņas (nav ko atsaukt)
+203	Atkārtot skata izmaiņas: {what}
+204	Atkārtot skata izmaiņas (nav ko atkārtot)
+205	Rediģēt {col}. kolonnu
+206	Rediģē {col}. kolonnu
+207	noklikšķiniet ārpusē vai nospiediet Esc, lai pabeigtu · Ctrl+Enter pārtrauc kolonnu šeit · Ctrl+Shift+Enter pārtrauc to rindas sākumā · Alt+Enter pievieno virsrakstu zem šīs rindas · Ctrl+Alt+Enter: pārtraukt šeit un pievienot virsrakstu
+208	Pāriet uz rindu (1–{max})
+209	Ctrl+C kopēt · Ctrl+X izgriezt · Delete dzēš · rakstiet, lai aizstātu
+210	virsrakstjoslas poga ↶ atsauc
+211	Pirmā atbilstība: {text}
+212	Šajā failā nav šāda veida rindu
+213	Jūsu virsrakstu veidi
+214	(reģistrjutīgs)
+215	(nederīgs)
+216	Ar šiem virsrakstu veidiem nav jaunu pārtraukumu.
+217	Virsraksts
+218	Ctrl+Z atsauc
+219	VIRSRAKSTS
+220	Nodaļa
+221	Daļa
+222	Vēl nav virsrakstu: pievienojiet vienu sarakstam.
+223	Katra {fill} virkne ir {count} rakstzīmes gara neatkarīgi no kolonnas platuma. Raksta kā {fill:-:{count}}.
+224	Atbilst tikai tās kolonnas platumam, kurai to pievienojat, mērot pievienošanas brīdī. Vēlāk izmērs nemainās.
+225	„Pievienot virsrakstu” tagad pievieno: {header}
+226	Neizdevās saglabāt: {error}
+227	Lejupielādēts, nevis saglabāts vietā, jo {reason}.
+228	Failā {name} ir nesaglabātas izmaiņas. Vai vēlaties tās saglabāt pirms aizvēršanas?
+229	Šajā failā ir nesaglabātas izmaiņas. Vai vēlaties tās saglabāt pirms aizvēršanas?
+230	Aizvērt {name}
+231	Šis fails ārpus lietotnes tika pārvietots, pārdēvēts vai izdzēsts.\nIzmantojiet Saglabāt kā, lai paturētu šeit redzamo tekstu.
+232	Failā {name} ir nesaglabātas izmaiņas. Otra lietotne atvērs pēdējo saglabāto versiju. Turpināt?
+233	Meklē {name} jūsu datorā…
+234	Izvēlieties lietotni, ar kuru atvērt {name}.
+235	Nevarēja parādīt Atvērt ar: {error}
+236	Atkārtoti ielādēt {name} no diska? Jūsu nesaglabātās izmaiņas tiks aizstātas (Ctrl+Z tās atgriež).
+237	Nevarēja atkārtoti ielādēt {name}: {error}
+238	{name} jau ir aktuāls
+239	{name} atkārtoti ielādēts no diska
+240	„{name}” nevar izmantot kā faila nosaukumu (tas nedrīkst būt tukšs vai saturēt \ / : * ? " < > |).
+241	Nevarēja pārdēvēt {name}: {error}
+242	{old} pārdēvēts par {name}
+243	Nevarēja atvērt mapi: {error}
+244	šis fails
+245	Nevarēja atvērt {name}: {error}
+246	Atkārtoti atvērt pēdējās sesijas failus ({n})
+247	Atkārtoti atvērti {ok} no {total} failiem; {failed} nevarēja atvērt.
+248	nav atrasts
+249	Noņemt no nesenajiem failiem
+250	Noņemt {name} no nesenajiem failiem
+251	Nevarēja atvērt šo failu: {error}
+252	Nevarēja nolasīt {name}.
+253	Fonta lielums {size}px
+254	Fonta lieluma solis: {size}px
+255	Maks. kolonnas platums: {px} px ({pct}%)\nLielākais platums, kāds var būt kolonnai. Kolonnas, kurām mainījāt izmēru, saglabā savu platumu.\nVelciet, lai mainītu.
+256	Fonta lielums: {px} px\nVelciet, lai mainītu. Darbojas arī Ctrl+ritenītis vai savilkšana uz skārienpaliktņa; ar labo klikšķi uz A− / A+ izvēlieties soli.
+257	Atstarpe starp kolonnām: {px} px\nVelciet, lai mainītu.
+258	Valoda
+259	Automātiski (datora valoda)
+260	Nevarēja atvērt failu: {error}
+261	{i} no {total}
+262	Nav rezultātu
+263	Aizstāta 1 atbilstība
+264	Platuma statuss: mainījāt jūs
+265	Platuma statuss: kopīgs automātiskais platums
+266	Platuma statuss: tāds pats platums kā kolonnai, no kuras tā turpinās
+267	Pārtraukuma statuss: kolonnas pārtraukums sāk nākamo kolonnu
+268	Pārtraukuma statuss: nav pārtraukuma
+269	aplaušana iesl.
+270	aplaušana izsl.
+271	Aplaušana iesl.
+272	Aplaušana izsl.
+273	Nav skata izmaiņu, ko atsaukt
+274	Nav skata izmaiņu, ko atkārtot
+275	Nav ko atsaukt
+276	Nav ko atkārtot
+277	Pievienots virsraksts un tur sākta jauna kolonna
+278	Pievienots virsraksts
+279	Saglabāts
+280	{name} saglabāts
+281	{name} lejupielādēts
+282	{name} skata iestatījumi atiestatīti uz noklusējumu, kolonnu pārtraukumi noņemti
+283	{name} skata iestatījumi atiestatīti uz noklusējumu
+284	Tīrs skats: Iesl.
+285	Visām kolonnām atjaunots automātiskais platums
+286	Pāriet
+287	Šī kolonna ir tukša: ierakstiet tajā kaut ko, pirms sākat jaunu kolonnu.
+288	Šis ir pats teksta sākums: jauna kolonna nevar sākties pirms tā.
+289	Šī rinda jau sāk savu kolonnu: virs tās kolonnā nav ko atdalīt.
+290	Virs šīs vietas kolonnā ir tikai tukša vieta: pārtraukums šeit atstātu tukšu kolonnu.
+291	Kolonnas pārtraukums nevar būt pašā teksta sākumā vai beigās.
+292	Pievienot kolonnas pārtraukumu
+293	Rindas, kas pasvītrotas ar === vai ---
+294	Rindas, kas sākas ar Nodaļa, Daļa, Sadaļa, Grāmata, Cēliens, Aina, Prologs un līdzīgiem vārdiem
+295	Numurēti virsraksti, piemēram, „1. Ievads” vai „IV. Beigas”
+296	Īsas rindas AR LIELAJIEM BURTIEM
+297	Īsas virsrakstam līdzīgas rindas, kas stāv atsevišķi starp tukšām rindām
+298	Tukšas rindas (kolonna sākas pie pirmā teksta pēc katras tukšās rindas)
+299	Netika atrasti virsraksti, pie kuriem pārtraukt.
+300	Vispirms atveriet failu, tad meklējiet tajā virsrakstus.
+301	Sākas ar
+302	Satur
+303	Neatlasīt neko
+304	Saglabāt veidu
+305	Ierakstiet tekstu vai paraugu, kas ir virsraksta rindā.
+306	Šī regulārā izteiksme nav derīga.
+307	piem. ^Diena \d+$
+308	Noņemt visus kolonnu pārtraukumus
+309	Visi kolonnu pārtraukumi noņemti
+310	Sāciet virsrakstu no šī. Līnijas pielāgojas pašreizējam platumam kolonnai, kurai to pievienojat, un pēc tam saglabā šo garumu.
+311	Sāciet virsrakstu no šī
+312	Pievienot virsrakstu
+313	Vispirms ierakstiet virsrakstu (vai sāciet no kāda no veidiem augstāk).
+314	Saglabāt izmaiņas
+315	Virsrakstu izvēlne
+316	Vispirms izveidojiet virsrakstu, pēc tam izvēlieties to.
+317	Ar labo klikšķi uz teksta rindas izvēlieties, kur sāksies jaunā kolonna
+318	Ar labo klikšķi uz teksta rindas izvēlieties, kur būs virsraksts
+319	Klikšķis: izvēlieties vai izveidojiet pievienojamo virsrakstu (jums vēl nav noklusējuma virsraksta)
+320	Klikšķis: pievienot izvēlēto virsrakstu zem šīs rindas\nTurēšana: sākt jaunu kolonnu un tur pievienot virsrakstu\nMainiet virsrakstu ar Virsrakstu izvēlne… zemāk\nRakstot: Alt+Enter pievieno to zem kursora rindas, Ctrl+Alt+Enter tur arī sāk jaunu kolonnu
+321	Starpliktuve šeit nav pieejama; izmantojiet Ctrl+C.
+322	Pārlūks neatļāva nolasīt starpliktuvi. Noklikšķiniet tekstā un nospiediet Ctrl+V.
+323	Starpliktuvē nav teksta, ko ielīmēt.
+332	Teksta fails
+334	Šis fails tika mainīts ārpus lietotnes kopš brīža, kad to atvērāt, ielādējāt no jauna vai saglabājāt.\nNoklikšķiniet uz ikonas, lai ielādētu jauno versiju (jūsu nesaglabātās izmaiņas tiktu aizstātas).
+335	Šis fails tika mainīts ārpus lietotnes kopš brīža, kad to atvērāt, ielādējāt no jauna vai saglabājāt.\nNoklikšķiniet uz ikonas, lai ielādētu jauno versiju.
+336	Nesaglabātas izmaiņas
+337	Izvēlieties citu programmu, ar ko atvērt šo failu (Windows „Atvērt ar”)
+338	Vispirms saglabājiet šo failu: tas vēl nav jūsu datorā
+339	Rādīt šo failu failu pārlūkā
+340	Lietotne nezina, kurā mapē ir šis fails
+341	Pārdēvēt šo failu diskā
+342	Mainīt nosaukumu, ar kādu tiks saglabāts jaunais fails
+343	Vēlreiz nolasīt failu no diska (iegūst citās programmās veiktās izmaiņas)
+344	Vispirms pārslēdzieties uz šo cilni
+346	Šis fails vēl nav saglabāts jūsu datorā, tāpēc nav ko ielādēt no jauna.
+347	Jauns faila nosaukums
+350	Atiestatīt skata iestatījumus
+351	ievilkts
+355	Nav neseno failu
+356	Notīrīt nesenos failus
+357	Nesenie faili notīrīti.
+358	Nevarēja atvērt šo failu.
+359	Teksta faili
+360	Nevarēja nolasīt šo failu.
+362	Iesl.
+363	Fonta lieluma solis A− / A+
+364	1 (noklusējums)
+365	Ritināšanas lēciena pozīcija (no kreisās malas)
+366	Kur skats novieto kolonnas līniju, kad tas ritina jūsu vietā: kad rakstīšana vai pārtraukums ar tastatūru sāk jaunu kolonnu, kad atsaukšana vai atkārtošana pārvieto kursoru ārpus ekrāna un kad tiek atvērts jauns fails.\n0% = kreisā mala, 50% = ekrāna vidus. Visas lietotnes iestatījums.
+367	Vadības joslas un ritjoslas necaurredzamība
+368	Veidojiet, rediģējiet un izvēlieties virsrakstus
+372	Paslēpt aizstāšanu
+373	Vispirms atveriet failu.
+374	Atvērt ar
+375	{n}. nodaļa
+376	{n}. daļa

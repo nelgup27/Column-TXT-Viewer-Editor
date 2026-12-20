@@ -1,0 +1,354 @@
+0	Buat asal perubahan paparan
+1	Buat semula perubahan paparan
+2	Buka fail
+3	Fail baharu, buka fail atau fail terkini
+4	Menu tab baharu
+5	Buka fail TXT
+6	Buka fail TXT
+7	Mulakan fail teks baharu yang kosong
+8	Baharu
+9	Simpan (Ctrl+S)\nKlik kanan: Simpan sebagai…
+10	Simpan
+11	Simpan sebagai… (Ctrl+Shift+S)
+12	Simpan sebagai
+13	Cari… (Ctrl+F)
+14	Cari
+15	Ganti… (Ctrl+Shift+F)
+16	Ganti
+17	Pergi ke baris… (Ctrl+G)
+18	Pergi ke baris
+19	Tiada fail dimuatkan
+20	Lebar Lajur Maks
+21	Saiz
+22	Jarak
+23	Hidupkan atau matikan balut perkataan untuk semua lajur (butang ↩ setiap lajur diutamakan)
+24	Balut perkataan
+25	global
+26	Mati
+27	Kecilkan saiz fon (klik kanan untuk menukar langkah)
+28	Besarkan saiz fon (klik kanan untuk menukar langkah)
+29	Muka taip
+30	Imbas teks untuk mencari tajuk dan tambah pemisah lajur pada setiap satu (pilih jenis tajuk)
+31	Pemisah automatik…
+32	Sembunyikan nombor lajur, pembahagi, butang dan garis pemisah, bar skrol dan bar maklumat bawah (Ctrl+Tab)
+33	Paparan bersih: Mati
+38	Tetapan Seluruh Aplikasi
+39	Baca merentas lajur
+40	Buka fail teks biasa dengan butang + di atas (atau Ctrl+O), atau seret satu ke dalam tetingkap. Teks mengalir ke bawah setiap lajur, kemudian bersambung ke lajur seterusnya. Semua lajur berkongsi satu lebar, ditetapkan oleh teks paling lebar, sehingga lebar maksimum pilihan anda. Lajur yang anda ubah saiz mengekalkan lebarnya sendiri.
+41	Paparan anda tidak pernah mengubah fail anda.
+42	Perubahan teks (menaip, memotong, menampal, menambah tajuk) ialah satu-satunya perkara yang ditulis oleh Simpan ke dalam fail, dan ia mempunyai buat asal sendiri: Ctrl+Z / Ctrl+Y. Perubahan paparan (lebar lajur, pemisah lajur, balut perkataan, muka taip, saiz fon, jarak) hanya mengubah cara fail dipaparkan. Ia mempunyai buat asal berasingan, Ctrl+Shift+Z / Ctrl+Shift+Y, tidak pernah disimpan ke dalam fail, dan diingati bagi setiap fail hanya dalam data aplikasi sendiri pada komputer ini.
+43	Klik di mana-mana dalam teks untuk mengedit lajur itu, kemudian klik di tempat lain atau tekan Esc untuk selesai. Klik kanan pada satu titik untuk memulakan lajur baharu di situ. Simpan dengan butang Simpan atau Ctrl+S.
+44	Seret tepi kanan mana-mana lajur untuk mengubah saiznya. Klik kanan tepi lajur untuk memulihkan lebar automatik atau membuang pemisah lajur. Tepi tebal menandakan lajur yang anda ubah saiz; tepi putus-putus menandakan pemisah lajur. Hidupkan atau matikan balut perkataan dalam bar alat. Cubit pad sentuh atau tahan Ctrl dan skrol untuk menukar saiz fon. Gunakan bar skrol mendatar, Shift + roda tetikus, atau kekunci anak panah kiri dan kanan untuk bergerak antara lajur.
+45	Lajur teks boleh skrol
+46	Sedia
+47	Klik: set semula lajur ini kepada lebar automatik\nTahan: set semula semua lajur kepada lebar automatik
+48	Set semula lebar lajur
+49	Klik: buang pemisah lajur pada baris ini\nTahan: buang semua pemisah lajur
+50	Buang pemisah lajur
+51	Simpan sebagai…
+52	Buka semula fail dari sesi lepas
+53	Fail baharu
+54	Buka fail…
+55	Fail terkini
+56	Buka dengan aplikasi lain…
+57	Namakan semula…
+58	Buka folder yang mengandungi fail
+59	Muat semula fail dari cakera
+60	Tambah pemisah lajur pada setiap tajuk, menggunakan jenis tajuk lalai (tiada dialog)
+61	Pemisah automatik
+62	Set semula semua tetapan paparan untuk fail ini
+63	Perihal
+64	Tutup (Esc)
+65	Tutup
+66	Versi
+67	Membaca dan mengedit fail teks biasa yang disusun dalam lajur, seperti halaman buku: teks mengalir ke bawah satu lajur dan terus ke lajur seterusnya, dan anda menskrol ke sisi. Anda boleh menetapkan lebar lajur, balut perkataan bagi setiap fail atau lajur, memulakan lajur baharu di mana-mana (atau pada setiap tajuk), dan menambah tajuk anda sendiri.
+68	Semuanya berlaku pada komputer anda. Aplikasi berfungsi di luar talian dan fail anda tidak pernah dimuat naik.
+69	© 2026 Column TXT Viewer & Editor.
+70	Pintasan
+71	Hanya yang khusus untuk aplikasi ini. Pintasan biasa (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C dan sebagainya) berfungsi seperti yang dijangka.
+72	Lajur dan tajuk (semasa mengedit lajur)
+73	Mulakan lajur baharu pada kursor
+74	Mulakan lajur baharu pada permulaan baris
+75	Tambah tajuk anda di bawah baris ini
+76	Mulakan lajur baharu dan tambah tajuk anda
+77	Selesai mengedit lajur
+78	Paparan
+79	Buat asal / buat semula perubahan paparan (lebar, balut, pemisah, saiz), berasingan daripada buat asal teks
+80	Paparan bersih hidup / mati
+81	Tetikus
+82	Klik kanan teks
+83	Pemisah lajur, Tambah tajuk, Menu tajuk
+84	Klik kanan garis lajur
+85	Set semula lebar, buang pemisah
+86	Seret garis lajur
+87	Ubah saiz lajur
+88	Tahan butang atau item menu
+89	Tindakan "Tahan"nya (ditunjukkan dalam petua alat)
+90	Klik kanan tab
+91	Buka dengan, namakan semula, folder, muat semula, pemisah automatik, set semula paparan
+92	Klik kanan bar kawalan
+93	Kelegapan bar dan bar skrol
+94	Klik kanan A− / A+
+95	Langkah saiz fon
+96	Simpan perubahan?
+97	Jangan simpan
+98	Batal
+99	Tambah tajuk
+100	Batal: tutup dan buat asal perubahan (Esc)
+101	Pilih salah satu tajuk anda. "Tambah tajuk" dalam menu klik kanan kemudian terus menambahnya di bawah baris itu (tahan untuk turut memulakan lajur baharu pada tajuk). Kembali ke sini bila-bila masa dengan "Menu tajuk…" dalam menu klik kanan.
+102	Buat tajuk
+103	Mula daripada:
+104	Lebar penuh:
+105	Panjang rangkaian {fill}
+106	Tetapan isian:
+107	Lebar lajur
+108	Tetapkan bilangan
+109	Aksara dalam setiap rangkaian {fill}
+110	Aksara dalam setiap rangkaian isian
+111	aksara setiap satu
+112	Nombor untuk tajuk {n} seterusnya dalam fail ini:
+113	auto
+114	Biarkan kosong untuk meneruskan kiraan daripada tajuk di atas. Tajuk seterusnya meneruskan kiraan dari sini.
+115	Teks tajuk
+116	Taip tajuk, atau mula daripada salah satu di atas. {n} menjadi nombor tajuk; {fill:=} mengulang = sehingga lebar lajur semasa, {fill:=:10} membuat 10 daripadanya.
+117	Tambah ke senarai →
+118	Tajuk anda
+119	Simpan perubahan anda dan tutup
+120	Simpan & Tutup
+121	Tambah tajuk yang dipilih di bawah baris (ia menjadi tajuk yang ditambah oleh "Tambah tajuk")
+122	Tambah
+123	Tambah pemisah lajur pada tajuk
+124	Tandakan jenis baris yang dikira sebagai tajuk. Setiap satu memulakan lajur baharu.
+125	Pilih semua
+126	Tentukan jenis tajuk baharu
+127	Nama
+128	Nama (pilihan)
+129	Cara memadankan
+130	Baris bermula dengan
+131	Baris mengandungi
+132	Seluruh baris ialah
+133	Ungkapan nalar
+134	Teks atau corak
+135	cth. Episod, ***, Hari
+136	Padan huruf besar/kecil
+137	Tambah jenis
+138	Buang dahulu pemisah lajur sedia ada fail ini
+139	Tambah pemisah
+140	Tunjukkan ganti (Ctrl+Shift+F)
+141	Tunjukkan ganti
+142	Padanan sebelumnya (Shift+Enter)
+143	Padanan sebelumnya
+144	Padanan seterusnya (Enter)
+145	Padanan seterusnya
+146	Ganti dengan
+147	Ganti padanan ini (Enter)
+148	Ganti semua padanan (Ctrl+Alt+Enter)
+149	Ganti semua
+150	Pisahkan lajur pada permulaan baris
+151	Pisahkan lajur di sini
+152	Buat, edit dan pilih tajuk anda, dan tetapkan nombor {n} seterusnya
+153	Menu tajuk…
+154	Potong
+155	Salin
+156	Tampal
+157	Buat asal
+158	Buat semula
+159	Pilih Semua
+160	other={n} aksara
+161	other={n} lajur
+162	other={n} pemisah lajur
+163	other=Tambah {n} pemisah lajur
+164	other=Buang {n} pemisah lajur
+165	other={n} aksara dipilih
+166	other=Menambah {n} pemisah lajur pada tajuk (pemisah lama dibuang)
+167	other=Menambah {n} pemisah lajur pada tajuk
+168	other={n} ditemui
+169	other={n} pemisah lajur akan ditambah, menggantikan yang sedia ada.
+170	other={n} pemisah lajur akan ditambah.
+171	other=Tiada tajuk dipilih; {n} pemisah sedia ada akan dibuang.
+172	other=Memotong {n} aksara
+173	other=Menyalin {n} aksara
+174	other=Menampal {n} aksara
+175	other=Membuka semula {n} fail dari sesi lepas.
+176	other=Menggantikan {n} padanan (Ctrl+Z membuat asal)
+177	Seret untuk mengubah saiz lajur ini
+178	Ubah saiz lajur {col}
+179	Klik: set semula lajur ini kepada lebar automatik\nTahan: set semula semua lajur
+180	Set semula lajur {col} kepada lebar automatik
+181	Balut perkataan hidup untuk lajur ini (klik untuk mematikan)\nTahan: semua lajur kembali mengikut tetapan Balut perkataan bar alat
+182	Balut perkataan mati untuk lajur ini (klik untuk menghidupkan)\nTahan: semua lajur kembali mengikut tetapan Balut perkataan bar alat
+183	Togol balut perkataan untuk lajur {col}
+184	Balut perkataan diset semula untuk semua lajur (hidup)
+185	Balut perkataan diset semula untuk semua lajur (mati)
+186	Klik: buang pemisah lajur ini\nTahan: buang semua pemisah lajur
+187	Buang pemisah lajur sebelum lajur {col}
+188	Lajur {col} disembunyikan kerana ia hanya mempunyai baris kosong
+189	Lajur {cols} disembunyikan kerana ia hanya mempunyai baris kosong
+190	Seret untuk mengubah saiz lajur ini.\nKlik kanan untuk pilihan.
+191	Penuding: baris {line}
+192	Kursor: baris {line}, lajur {col}
+193	({n} kosong disembunyikan)
+194	perubahan belum disimpan
+195	Saiz fon
+196	Jarak lajur
+197	Lebar lajur maks
+198	Balut perkataan lajur
+199	Alihkan pemisah lajur
+200	Perubahan paparan sahaja (saiz fon, muka taip, jarak, lebar, balut perkataan, pemisah lajur).\nSuntingan teks menggunakan Ctrl+Z / Ctrl+Y.
+201	Buat asal perubahan paparan: {what}
+202	Buat asal perubahan paparan (tiada apa untuk dibuat asal)
+203	Buat semula perubahan paparan: {what}
+204	Buat semula perubahan paparan (tiada apa untuk dibuat semula)
+205	Edit lajur {col}
+206	Mengedit lajur {col}
+207	klik di luar atau tekan Esc untuk selesai · Ctrl+Enter memisahkan lajur di sini · Ctrl+Shift+Enter memisahkannya pada permulaan baris · Alt+Enter menambah tajuk di bawah baris ini · Ctrl+Alt+Enter: pisahkan di sini dan tambah tajuk
+208	Pergi ke baris (1–{max})
+209	Ctrl+C salin · Ctrl+X potong · Delete membuang · taip untuk menggantikan
+210	butang ↶ dalam bar tajuk membuat asal
+211	Padanan pertama: {text}
+212	Tiada baris jenis ini dalam fail ini
+213	Jenis tajuk anda
+214	(padan huruf besar/kecil)
+215	(tidak sah)
+216	Tiada pemisah baharu dengan jenis tajuk ini.
+217	Tajuk
+218	Ctrl+Z membuat asal
+219	TAJUK
+220	Bab
+221	Bahagian
+222	Belum ada tajuk: tambah satu ke senarai.
+223	Setiap rangkaian {fill} sepanjang {count} aksara, tidak kira lebar lajur. Ditulis sebagai {fill:-:{count}}.
+224	Hanya sepadan dengan lebar lajur tempat anda menambahnya, diukur semasa anda menambahnya. Saiznya tidak berubah kemudian.
+225	"Tambah tajuk" kini menambah: {header}
+226	Tidak dapat menyimpan: {error}
+227	Dimuat turun dan bukannya disimpan di tempat kerana {reason}.
+228	{name} mempunyai perubahan yang belum disimpan. Simpan sebelum menutup?
+229	Fail ini mempunyai perubahan yang belum disimpan. Simpan sebelum menutup?
+230	Tutup {name}
+231	Fail ini telah dialihkan, dinamakan semula atau dipadam di luar aplikasi.\nGunakan Simpan sebagai untuk menyimpan teks yang ditunjukkan di sini.
+232	{name} mempunyai perubahan yang belum disimpan. Aplikasi lain akan membuka versi terakhir yang disimpan. Teruskan?
+233	Mencari {name} pada komputer anda…
+234	Pilih aplikasi untuk membuka {name}.
+235	Tidak dapat menunjukkan Buka dengan: {error}
+236	Muat semula {name} dari cakera? Perubahan anda yang belum disimpan akan diganti (Ctrl+Z mengembalikannya).
+237	Tidak dapat memuat semula {name}: {error}
+238	{name} sudah terkini
+239	{name} dimuat semula dari cakera
+240	"{name}" tidak boleh digunakan sebagai nama fail (ia tidak boleh kosong atau mengandungi \ / : * ? " < > |).
+241	Tidak dapat menamakan semula {name}: {error}
+242	{old} dinamakan semula kepada {name}
+243	Tidak dapat membuka folder: {error}
+244	fail ini
+245	Tidak dapat membuka {name}: {error}
+246	Buka semula fail dari sesi lepas ({n})
+247	Membuka semula {ok} daripada {total} fail; {failed} tidak dapat dibuka.
+248	tidak ditemui
+249	Buang daripada fail terkini
+250	Buang {name} daripada fail terkini
+251	Tidak dapat membuka fail itu: {error}
+252	Tidak dapat membaca {name}.
+253	Saiz fon {size}px
+254	Langkah saiz fon: {size}px
+255	Lebar Lajur Maks: {px} px ({pct}%)\nLebar terbesar yang boleh dicapai lajur. Lajur yang anda ubah saiz mengekalkan lebarnya sendiri.\nSeret untuk menukar.
+256	Saiz fon: {px} px\nSeret untuk menukar. Ctrl+roda atau cubitan pad sentuh juga berfungsi; klik kanan A− / A+ untuk memilih saiz langkah.
+257	Jarak antara lajur: {px} px\nSeret untuk menukar.
+258	Bahasa
+259	Automatik (bahasa komputer)
+260	Tidak dapat membuka fail: {error}
+261	{i} daripada {total}
+262	Tiada hasil
+263	Menggantikan 1 padanan
+264	Status lebar: Diubah saiz oleh anda
+265	Status lebar: Lebar automatik dikongsi
+266	Status lebar: Lebar sama dengan lajur asal sambungannya
+267	Status pemisah: Pemisah lajur memulakan lajur seterusnya
+268	Status pemisah: Tiada pemisah
+269	balut perkataan hidup
+270	balut perkataan mati
+271	Balut perkataan hidup
+272	Balut perkataan mati
+273	Tiada perubahan paparan untuk dibuat asal
+274	Tiada perubahan paparan untuk dibuat semula
+275	Tiada apa untuk dibuat asal
+276	Tiada apa untuk dibuat semula
+277	Menambah tajuk dan memulakan lajur baharu di situ
+278	Menambah tajuk
+279	Disimpan
+280	{name} disimpan
+281	{name} dimuat turun
+282	Tetapan paparan {name} diset semula kepada lalai dan pemisah lajur dibuang
+283	Tetapan paparan {name} diset semula kepada lalai
+284	Paparan bersih: Hidup
+285	Semua lajur diset semula kepada lebar automatik
+286	Pergi
+287	Lajur ini kosong: taip sesuatu di dalamnya sebelum memulakan lajur baharu.
+288	Ini ialah permulaan teks: lajur baharu tidak boleh bermula sebelumnya.
+289	Baris ini sudah memulakan lajurnya: tiada apa-apa di atasnya dalam lajur untuk dipisahkan.
+290	Hanya ada ruang kosong di atas titik ini dalam lajur: memisahkan di sini akan meninggalkan lajur kosong.
+291	Pemisah lajur tidak boleh berada pada permulaan atau penghujung teks.
+292	Tambah pemisah lajur
+293	Baris bergaris bawah dengan === atau ---
+294	Baris yang bermula dengan Bab, Bahagian, Seksyen, Buku, Babak, Adegan, Prolog dan perkataan seumpamanya
+295	Tajuk bernombor, seperti "1. Pengenalan" atau "IV. Penamat"
+296	Baris pendek HURUF BESAR SEMUA
+297	Baris pendek seperti tajuk yang berdiri sendiri di antara baris kosong
+298	Baris kosong (lajur bermula pada teks pertama selepas setiap baris kosong)
+299	Tiada tajuk ditemui untuk dipisahkan.
+300	Buka fail dahulu, kemudian imbas untuk mencari tajuk.
+301	Bermula dengan
+302	Mengandungi
+303	Jangan pilih apa-apa
+304	Simpan jenis
+305	Taip teks atau corak yang ada pada baris tajuk.
+306	Ungkapan nalar itu tidak sah.
+307	cth. ^Hari \d+$
+308	Buang semua pemisah lajur
+309	Semua pemisah lajur dibuang
+310	Mulakan tajuk anda daripada ini. Garisnya disaizkan mengikut lebar semasa lajur tempat anda menambahnya, dan mengekalkan panjang itu selepas itu.
+311	Mulakan tajuk anda daripada ini
+312	Tambah Tajuk
+313	Taip tajuk dahulu (atau mula daripada salah satu jenis di atas).
+314	Simpan perubahan
+315	Menu tajuk
+316	Buat tajuk dahulu, kemudian pilih.
+317	Klik kanan pada baris teks untuk memilih tempat lajur baharu bermula
+318	Klik kanan pada baris teks untuk memilih tempat tajuk diletakkan
+319	Klik: pilih atau buat tajuk untuk ditambah (anda belum mempunyai tajuk lalai)
+320	Klik: tambah tajuk pilihan anda di bawah baris ini\nTahan: mulakan lajur baharu dan tambah tajuk di situ\nTukar tajuk dengan Menu tajuk… di bawah\nSemasa menaip: Alt+Enter menambahnya di bawah baris kursor, Ctrl+Alt+Enter turut memulakan lajur baharu di situ
+321	Papan keratan tidak tersedia di sini; gunakan Ctrl+C sebaliknya.
+322	Pelayar tidak membenarkan membaca papan keratan. Klik ke dalam teks dan tekan Ctrl+V sebaliknya.
+323	Papan keratan tiada teks untuk ditampal.
+332	Fail teks
+334	Fail ini telah diubah di luar aplikasi sejak anda membuka, memuat semula atau menyimpannya.\nKlik ikon ini untuk memuatkan versi baharu (perubahan anda yang belum disimpan akan diganti).
+335	Fail ini telah diubah di luar aplikasi sejak anda membuka, memuat semula atau menyimpannya.\nKlik ikon ini untuk memuatkan versi baharu.
+336	Perubahan belum disimpan
+337	Pilih program lain untuk membuka fail ini (Windows "Buka dengan")
+338	Simpan fail ini dahulu: ia belum ada pada komputer anda
+339	Tunjukkan fail ini dalam File Explorer
+340	Aplikasi tidak tahu folder mana fail ini berada
+341	Namakan semula fail ini pada cakera
+342	Tukar nama yang akan digunakan untuk menyimpan fail baharu ini
+343	Baca semula fail dari cakera (mengambil perubahan yang dibuat dalam program lain)
+344	Tukar ke tab ini dahulu
+346	Fail ini belum disimpan pada komputer anda, jadi tiada apa untuk dimuat semula.
+347	Nama fail baharu
+350	Set semula tetapan paparan
+351	diseret masuk
+355	Tiada fail terkini
+356	Kosongkan fail terkini
+357	Fail terkini dikosongkan.
+358	Tidak dapat membuka fail itu.
+359	Fail teks
+360	Tidak dapat membaca fail itu.
+362	Hidup
+363	Langkah saiz fon untuk A− / A+
+364	1 (lalai)
+365	Kedudukan lompatan skrol (dari tepi kiri)
+366	Tempat paparan meletakkan garis lajur apabila ia menskrol untuk anda: apabila menaip atau pemisah papan kekunci memulakan lajur baharu, apabila buat asal atau buat semula mengalihkan kursor keluar skrin, dan apabila fail baharu dibuka.\n0% = tepi kiri, 50% = tengah skrin. Tetapan seluruh aplikasi.
+367	Kelegapan bar kawalan dan bar skrol
+368	Buat, edit dan pilih tajuk anda
+372	Sembunyikan ganti
+373	Buka fail dahulu.
+374	Buka dengan
+375	Bab {n}
+376	Bahagian {n}

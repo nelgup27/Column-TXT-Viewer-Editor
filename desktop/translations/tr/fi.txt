@@ -1,0 +1,354 @@
+0	Kumoa näkymän muutos
+1	Tee näkymän muutos uudelleen
+2	Avaa tiedostoja
+3	Uusi tiedosto, avaa tiedosto tai viimeisimmät tiedostot
+4	Uuden välilehden valikko
+5	Avaa TXT-tiedosto
+6	Avaa TXT-tiedosto
+7	Aloita uusi, tyhjä tekstitiedosto
+8	Uusi
+9	Tallenna (Ctrl+S)\nHiiren oikea: Tallenna nimellä…
+10	Tallenna
+11	Tallenna nimellä… (Ctrl+Shift+S)
+12	Tallenna nimellä
+13	Etsi… (Ctrl+F)
+14	Etsi
+15	Korvaa… (Ctrl+Shift+F)
+16	Korvaa
+17	Siirry riville… (Ctrl+G)
+18	Siirry riville
+19	Ei tiedostoa ladattuna
+20	Sarakkeen enimmäisleveys
+21	Fonttikoko
+22	Väli
+23	Ota rivitys käyttöön tai pois kaikista sarakkeista (sarakkeen oma ↩-painike ohittaa tämän)
+24	Yleinen
+25	rivitys
+26	Pois
+27	Pienennä fonttikokoa (muuta askelta hiiren oikealla)
+28	Suurenna fonttikokoa (muuta askelta hiiren oikealla)
+29	Kirjasin
+30	Etsi tekstistä otsikot ja lisää sarakkeenvaihto jokaisen kohdalle (valitse, millaiset otsikot)
+31	Automaattinen vaihto…
+32	Piilota sarakenumerot, erottimet, painikkeet ja vaihtoviivat, vierityspalkki ja alareunan tietopalkki (Ctrl+Tab)
+33	Puhdas näkymä: pois
+38	Koko sovelluksen asetukset
+39	Lue sarakkeiden poikki
+40	Avaa tekstitiedosto ylhäällä olevalla +-painikkeella (tai Ctrl+O) tai vedä se ikkunaan. Teksti virtaa alas jokaisessa sarakkeessa ja jatkuu sitten seuraavaan. Kaikilla sarakkeilla on sama leveys, joka määräytyy leveimmän tekstin mukaan valitsemaasi enimmäisleveyteen asti. Sarake, jonka kokoa muutat, pitää oman leveytensä.
+41	Näkymäsi ei koskaan muuta tiedostoasi.
+42	Tekstimuutokset (kirjoittaminen, leikkaaminen, liittäminen, otsikon lisääminen) ovat ainoa asia, jonka Tallenna kirjoittaa tiedostoon, ja niillä on oma kumoamisensa: Ctrl+Z / Ctrl+Y. Näkymän muutokset (sarakkeiden leveydet, sarakkeenvaihdot, rivitys, kirjasin, fonttikoko, väli) muuttavat vain sitä, miten tiedosto näytetään. Niillä on erillinen kumoaminen, Ctrl+Shift+Z / Ctrl+Shift+Y, niitä ei koskaan tallenneta tiedostoon, ja ne muistetaan tiedostokohtaisesti vain sovelluksen omissa tiedoissa tällä tietokoneella.
+43	Napsauta mitä tahansa kohtaa tekstissä muokataksesi sitä saraketta, ja lopeta napsauttamalla muualle tai painamalla Esc. Aloita uusi sarake jostakin kohdasta napsauttamalla sitä hiiren oikealla. Tallenna Tallenna-painikkeella tai Ctrl+S.
+44	Muuta sarakkeen kokoa vetämällä sen oikeasta reunasta. Palauta automaattinen leveys tai poista sarakkeenvaihto napsauttamalla sarakkeen reunaa hiiren oikealla. Paksu reuna merkitsee saraketta, jonka kokoa olet muuttanut; katkoviivareuna merkitsee sarakkeenvaihtoa. Ota rivitys käyttöön tai pois työkalupalkista. Muuta fonttikokoa nipistämällä kosketuslevyä tai vierittämällä Ctrl pohjassa. Siirry sarakkeiden välillä vaakavierityspalkilla, Shift + hiiren rullalla tai vasemmalla ja oikealla nuolinäppäimellä.
+45	Vieritettävät tekstisarakkeet
+46	Valmis
+47	Napsautus: palauta tämän sarakkeen leveys automaattiseksi\nPito: palauta kaikkien sarakkeiden leveys automaattiseksi
+48	Palauta sarakkeen leveys
+49	Napsautus: poista tämän rivin sarakkeenvaihto\nPito: poista kaikki sarakkeenvaihdot
+50	Poista sarakkeenvaihto
+51	Tallenna nimellä…
+52	Avaa edellisen istunnon tiedostot uudelleen
+53	Uusi tiedosto
+54	Avaa tiedosto…
+55	Viimeisimmät tiedostot
+56	Avaa toisella sovelluksella…
+57	Nimeä uudelleen…
+58	Avaa sisältävä kansio
+59	Lataa tiedosto levyltä uudelleen
+60	Lisää sarakkeenvaihto jokaisen otsikon kohdalle oletusotsikkotyypeillä (ei valintaikkunaa)
+61	Automaattinen vaihto
+62	Palauta kaikki tämän tiedoston näkymäasetukset
+63	Tietoja
+64	Sulje (Esc)
+65	Sulje
+66	Versio
+67	Lukee ja muokkaa pelkkiä tekstitiedostoja sarakkeisiin aseteltuina kuin kirjan sivuja: teksti virtaa alas yhdessä sarakkeessa ja jatkuu seuraavaan, ja vierität sitä sivuttain. Voit asettaa sarakkeiden leveydet, rivityksen tiedostokohtaisesti tai sarakekohtaisesti, aloittaa uusia sarakkeita mihin haluat (tai jokaisen otsikon kohdalta) ja lisätä omia otsikoitasi.
+68	Kaikki tapahtuu tietokoneellasi. Sovellus toimii ilman verkkoyhteyttä, eikä tiedostojasi koskaan ladata palvelimelle.
+69	© 2026 Column TXT Viewer & Editor.
+70	Pikanäppäimet
+71	Vain tälle sovellukselle ominaiset. Tavalliset (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C ja niin edelleen) toimivat odotetusti.
+72	Sarakkeet ja otsikot (saraketta muokattaessa)
+73	Aloita uusi sarake kohdistimen kohdalta
+74	Aloita uusi sarake rivin alusta
+75	Lisää otsikkosi tämän rivin alle
+76	Aloita uusi sarake ja lisää otsikkosi
+77	Lopeta sarakkeen muokkaus
+78	Näkymä
+79	Kumoa / tee uudelleen näkymän muutos (leveydet, rivitys, vaihdot, koot), erillään tekstin kumoamisesta
+80	Puhdas näkymä päälle / pois
+81	Hiiri
+82	Napsauta tekstiä hiiren oikealla
+83	Sarakkeenvaihdot, Lisää otsikko, Otsikkovalikko
+84	Napsauta sarakeviivaa hiiren oikealla
+85	Palauta leveys, poista vaihto
+86	Vedä sarakeviivaa
+87	Muuta sarakkeen kokoa
+88	Pidä painiketta tai valikon kohtaa painettuna
+89	Sen "Pito"-toiminto (näkyy sen työkaluvihjeessä)
+90	Napsauta välilehteä hiiren oikealla
+91	Avaa sovelluksella, nimeä uudelleen, kansio, lataa uudelleen, automaattinen vaihto, palauta näkymä
+92	Napsauta ohjauspalkkia hiiren oikealla
+93	Palkin ja vierityspalkin peittävyys
+94	Napsauta A− / A+ hiiren oikealla
+95	Fonttikoon askel
+96	Tallennetaanko muutokset?
+97	Älä tallenna
+98	Peruuta
+99	Lisää otsikko
+100	Peruuta: sulje ja kumoa muutokset (Esc)
+101	Valitse yksi otsikoistasi. Hiiren oikean valikon "Lisää otsikko" lisää sen sitten heti tuon rivin alle (pidä sitä painettuna aloittaaksesi myös uuden sarakkeen otsikon kohdalta). Palaa tänne milloin tahansa hiiren oikean valikon kohdalla "Otsikkovalikko…".
+102	Tee otsikko
+103	Aloita mallista:
+104	Koko leveys:
+105	Kuinka pitkiä {fill}-jaksot ovat
+106	Täyttöasetukset:
+107	Sarakkeen leveys
+108	Aseta määrä
+109	Merkkejä kussakin {fill}-jaksossa
+110	Merkkejä kussakin täyttöjaksossa
+111	merkkiä kukin
+112	Seuraavan {n}-otsikon numero tässä tiedostossa:
+113	auto
+114	Jätä tyhjäksi, jos haluat jatkaa laskemista yläpuolella olevasta otsikosta. Myöhemmät otsikot jatkavat laskemista tästä.
+115	Otsikon teksti
+116	Kirjoita otsikko tai aloita jostakin yllä olevasta. {n} on otsikon numero; {fill:=} toistaa merkkiä = nykyisen sarakkeen leveyteen asti, {fill:=:10} tekee niitä 10.
+117	Lisää luetteloon →
+118	Omat otsikot
+119	Säilytä muutokset ja sulje
+120	Tallenna ja sulje
+121	Lisää valittu otsikko rivin alle (siitä tulee otsikko, jonka "Lisää otsikko" lisää)
+122	Lisää
+123	Lisää sarakkeenvaihdot otsikoiden kohdalle
+124	Valitse, millaiset rivit lasketaan otsikoiksi. Jokainen niistä aloittaa uuden sarakkeen.
+125	Valitse kaikki
+126	Määritä uusi otsikkotyyppi
+127	Nimi
+128	Nimi (valinnainen)
+129	Vastaavuustapa
+130	Rivi alkaa
+131	Rivi sisältää
+132	Koko rivi on
+133	Säännöllinen lauseke
+134	Teksti tai kuvio
+135	esim. Jakso, ***, Päivä
+136	Sama kirjainkoko
+137	Lisää tyyppi
+138	Poista ensin tämän tiedoston nykyiset sarakkeenvaihdot
+139	Lisää vaihdot
+140	Näytä korvaus (Ctrl+Shift+F)
+141	Näytä korvaus
+142	Edellinen osuma (Shift+Enter)
+143	Edellinen osuma
+144	Seuraava osuma (Enter)
+145	Seuraava osuma
+146	Korvaa tekstillä
+147	Korvaa tämä osuma (Enter)
+148	Korvaa kaikki osumat (Ctrl+Alt+Enter)
+149	Korvaa kaikki
+150	Vaihda sarake rivin alussa
+151	Vaihda sarake tästä
+152	Tee, muokkaa ja valitse otsikoitasi ja aseta seuraava {n}-numero
+153	Otsikkovalikko…
+154	Leikkaa
+155	Kopioi
+156	Liitä
+157	Kumoa
+158	Tee uudelleen
+159	Valitse kaikki
+160	one={n} merkki|other={n} merkkiä
+161	one={n} sarake|other={n} saraketta
+162	one={n} sarakkeenvaihto|other={n} sarakkeenvaihtoa
+163	one=Lisää {n} sarakkeenvaihto|other=Lisää {n} sarakkeenvaihtoa
+164	one=Poista {n} sarakkeenvaihto|other=Poista {n} sarakkeenvaihtoa
+165	one={n} merkki valittu|other={n} merkkiä valittu
+166	one=Lisättiin {n} sarakkeenvaihto otsikoiden kohdalle (vanhat vaihdot poistettu)|other=Lisättiin {n} sarakkeenvaihtoa otsikoiden kohdalle (vanhat vaihdot poistettu)
+167	one=Lisättiin {n} sarakkeenvaihto otsikoiden kohdalle|other=Lisättiin {n} sarakkeenvaihtoa otsikoiden kohdalle
+168	one={n} löytyi|other={n} löytyi
+169	one={n} sarakkeenvaihto lisätään nykyisten tilalle.|other={n} sarakkeenvaihtoa lisätään nykyisten tilalle.
+170	one={n} sarakkeenvaihto lisätään.|other={n} sarakkeenvaihtoa lisätään.
+171	one=Otsikoita ei valittu; {n} nykyinen vaihto poistetaan.|other=Otsikoita ei valittu; {n} nykyistä vaihtoa poistetaan.
+172	one=Leikattiin {n} merkki|other=Leikattiin {n} merkkiä
+173	one=Kopioitiin {n} merkki|other=Kopioitiin {n} merkkiä
+174	one=Liitettiin {n} merkki|other=Liitettiin {n} merkkiä
+175	one=Avattiin uudelleen {n} tiedosto edellisestä istunnosta.|other=Avattiin uudelleen {n} tiedostoa edellisestä istunnosta.
+176	one=Korvattiin {n} osuma (Ctrl+Z kumoaa)|other=Korvattiin {n} osumaa (Ctrl+Z kumoaa)
+177	Muuta tämän sarakkeen kokoa vetämällä
+178	Muuta sarakkeen {col} kokoa
+179	Napsautus: palauta tämän sarakkeen leveys automaattiseksi\nPito: palauta kaikki sarakkeet
+180	Palauta sarakkeen {col} leveys automaattiseksi
+181	Rivitys on käytössä tässä sarakkeessa (poista käytöstä napsauttamalla)\nPito: kaikki sarakkeet noudattavat taas työkalupalkin rivitysasetusta
+182	Rivitys on pois käytöstä tässä sarakkeessa (ota käyttöön napsauttamalla)\nPito: kaikki sarakkeet noudattavat taas työkalupalkin rivitysasetusta
+183	Vaihda sarakkeen {col} rivitys
+184	Rivitys palautettu kaikille sarakkeille (käytössä)
+185	Rivitys palautettu kaikille sarakkeille (pois)
+186	Napsautus: poista tämä sarakkeenvaihto\nPito: poista kaikki sarakkeenvaihdot
+187	Poista sarakkeen {col} edellä oleva sarakkeenvaihto
+188	Sarake {col} on piilotettu, koska siinä on vain tyhjiä rivejä
+189	Sarakkeet {cols} on piilotettu, koska niissä on vain tyhjiä rivejä
+190	Muuta tämän sarakkeen kokoa vetämällä.\nLisää vaihtoehtoja hiiren oikealla.
+191	Osoitin: rivi {line}
+192	Kohdistin: rivi {line}, sarake {col}
+193	({n} tyhjää piilotettu)
+194	tallentamattomia muutoksia
+195	Fonttikoko
+196	Sarakeväli
+197	Sarakkeen enimmäisleveys
+198	Sarakkeen rivitys
+199	Siirrä sarakkeenvaihtoja
+200	Vain näkymän muutokset (fonttikoko, kirjasin, väli, leveydet, rivitys, sarakkeenvaihdot).\nTekstimuokkaukset käyttävät Ctrl+Z / Ctrl+Y.
+201	Kumoa näkymän muutos: {what}
+202	Kumoa näkymän muutos (ei kumottavaa)
+203	Tee näkymän muutos uudelleen: {what}
+204	Tee näkymän muutos uudelleen (ei uudelleen tehtävää)
+205	Muokkaa saraketta {col}
+206	Muokataan saraketta {col}
+207	lopeta napsauttamalla ulkopuolelle tai painamalla Esc · Ctrl+Enter vaihtaa sarakkeen tästä · Ctrl+Shift+Enter vaihtaa sen rivin alusta · Alt+Enter lisää otsikon tämän rivin alle · Ctrl+Alt+Enter: vaihda tästä ja lisää otsikko
+208	Siirry riville (1–{max})
+209	Ctrl+C kopioi · Ctrl+X leikkaa · Delete poistaa · korvaa kirjoittamalla
+210	otsikkorivin ↶-painike kumoaa
+211	Ensimmäinen osuma: {text}
+212	Tässä tiedostossa ei ole tämän tyyppisiä rivejä
+213	Omat otsikkotyypit
+214	(sama kirjainkoko)
+215	(virheellinen)
+216	Ei uusia vaihtoja näillä otsikkotyypeillä.
+217	Otsikko
+218	Ctrl+Z kumoaa
+219	OTSIKKO
+220	Luku
+221	Osa
+222	Ei vielä otsikoita: lisää yksi luetteloon.
+223	Jokainen {fill}-jakso on {count} merkkiä pitkä sarakkeen leveydestä riippumatta. Kirjoitetaan {fill:-:{count}}.
+224	Vastaa vain sen sarakkeen leveyttä, johon lisäät sen, lisäyshetkellä mitattuna. Koko ei muutu myöhemmin.
+225	"Lisää otsikko" lisää nyt: {header}
+226	Tallennus epäonnistui: {error}
+227	Ladattiin tallentamisen sijaan, koska {reason}.
+228	Tiedostossa {name} on tallentamattomia muutoksia. Haluatko tallentaa ne ennen sulkemista?
+229	Tässä tiedostossa on tallentamattomia muutoksia. Haluatko tallentaa ne ennen sulkemista?
+230	Sulje {name}
+231	Tämä tiedosto siirrettiin, nimettiin uudelleen tai poistettiin sovelluksen ulkopuolella.\nSäilytä tässä näkyvä teksti valitsemalla Tallenna nimellä.
+232	Tiedostossa {name} on tallentamattomia muutoksia. Toinen sovellus avaa viimeksi tallennetun version. Jatketaanko?
+233	Etsitään tiedostoa {name} tietokoneeltasi…
+234	Valitse sovellus, jolla {name} avataan.
+235	Avaa sovelluksella -valintaa ei voitu näyttää: {error}
+236	Ladataanko {name} levyltä uudelleen? Tallentamattomat muutoksesi korvataan (Ctrl+Z palauttaa ne).
+237	Tiedostoa {name} ei voitu ladata uudelleen: {error}
+238	{name} on jo ajan tasalla
+239	{name} ladattiin levyltä uudelleen
+240	"{name}" ei kelpaa tiedostonimeksi (se ei voi olla tyhjä eikä sisältää merkkejä \ / : * ? " < > |).
+241	Tiedostoa {name} ei voitu nimetä uudelleen: {error}
+242	{old} nimettiin uudelleen: {name}
+243	Kansiota ei voitu avata: {error}
+244	tämä tiedosto
+245	Tiedostoa {name} ei voitu avata: {error}
+246	Avaa edellisen istunnon tiedostot uudelleen ({n})
+247	Avattiin uudelleen {ok}/{total} tiedostoa; {failed} ei voitu avata.
+248	ei löytynyt
+249	Poista viimeisimmistä tiedostoista
+250	Poista {name} viimeisimmistä tiedostoista
+251	Tiedostoa ei voitu avata: {error}
+252	Tiedostoa {name} ei voitu lukea.
+253	Fonttikoko {size}px
+254	Fonttikoon askel: {size}px
+255	Sarakkeen enimmäisleveys: {px} px ({pct} %)\nLevein mahdollinen sarake. Sarakkeet, joiden kokoa olet muuttanut, pitävät oman leveytensä.\nMuuta vetämällä.
+256	Fonttikoko: {px} px\nMuuta vetämällä. Myös Ctrl+rulla tai kosketuslevyn nipistys toimii; valitse askelkoko napsauttamalla A− / A+ hiiren oikealla.
+257	Sarakkeiden väli: {px} px\nMuuta vetämällä.
+258	Kieli
+259	Automaattinen (tietokoneen kieli)
+260	Tiedostoa ei voitu avata: {error}
+261	{i}/{total}
+262	Ei tuloksia
+263	Korvattiin 1 osuma
+264	Leveyden tila: muuttamasi
+265	Leveyden tila: jaettu automaattinen leveys
+266	Leveyden tila: sama leveys kuin sarakkeella, josta teksti jatkuu
+267	Vaihdon tila: sarakkeenvaihto aloittaa seuraavan sarakkeen
+268	Vaihdon tila: ei vaihtoa
+269	rivitys käytössä
+270	rivitys pois
+271	Rivitys käytössä
+272	Rivitys pois
+273	Ei kumottavaa näkymän muutosta
+274	Ei uudelleen tehtävää näkymän muutosta
+275	Ei kumottavaa
+276	Ei uudelleen tehtävää
+277	Lisättiin otsikko ja aloitettiin siihen uusi sarake
+278	Lisättiin otsikko
+279	Tallennettu
+280	{name} tallennettu
+281	{name} ladattu
+282	Tiedoston {name} näkymäasetukset palautettu oletuksiin ja sarakkeenvaihdot poistettu
+283	Tiedoston {name} näkymäasetukset palautettu oletuksiin
+284	Puhdas näkymä: päällä
+285	Kaikkien sarakkeiden leveys palautettu automaattiseksi
+286	Siirry
+287	Tämä sarake on tyhjä: kirjoita siihen jotain ennen uuden sarakkeen aloittamista.
+288	Tämä on tekstin aivan alku: uusi sarake ei voi alkaa ennen sitä.
+289	Tämä rivi aloittaa jo sarakkeensa: sen yläpuolella sarakkeessa ei ole mitään erotettavaa.
+290	Tämän kohdan yläpuolella sarakkeessa on vain tyhjää: vaihto tähän jättäisi tyhjän sarakkeen.
+291	Sarakkeenvaihto ei voi olla tekstin aivan alussa tai lopussa.
+292	Lisää sarakkeenvaihto
+293	Rivit, jotka on alleviivattu merkeillä === tai ---
+294	Rivit, jotka alkavat sanoilla Luku, Osa, Jakso, Kirja, Näytös, Kohtaus, Prologi ja vastaavilla
+295	Numeroidut otsikot, kuten "1. Johdanto" tai "IV. Loppu"
+296	Lyhyet ISOIN KIRJAIMIN kirjoitetut rivit
+297	Lyhyet otsikkomaiset rivit, jotka ovat yksinään tyhjien rivien välissä
+298	Tyhjät rivit (sarake alkaa ensimmäisestä tekstistä jokaisen tyhjän rivin jälkeen)
+299	Otsikoita, joiden kohdalta vaihtaa, ei löytynyt.
+300	Avaa ensin tiedosto ja etsi siitä sitten otsikot.
+301	Alkaa
+302	Sisältää
+303	Poista valinnat
+304	Tallenna tyyppi
+305	Kirjoita teksti tai kuvio, joka otsikkorivillä on.
+306	Säännöllinen lauseke ei kelpaa.
+307	esim. ^Päivä \d+$
+308	Poista kaikki sarakkeenvaihdot
+309	Kaikki sarakkeenvaihdot poistettu
+310	Aloita otsikkosi tästä. Viivat mitoitetaan sen sarakkeen nykyiseen leveyteen, johon lisäät otsikon, ja ne pitävät pituutensa myöhemmin.
+311	Aloita otsikkosi tästä
+312	Lisää otsikko
+313	Kirjoita ensin otsikko (tai aloita jostakin yllä olevasta tyypistä).
+314	Tallenna muutokset
+315	Otsikkovalikko
+316	Tee ensin otsikko ja valitse se sitten.
+317	Valitse uuden sarakkeen alkukohta napsauttamalla tekstiriviä hiiren oikealla
+318	Valitse otsikon paikka napsauttamalla tekstiriviä hiiren oikealla
+319	Napsautus: valitse tai tee lisättävä otsikko (sinulla ei vielä ole oletusotsikkoa)
+320	Napsautus: lisää valitsemasi otsikko tämän rivin alle\nPito: aloita uusi sarake ja lisää otsikko siihen\nVaihda otsikkoa alta kohdasta Otsikkovalikko…\nKirjoittaessa: Alt+Enter lisää sen kohdistimen rivin alle, Ctrl+Alt+Enter aloittaa siihen myös uuden sarakkeen
+321	Leikepöytä ei ole käytettävissä tässä; käytä sen sijaan Ctrl+C.
+322	Selain ei sallinut leikepöydän lukemista. Napsauta tekstiä ja paina sen sijaan Ctrl+V.
+323	Leikepöydällä ei ole liitettävää tekstiä.
+332	Tekstitiedosto
+334	Tätä tiedostoa on muutettu sovelluksen ulkopuolella sen jälkeen, kun avasit, latasit tai tallensit sen.\nLataa uusi versio napsauttamalla tätä kuvaketta (tallentamattomat muutoksesi korvattaisiin).
+335	Tätä tiedostoa on muutettu sovelluksen ulkopuolella sen jälkeen, kun avasit, latasit tai tallensit sen.\nLataa uusi versio napsauttamalla tätä kuvaketta.
+336	Tallentamattomia muutoksia
+337	Valitse toinen ohjelma, jolla tämä tiedosto avataan (Windowsin "Avaa sovelluksella")
+338	Tallenna tämä tiedosto ensin: se ei ole vielä tietokoneellasi
+339	Näytä tämä tiedosto Resurssienhallinnassa
+340	Sovellus ei tiedä, missä kansiossa tämä tiedosto on
+341	Nimeä tämä tiedosto uudelleen levyllä
+342	Muuta nimeä, jolla tämä uusi tiedosto tallennetaan
+343	Lue tiedosto uudelleen levyltä (hakee muissa ohjelmissa tehdyt muutokset)
+344	Siirry ensin tälle välilehdelle
+346	Tätä tiedostoa ei ole vielä tallennettu tietokoneellesi, joten ladattavaa ei ole.
+347	Uusi tiedostonimi
+350	Palauta näkymäasetukset
+351	vedetty
+355	Ei viimeisimpiä tiedostoja
+356	Tyhjennä viimeisimmät tiedostot
+357	Viimeisimmät tiedostot tyhjennetty.
+358	Tiedostoa ei voitu avata.
+359	Tekstitiedostot
+360	Tiedostoa ei voitu lukea.
+362	Käytössä
+363	Fonttikoon askel painikkeille A− / A+
+364	1 (oletus)
+365	Vierityshypyn kohta (vasemmasta reunasta)
+366	Mihin näkymä sijoittaa sarakkeen viivan, kun se vierittää puolestasi: kun kirjoittaminen tai näppäimistöllä tehty vaihto aloittaa uuden sarakkeen, kun kumoaminen tai uudelleen tekeminen siirtää kohdistimen näytön ulkopuolelle ja kun uusi tiedosto avataan.\n0 % = vasen reuna, 50 % = näytön keskikohta. Koko sovelluksen asetus.
+367	Ohjauspalkin ja vierityspalkin peittävyys
+368	Tee, muokkaa ja valitse otsikoitasi
+372	Piilota korvaus
+373	Avaa ensin tiedosto.
+374	Avaa sovelluksella
+375	Luku {n}
+376	Osa {n}
