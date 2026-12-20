@@ -41,12 +41,31 @@ Get the Windows app from the [Releases](../../releases) page. Extract the zip an
 
 It needs Microsoft Edge WebView2, which is already part of Windows 10 and 11.
 
+### macOS and Linux (beta)
+
+Mac and Linux versions are built automatically from the same code and attached to each
+Release. They are **beta**: they haven't been tried on a real Mac or Linux PC yet, so
+please [open an issue](../../issues) if something doesn't work.
+
+- **macOS** (Apple Silicon and Intel, macOS 10.15 or later): open the `.dmg` and drag the
+  app to Applications. The app is not signed by Apple, so the first time macOS will say it
+  can't verify it. Click **Done**, then go to **System Settings → Privacy & Security**,
+  scroll down and click **Open Anyway** (on older macOS you can right-click the app and
+  choose **Open**). If macOS says the app "is damaged", run
+  `xattr -cr "/Applications/Column TXT Viewer & Editor.app"` in Terminal once.
+  Shortcuts use ⌘ where Windows uses Ctrl.
+- **Linux** (x86_64): the `.AppImage` runs on most distributions: make it executable
+  (`chmod +x`, or Properties → Allow executing) and double-click it. On Debian, Ubuntu and
+  Mint you can install the `.deb` instead (`sudo apt install ./ColumnTxtViewer-…-beta.deb`),
+  which also adds it to the app menu and to "Open With" for text files. It needs WebKitGTK
+  4.1, which current distributions include.
+
 ## What's in this repository
 
 | Folder | What it is |
 |---|---|
 | `web/` | The app itself: a single-page web app (`index.html`) plus an optional local Python helper (`server.py`) and Windows launcher that add native Open/Save dialogs, save in place, recent files and "Open with". See `web/README.txt`. |
-| `desktop/` | The Windows desktop app, built with [Tauri 2](https://tauri.app). The Rust side (`src-tauri/src/main.rs`) does the helper's work; `tools/make_desktop_page.py` turns `web/index.html` into the desktop page. `store-package/` makes the Microsoft Store `.msix`. |
+| `desktop/` | The desktop app for Windows (plus macOS and Linux betas), built with [Tauri 2](https://tauri.app). The Rust side (`src-tauri/src/main.rs`) does the helper's work; `tools/make_desktop_page.py` turns `web/index.html` into the desktop page. `store-package/` makes the Microsoft Store `.msix`. |
 | `store-pwa/` | `make_store_build.py`, which turns the web app into an installable PWA build for hosting or PWABuilder. |
 | `tests/` | Headless Playwright scripts used while developing features. They are working notes rather than a maintained test suite, and some expect paths from the build machine. |
 | `docs/` | Screenshots and Store listing images. |
@@ -75,6 +94,13 @@ cargo build --release
 The exe is written to `desktop/src-tauri/target/release/ColumnTxtViewer.exe`.
 Release builds are cross-compiled from Linux with the `x86_64-pc-windows-gnu` target
 and `mingw-w64`.
+
+The macOS `.dmg` and Linux `.AppImage`/`.deb` are made by the
+[Mac and Linux beta builds](.github/workflows/mac-linux-beta.yml) workflow on GitHub
+Actions: it runs on pull requests (files kept on the run's page) and attaches the files
+to a Release when one is published. To build them yourself on that system, run
+`npx @tauri-apps/cli@2 build` in `desktop/src-tauri` after making the page; the
+`tauri.macos.conf.json` and `tauri.linux.conf.json` files hold the per-system settings.
 
 **Microsoft Store package:** copy the built exe and `WebView2Loader.dll` into
 `desktop/store-package/files/`, then run `Make Store package.bat` on Windows (needs

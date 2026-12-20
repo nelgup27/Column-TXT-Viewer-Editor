@@ -41,6 +41,40 @@ shim = """<script>
       navigator.clipboard.writeText = text => T.core.invoke('plugin:clipboard-manager|write_text', { text });
     } catch (_) {}
   }
+  // macOS and Linux (beta): the page was written for Windows.
+  const PLAT = /Mac/.test(navigator.platform) ? 'mac' : /Linux/.test(navigator.platform) ? 'linux' : 'win';
+  window.COLUMN_TXT_PLATFORM = PLAT;
+  document.documentElement.classList.add('plat-' + PLAT);
+  if (PLAT === 'mac') {
+    // Command (⌘) works wherever the page expects Ctrl; the Control key itself keeps working too.
+    const asCtrl = e => { if (e.metaKey && !e.ctrlKey) try { Object.defineProperty(e, 'ctrlKey', { get: () => true }); } catch (_) {} };
+    for (const t of ['keydown', 'keyup', 'keypress', 'wheel']) window.addEventListener(t, asCtrl, { capture: true });
+  }
+  if (PLAT !== 'win') {
+    // Shortcut and Windows names in labels and tooltips.
+    const swaps = PLAT === 'mac'
+      ? [[/Ctrl\\+Tab/g, '\\u2303Tab'], [/Ctrl\\+/g, '\\u2318'], [/Alt\\+/g, '\\u2325'], [/\\bCtrl\\b/g, '\\u2318'], [/ \\/ \\u2318F4/g, ''],
+         [/File Explorer/g, 'Finder'], [/Explorer/g, 'Finder']]
+      : [[/File Explorer/g, 'the file manager'], [/Explorer/g, 'the file manager']];
+    const fix = str => { let out = str; for (const [a, b] of swaps) out = out.replace(a, b); return out; };
+    const ATTRS = ['title', 'aria-label', 'placeholder'];
+    const fixNode = n => {
+      if (n.nodeType === 3) { const v = fix(n.nodeValue); if (v !== n.nodeValue) n.nodeValue = v; return; }
+      if (n.nodeType !== 1 || n.tagName === 'SCRIPT' || n.tagName === 'STYLE' || n.tagName === 'TEXTAREA' || n.isContentEditable) return;
+      if (n.closest && n.closest('#reader')) return; // never touch the file's own text
+      for (const a of ATTRS) { const v = n.getAttribute(a); if (v) { const f = fix(v); if (f !== v) n.setAttribute(a, f); } }
+      for (const c of n.childNodes) fixNode(c);
+    };
+    const start = () => {
+      fixNode(document.body);
+      new MutationObserver(list => { for (const m of list) {
+        if (m.type === 'attributes') fixNode(m.target);
+        else if (m.type === 'characterData') { if (!(m.target.parentElement && m.target.parentElement.closest('#reader'))) fixNode(m.target); }
+        else for (const n of m.addedNodes) { if (n.nodeType === 3 ? !(n.parentElement && n.parentElement.closest('#reader')) : true) fixNode(n); }
+      } }).observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTRS });
+    };
+    if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
+  }
   // Files opened from Explorer or dropped on the window arrive as 'open' messages, like the helper sent them.
   const RealEventSource = window.EventSource;
   window.EventSource = function (url) {
@@ -57,6 +91,12 @@ shim = """<script>
 })();
 </script>
 """ % version
+# Consolas is a Windows font: fall back to the usual monospace fonts on macOS and Linux.
+n0 = html.count('Consolas, "Courier New", monospace') + html.count("Consolas, 'Courier New', monospace")
+html = html.replace('Consolas, "Courier New", monospace', 'Consolas, Menlo, "DejaVu Sans Mono", "Liberation Mono", "Courier New", monospace')
+html = html.replace("Consolas, 'Courier New', monospace", "Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', 'Courier New', monospace")
+html = html.replace('font-family: Consolas, monospace;', 'font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace;')
+assert n0 >= 3, 'Consolas font stacks moved'
 html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + shim, 1) if '<meta charset="utf-8">' in html else sys.exit('no meta charset')
 # No service worker or browser install prompt inside the desktop app.
 old = "if ('serviceWorker' in navigator && location.protocol !== 'file:') {"
@@ -64,7 +104,8 @@ assert old in html
 html = html.replace(old, "if (!window.__TAURI__ && 'serviceWorker' in navigator && location.protocol !== 'file:') {", 1)
 
 # Own title bar: the Windows title bar is turned off (tauri.conf "decorations": false) and the tab bar
-# takes its place, like the installed web app's window controls overlay.
+# takes its place, like the installed web app's window controls overlay. On macOS the tab bar sits under the
+# system's red/yellow/green buttons (tauri.macos.conf.json titleBarStyle Overlay); Linux keeps its own title bar.
 frame_css = """<style>
   body.tauri-frame #app-title { display: flex; }
   body.tauri-frame #tabbar { padding-right: 0; }
@@ -82,6 +123,10 @@ frame_css = """<style>
   #win-controls button.hot:active { background: #3a3f48; }
   #win-controls button.close.hot { background: #c42b1c; color: #fff; }
   #win-controls button.close.hot:active { background: #b22a1b; }
+  /* macOS: the system's red/yellow/green buttons sit over the left end of the tab bar. */
+  html.plat-mac body.tauri-frame #win-controls { display: none; }
+  html.plat-mac body.tauri-frame #tabbar { padding-left: 78px; }
+  html.plat-mac body.tauri-frame #new-tab { margin-right: 8px; }
   #win-controls svg { width: 10px; height: 10px; stroke: currentColor; stroke-width: 1; fill: none; shape-rendering: crispEdges; }
 </style>
 """
@@ -95,6 +140,16 @@ frame_js = """<script>
   const T = window.__TAURI__;
   if (!T || !T.window) return;
   const win = T.window.getCurrentWindow();
+  const PLAT = window.COLUMN_TXT_PLATFORM || 'win';
+  // Closing the window (X button, Alt+F4, taskbar, Cmd+Q): ask about unsaved files first, like closing a tab.
+  let closing = false;
+  win.onCloseRequested(async e => {
+    if (closing) return;
+    if (window.columnTxtConfirmClose && !(await window.columnTxtConfirmClose())) { e.preventDefault(); return; }
+    closing = true;
+  });
+  // Linux keeps the desktop's own title bar (tauri.linux.conf.json), so the tab bar stays a plain tab bar.
+  if (PLAT === 'linux') return;
   document.body.classList.add('tauri-frame');
   const bar = document.getElementById('tabbar');
   const box = document.getElementById('win-controls');
@@ -119,13 +174,6 @@ frame_js = """<script>
   maxBtn.addEventListener('click', () => { cool(); win.toggleMaximize(); });
   box.querySelector('.close').addEventListener('click', () => win.close());
   win.onResized(() => { cool(); syncMax(); }); syncMax();
-  // Closing the window (X button, Alt+F4, taskbar): ask about unsaved files first, like closing a tab.
-  let closing = false;
-  win.onCloseRequested(async e => {
-    if (closing) return;
-    if (window.columnTxtConfirmClose && !(await window.columnTxtConfirmClose())) { e.preventDefault(); return; }
-    closing = true;
-  });
   // The empty parts of the tab bar move the window; double-click maximizes, like a title bar.
   const isEmpty = t => t === bar || t.id === 'tabs' || t.id === 'app-title' || (t.closest && t.closest('#app-title'));
   bar.addEventListener('mousedown', e => {

@@ -32,6 +32,49 @@
     "icon": [
       "icons/icon.ico",
       "icons/icon.png"
-    ]
+    ],
+    "fileAssociations": [
+      {
+        "ext": [
+          "txt",
+          "text",
+          "log",
+          "ini",
+          "cfg",
+          "conf",
+          "nfo",
+          "srt"
+        ],
+        "name": "Plain text",
+        "mimeType": "text/plain",
+        "role": "Editor",
+        "rank": "Alternate"
+      },
+      {
+        "ext": [
+          "md",
+          "markdown"
+        ],
+        "name": "Markdown",
+        "mimeType": "text/markdown",
+        "role": "Editor",
+        "rank": "Alternate"
+      },
+      {
+        "ext": [
+          "csv",
+          "tsv"
+        ],
+        "name": "Comma-separated values",
+        "mimeType": "text/csv",
+        "role": "Editor",
+        "rank": "Alternate"
+      }
+    ],
+    "publisher": "nelgup27",
+    "copyright": "© 2026 nelgup27",
+    "category": "Productivity",
+    "shortDescription": "Read and edit plain-text files in columns",
+    "longDescription": "An offline text reader and editor that lays plain-text files out in newspaper-style columns you scroll through sideways."
   }
 }

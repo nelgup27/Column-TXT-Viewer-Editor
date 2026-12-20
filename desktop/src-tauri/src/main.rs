@@ -1,4 +1,4 @@
-// Column TXT Viewer & Editor: desktop (Microsoft Store) version.
+// Column TXT Viewer & Editor: desktop version (Windows, plus macOS and Linux betas).
 // The page is the same app as the regular build. Everything the regular build's local Python helper did
 // (Windows Open/Save dialogs, saving in place, recent files, last session, files opened from Explorer,
 // Windows "Open with") is answered here instead: a small script in the page routes its /api/ requests
@@ -149,7 +149,7 @@ fn pending_tokens(state: State<'_, AppState>) -> Vec<String> {
 }
 
 #[cfg(windows)]
-fn show_open_with(path: &Path) -> Result<(), String> {
+fn show_open_with(_app: &AppHandle, path: &Path) -> Result<(), String> {
     use std::process::Command;
     let sysdir = PathBuf::from(std::env::var("SystemRoot").unwrap_or_else(|_| r"C:\Windows".into())).join("System32");
     let openwith = sysdir.join("OpenWith.exe");
@@ -167,14 +167,64 @@ fn show_in_folder(path: &Path) -> Result<(), String> {
         .raw_arg(format!("/select,\"{}\"", path.display()))
         .spawn().map(|_| ()).map_err(|e| format!("Windows would not open the folder: {e}"))
 }
-#[cfg(not(windows))]
-fn show_in_folder(path: &Path) -> Result<(), String> {
-    std::process::Command::new("xdg-open").arg(path.parent().unwrap_or(Path::new("/")))
-        .spawn().map(|_| ()).map_err(|e| format!("Could not open the folder: {e}"))
+
+// macOS: pick an app in /Applications, then hand the file to it with `open -a`.
+#[cfg(target_os = "macos")]
+fn show_open_with(app: &AppHandle, path: &Path) -> Result<(), String> {
+    let mut d = app.dialog().file().set_title("Choose an app to open the file with")
+        .set_directory("/Applications").add_filter("Applications", &["app"]);
+    if let Some(w) = app.get_webview_window("main") { d = d.set_parent(&w); }
+    let Some(chosen) = d.blocking_pick_file().and_then(|f| f.into_path().ok()) else { return Ok(()) };
+    std::process::Command::new("open").arg("-a").arg(&chosen).arg(path)
+        .spawn().map(|_| ()).map_err(|e| format!("Could not open the file with that app: {e}"))
 }
-#[cfg(not(windows))]
-fn show_open_with(_path: &Path) -> Result<(), String> {
-    Err("Open with is only available on Windows.".into())
+#[cfg(target_os = "macos")]
+fn show_in_folder(path: &Path) -> Result<(), String> {
+    std::process::Command::new("open").arg("-R").arg(path)
+        .spawn().map(|_| ()).map_err(|e| format!("Finder would not show the file: {e}"))
+}
+
+// Linux: pick an app's .desktop entry (or a program), then start it with the file.
+#[cfg(all(unix, not(target_os = "macos")))]
+fn show_open_with(app: &AppHandle, path: &Path) -> Result<(), String> {
+    use std::process::{Command, Stdio};
+    let start = ["/usr/share/applications", "/var/lib/flatpak/exports/share/applications"]
+        .into_iter().find(|d| Path::new(d).is_dir()).unwrap_or("/usr/bin");
+    let mut d = app.dialog().file().set_title("Choose an app to open the file with").set_directory(start);
+    if let Some(w) = app.get_webview_window("main") { d = d.set_parent(&w); }
+    let Some(chosen) = d.blocking_pick_file().and_then(|f| f.into_path().ok()) else { return Ok(()) };
+    let quiet = |c: &mut Command| { c.stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::null()); };
+    if chosen.extension().map_or(false, |e| e == "desktop") {
+        let mut gio = Command::new("gio");
+        gio.arg("launch").arg(&chosen).arg(path);
+        quiet(&mut gio);
+        if gio.spawn().is_ok() { return Ok(()); }
+        let id = chosen.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default();
+        let mut gtk = Command::new("gtk-launch");
+        gtk.arg(&id).arg(path);
+        quiet(&mut gtk);
+        return gtk.spawn().map(|_| ()).map_err(|e| format!("Could not start that app (needs gio or gtk-launch): {e}"));
+    }
+    let mut c = Command::new(&chosen);
+    c.arg(path);
+    quiet(&mut c);
+    c.spawn().map(|_| ()).map_err(|e| format!("Could not start that program: {e}"))
+}
+#[cfg(all(unix, not(target_os = "macos")))]
+fn show_in_folder(path: &Path) -> Result<(), String> {
+    use std::process::{Command, Stdio};
+    // Most file managers (Files, Dolphin, Nemo, Caja, Thunar) select the file through this D-Bus call.
+    if let Ok(u) = url::Url::from_file_path(path) {
+        let items = format!("['{}']", u.as_str().replace('\'', "%27"));
+        let ok = Command::new("gdbus")
+            .args(["call", "--session", "--dest", "org.freedesktop.FileManager1", "--object-path",
+                "/org/freedesktop/FileManager1", "--method", "org.freedesktop.FileManager1.ShowItems", &items, ""])
+            .stdout(Stdio::null()).stderr(Stdio::null()).status().map_or(false, |s| s.success());
+        if ok { return Ok(()); }
+    }
+    Command::new("xdg-open").arg(path.parent().unwrap_or(Path::new("/")))
+        .stdout(Stdio::null()).stderr(Stdio::null())
+        .spawn().map(|_| ()).map_err(|e| format!("Could not open the folder: {e}"))
 }
 
 #[tauri::command]
@@ -331,7 +381,7 @@ async fn api(app: AppHandle, state: State<'_, AppState>, request: Request<'_>) -
             } else if !Path::new(&want).is_file() {
                 err(404, "File not found (it may have been moved or deleted).")
             } else {
-                match show_open_with(Path::new(&want)) {
+                match show_open_with(&app, Path::new(&want)) {
                     Ok(()) => reply_json(200, json!({"ok": true, "path": want})),
                     Err(e) => err(500, &e),
                 }
@@ -408,6 +458,18 @@ fn main() {
             }
         })
         .invoke_handler(tauri::generate_handler![api, pending_tokens])
-        .run(tauri::generate_context!())
-        .expect("error while running Column TXT Viewer & Editor");
+        .build(tauri::generate_context!())
+        .expect("error while running Column TXT Viewer & Editor")
+        .run(|_app, _event| {
+            // macOS hands over files opened from Finder (double-click, Open With, dropped on the Dock icon)
+            // as an event rather than as start-up arguments.
+            #[cfg(target_os = "macos")]
+            if let tauri::RunEvent::Opened { urls } = _event {
+                for u in urls {
+                    if let Ok(p) = u.to_file_path() {
+                        queue_file(_app, p);
+                    }
+                }
+            }
+        });
 }
