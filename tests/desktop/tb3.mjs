@@ -1,0 +1,12 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1288, height: 717 } })).newPage();
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => localStorage.clear()); await p.reload();
+await p.keyboard.press('Control+n'); await p.waitForTimeout(400);
+const cl = await p.locator('#columns .column-line').first().boundingBox(); await p.mouse.click(cl.x + 5, cl.y + 5);
+await p.keyboard.type('Alpha line');
+await p.evaluate(() => { window.__log = []; document.addEventListener('focusout', e => window.__log.push('out:' + e.target.tagName + '>' + (e.relatedTarget && e.relatedTarget.tagName) + ' ' + new Error().stack.split('\n').slice(2, 6).join(' / ')), true); document.addEventListener('focusin', e => window.__log.push('in:' + e.target.tagName), true); });
+await p.keyboard.press('Control+Enter'); await p.waitForTimeout(800);
+console.log((await p.evaluate(() => window.__log)).join('\n')); console.log(await p.evaluate(() => window.__dbg));
+await b.close();

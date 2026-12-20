@@ -1,0 +1,23 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1288, height: 717 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => localStorage.clear()); await p.reload();
+await p.keyboard.press('Control+n'); await p.waitForTimeout(400);
+const cl = await p.locator('#columns .column-line').first().boundingBox(); await p.mouse.click(cl.x + 5, cl.y + 5);
+await p.keyboard.type('Alpha line'); await p.keyboard.press('Control+Enter'); await p.waitForTimeout(800);
+await p.keyboard.type('Beta line'); await p.keyboard.press('Enter'); await p.keyboard.type('Beta 2'); await p.keyboard.press('Enter');
+await p.keyboard.press('Control+Enter'); await p.waitForTimeout(800); await p.keyboard.type('Gamma');
+await p.keyboard.press('Control+Shift+Enter'); await p.waitForTimeout(800); await p.keyboard.type(' more');
+await p.keyboard.press('Control+Enter'); await p.waitForTimeout(800); await p.keyboard.type('X');
+console.log('status', await p.textContent('#status').catch(() => ''));
+await p.keyboard.press('Escape'); await p.waitForTimeout(400);
+console.log(await p.evaluate(() => [...document.querySelectorAll('#columns .column')].map(c => [...c.querySelectorAll('.column-line')].map(l => l.textContent).join('|'))));
+console.log(JSON.stringify(await p.evaluate(() => document.querySelector('#columns').innerText.length)));
+// mid-text Ctrl+Enter still works
+const l = await p.locator('#columns .column').nth(1).locator('.column-line').first().boundingBox(); await p.mouse.click(l.x + 30, l.y + 5); await p.keyboard.press('End'); await p.keyboard.press('Control+Enter'); await p.waitForTimeout(800); await p.keyboard.type('Z');
+await p.keyboard.press('Escape'); await p.waitForTimeout(400);
+console.log(await p.evaluate(() => [...document.querySelectorAll('#columns .column')].map(c => [...c.querySelectorAll('.column-line')].map(l => l.textContent).join('|'))));
+await p.keyboard.press('Control+z'); await p.waitForTimeout(300);
+console.log('errors', errs); await b.close();

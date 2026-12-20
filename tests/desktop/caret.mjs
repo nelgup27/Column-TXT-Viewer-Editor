@@ -1,0 +1,26 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => { localStorage.clear(); localStorage.setItem('column-txt-insert-headers', JSON.stringify([{id:'a',text:'Chapter {n}'},{id:'h',text:'# Heading'},{id:'d',text:'{fill:-}'}])); });
+await p.reload();
+const src = () => p.evaluate(() => [...document.querySelectorAll('#columns > .column:not(.collapsed)')].map(c => { const t = c.querySelector('textarea'); return t ? t.value.split('\n').join(' | ') : [...c.querySelectorAll('.column-line')].map(l => l.textContent).join(' | '); }).join(' | '));
+const go = async (name, text, line, id, typed) => {
+  await p.evaluate(id => localStorage.setItem('column-txt-insert-header', id), id);
+  await p.setInputFiles('#file', { name, mimeType: 'text/plain', buffer: Buffer.from(text) }); await p.waitForTimeout(400);
+  await p.mouse.move(600, 600); await p.waitForTimeout(300);
+  const r = await p.locator('#columns .column-line', { hasText: line }).first().boundingBox(); await p.mouse.click(r.x + 5, r.y + 5, { button: 'right' }); await p.waitForTimeout(200);
+  await p.click('#context-menu [data-action="insert-header"]'); await p.waitForTimeout(300);
+  if (typed) await p.keyboard.type(typed); await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+  console.log(name, '=>', await src());
+};
+await go('a.txt', 'Alpha.\nBeta.', 'Alpha', 'a', 'TYPED');
+await go('b.txt', 'Alpha.\n\nBeta.', 'Alpha', 'a', 'TYPED');
+await go('c.txt', 'Alpha.\nBeta.', 'Beta', 'a', 'TYPED');
+await go('d.txt', 'Alpha.\nBeta.', 'Alpha', 'h', 'Title');
+await go('e.txt', 'Alpha.\nBeta.', 'Alpha', 'd', 'TYPED');
+await go('f.txt', 'Alpha.\nBeta.', 'Alpha', 'a', '');
+await go('g.txt', 'Alpha.\nBeta.', 'Beta', 'a', '');
+await p.keyboard.press('Control+z'); await p.waitForTimeout(300); console.log('g undo =>', await src());
+console.log('errors', errs); await b.close();

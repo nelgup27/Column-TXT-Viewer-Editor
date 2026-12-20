@@ -1,0 +1,92 @@
+# Column TXT Viewer & Editor
+
+An offline text reader and editor for Windows that lays plain-text files out in
+newspaper-style columns you scroll through sideways. Open a `.txt`, `.md`, `.log` or
+any other text file and it flows into resizable columns; click anywhere to edit, break
+columns where you want them, add headers, and save straight back to the same file.
+
+Nothing is uploaded: files are read and written on your own computer.
+
+![Reading a file in columns](docs/screenshots/1-reading-columns.png)
+
+## Features
+
+- **Columns you control.** Text flows across columns that you can resize by dragging
+  their lines, with a shared automatic width, a maximum column width, and per-column or
+  global word wrap.
+- **Edit in place.** Click any line to edit it. Typing past the bottom of a column flows
+  into the next one. Save (Ctrl+S) writes back to the original file.
+- **Column breaks and headers.** Right-click text for "Break column at beginning of line"
+  and "Break column here", or use Ctrl+Enter / Ctrl+Shift+Enter. The Header menu keeps
+  your own header styles, with auto numbering (`{n}`) and full-width fills.
+- **Tabs.** Several files at once, recent files, reopen last session, drag-and-drop,
+  and "Open with another app".
+- **Find and replace**, go to line, common editor shortcuts, and a separate undo
+  history for view changes (Ctrl+Shift+Z / Ctrl+Shift+Y), which are never saved into
+  your file.
+- **Remembers each file's view**: typeface, font size, widths, wrap and scroll position.
+- Dark theme, Consolas by default, touchpad pinch or Ctrl+wheel for font size.
+
+| | |
+|---|---|
+| ![Editing with the control bar](docs/screenshots/2-editing-with-controls.png) | ![Right-click column breaks and headers](docs/screenshots/3-right-click-breaks-and-headers.png) |
+| ![Header menu](docs/screenshots/4-header-menu.png) | ![App-wide settings](docs/screenshots/5-app-wide-settings.png) |
+
+## Download
+
+Get the Windows app from the [Releases](../../releases) page. Extract the zip and run
+`ColumnTxtViewer.exe` (keep `WebView2Loader.dll` next to it). Windows may show
+"Windows protected your PC" because the test build is not signed: click
+**More info → Run anyway**.
+
+It needs Microsoft Edge WebView2, which is already part of Windows 10 and 11.
+
+## What's in this repository
+
+| Folder | What it is |
+|---|---|
+| `web/` | The app itself: a single-page web app (`index.html`) plus an optional local Python helper (`server.py`) and Windows launcher that add native Open/Save dialogs, save in place, recent files and "Open with". See `web/README.txt`. |
+| `desktop/` | The Windows desktop app, built with [Tauri 2](https://tauri.app). The Rust side (`src-tauri/src/main.rs`) does the helper's work; `tools/make_desktop_page.py` turns `web/index.html` into the desktop page. `store-package/` makes the Microsoft Store `.msix`. |
+| `store-pwa/` | `make_store_build.py`, which turns the web app into an installable PWA build for hosting or PWABuilder. |
+| `tests/` | Headless Playwright scripts used while developing features. They are working notes rather than a maintained test suite, and some expect paths from the build machine. |
+| `docs/` | Screenshots and Store listing images. |
+
+## Running and building
+
+**Web version (any OS with Python 3 and a Chromium browser):**
+
+```sh
+cd web
+python server.py        # then open the address it prints
+```
+
+On Windows, double-click `web/Start Column TXT Viewer and Editor.bat` instead. You can
+also open `web/index.html` directly in a browser; open and save then use the browser's
+own file access.
+
+**Desktop app (needs [Rust](https://rustup.rs) and the Tauri prerequisites):**
+
+```sh
+python3 desktop/tools/make_desktop_page.py web desktop/dist
+cd desktop/src-tauri
+cargo build --release
+```
+
+The exe is written to `desktop/src-tauri/target/release/ColumnTxtViewer.exe`.
+Release builds are cross-compiled from Linux with the `x86_64-pc-windows-gnu` target
+and `mingw-w64`.
+
+**Microsoft Store package:** copy the built exe and `WebView2Loader.dll` into
+`desktop/store-package/files/`, then run `Make Store package.bat` on Windows (needs
+MakeAppx from the Windows SDK) and enter the identity values from Partner Center.
+
+## Privacy
+
+The app works fully offline. File contents stay on your computer and are only written
+when you press Save. The local helper listens on `127.0.0.1` only. View settings are
+kept in the browser's local storage, or in `%APPDATA%\com.columntxt.viewer` for the
+desktop app.
+
+## License
+
+[MIT](LICENSE) © 2026 nelgup27

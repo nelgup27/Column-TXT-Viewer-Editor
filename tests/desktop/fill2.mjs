@@ -1,0 +1,17 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1288, height: 717 }, deviceScaleFactor: 2 })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => { localStorage.clear(); localStorage.setItem('column-txt-insert-headers', JSON.stringify([{id:'w4',text:'{fill:-} Chapter {n} {fill:-}'}])); localStorage.setItem('column-txt-insert-header','w4'); });
+await p.reload();
+await p.keyboard.press('Control+n'); await p.waitForTimeout(400);
+const cl = await p.locator('#columns .column-line').first().boundingBox(); await p.mouse.click(cl.x + 5, cl.y + 5); await p.waitForTimeout(200);
+await p.keyboard.type('fdslknfdlsknfldskmfdslkfndlsknfdslfndslfndslfkndsflkadnflkdsnfa;flnadsf;ldsknfds;lfkndsfl;dasknfds;lvkndsvbldsknbldskgdslfkndslfkndsglkdsnfl;kdasnfdaskljgdslgjdslkfndaslndskgdsk');
+await p.keyboard.press('Alt+Enter'); await p.waitForTimeout(400);
+await p.keyboard.type('ffdsfdlskngldd'); await p.keyboard.press('Alt+Enter'); await p.waitForTimeout(400); await p.keyboard.type('fds');
+await p.keyboard.press('Escape'); await p.waitForTimeout(400);
+console.log(await p.evaluate(() => [...document.querySelectorAll('#columns .column-line')].map(l => l.textContent.length + ':' + l.textContent.slice(0, 50))));
+console.log(await p.evaluate(() => ({ font: getComputedStyle(document.querySelector('.column-line')).font, w: document.querySelector('.column-line').clientWidth, max: document.getElementById('width').value })));
+await p.screenshot({ path: '/tmp/tests/fill2.png' });
+console.log('errors', errs); await b.close();

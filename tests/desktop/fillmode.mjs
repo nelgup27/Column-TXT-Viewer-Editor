@@ -1,0 +1,28 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1288, height: 717 }, deviceScaleFactor: 1 })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => { localStorage.clear(); localStorage.setItem('column-txt-insert-headers', JSON.stringify([{id:'w4',text:'{fill:-} Chapter {n} {fill:-}'}])); localStorage.setItem('column-txt-insert-header','w4'); });
+await p.reload();
+await p.keyboard.press('Control+n'); await p.waitForTimeout(400);
+const cl = await p.locator('#columns .column-line').first().boundingBox(); await p.mouse.click(cl.x + 5, cl.y + 5); await p.waitForTimeout(200);
+await p.keyboard.type('first line'); await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+await p.mouse.move(600, 600);
+const l0 = await p.locator('#columns .column-line').first().boundingBox();
+await p.mouse.click(l0.x + 20, l0.y + 5, { button: 'right' }); await p.waitForTimeout(300);
+await p.click('#context-menu [data-action="header-settings"]'); await p.waitForTimeout(300);
+await p.screenshot({ path: '/tmp/tests/fillmode1.png' }); console.log('btn', JSON.stringify(await p.innerText('[data-ih="insert"]')));
+const addBox = await p.locator('[data-ih="insert"]').boundingBox(), listBox = await p.locator('.ih-list').boundingBox();
+console.log('add centre', addBox.x + addBox.width / 2, 'list centre', listBox.x + listBox.width / 2, 'add below list', addBox.y > listBox.y + listBox.height);
+await p.check('input[name="ih-fill"][value="count"]'); await p.fill('[data-ih="fill-count"]', '10');
+console.log('note', await p.textContent('[data-ih="wide-note"]'));
+await p.click('[data-ih="insert"]'); await p.waitForTimeout(400); await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+console.log(await p.evaluate(() => [...document.querySelectorAll('#columns .column-line')].map(l => l.textContent)));
+// cancel restores
+await p.mouse.click(l0.x + 20, l0.y + 5, { button: 'right' }); await p.waitForTimeout(300);
+await p.click('#context-menu [data-action="header-settings"]'); await p.waitForTimeout(300);
+console.log('reopen checked', await p.evaluate(() => document.querySelector('input[name="ih-fill"]:checked').value, ), await p.inputValue('[data-ih="fill-count"]'));
+await p.check('input[name="ih-fill"][value="width"]'); await p.mouse.click(5, 700); await p.waitForTimeout(300);
+console.log('after cancel', await p.evaluate(() => localStorage.getItem('column-txt-ih-fill')));
+console.log('errors', errs); await b.close();

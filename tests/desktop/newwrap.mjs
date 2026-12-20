@@ -1,0 +1,14 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+const ww = () => p.$eval('#word-wrap', b => b.getAttribute('aria-pressed') + ' ' + b.textContent.replace(/\s+/g,' ').trim()).catch(e => 'n/a ' + e.message.slice(0,40));
+await p.setInputFiles('#file', { name: 'a.txt', mimeType: 'text/plain', buffer: Buffer.from('a\nb') }); await p.waitForTimeout(300);
+console.log('opened file wrap', await ww());
+await p.evaluate(() => document.getElementById('new').click()); await p.waitForTimeout(400);
+console.log('new file wrap', await ww(), 'width', await p.$eval('#width', e => e.value), 'editing', await p.evaluate(() => !!document.querySelector('.column-editor')));
+await p.keyboard.type('word '.repeat(300)); await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+console.log('wrapped rows', await p.$$eval('.column-line.wrapped', x => x.length));
+await p.locator('.tab').first().click(); await p.waitForTimeout(300); console.log('back to a.txt wrap', await ww(), 'width', await p.$eval('#width', e => e.value));
+console.log('errors', errs); await b.close();

@@ -1,0 +1,14 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1288, height: 717 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => localStorage.clear()); await p.reload();
+await p.keyboard.press('Control+n'); await p.waitForTimeout(400); await p.keyboard.press('Escape');
+await p.mouse.move(600, 500); await p.mouse.move(600, 18); await p.mouse.move(610, 20); await p.waitForTimeout(400);
+await p.click('#app-settings'); await p.waitForTimeout(300);
+await p.screenshot({ path: '/tmp/tests/gearabout.png' });
+console.log('title', await p.getAttribute('#popover .pop-about', 'title'));
+await p.click('#popover .pop-about'); await p.waitForTimeout(300);
+console.log('about open', await p.evaluate(() => !document.getElementById('about-dialog').hidden), 'popover hidden', await p.evaluate(() => document.getElementById('popover').hidden));
+console.log('errors', errs); await b.close();

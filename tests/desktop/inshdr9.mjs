@@ -1,0 +1,18 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => { localStorage.setItem('column-txt-insert-headers', JSON.stringify([{id:'a',text:'Chapter {n}'}])); localStorage.setItem('column-txt-insert-header','a'); });
+await p.reload();
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from('Alpha.\nBeta.\nGamma.') }); await p.waitForTimeout(400);
+const order = await p.$$eval('#scan-headers, #headers-btn', bs => bs.map(b => b.textContent));
+await p.mouse.move(600, 18); await p.mouse.move(610, 20); await p.waitForTimeout(400); await p.mouse.move(600, 600); await p.waitForTimeout(500); { const rr = await p.locator('#columns .column-line').first().boundingBox(); await p.mouse.click(rr.x + 5, rr.y + 5, { button: 'right' }); await p.waitForTimeout(200); await p.click('#context-menu [data-action="header-settings"]'); } await p.waitForTimeout(300);
+console.log('order', order, 'dialog', await p.evaluate(() => ({ open: !document.getElementById('insert-header-dialog').hidden, addHidden: document.querySelector('[data-ih="insert"]').hidden })));
+await p.mouse.click(30, 700); await p.waitForTimeout(200);
+const r = await p.locator('#columns .column-line', { hasText: 'Beta' }).first().boundingBox(); await p.mouse.click(r.x + 5, r.y + 5, { button: 'right' }); await p.waitForTimeout(200);
+const bb = await p.locator('#context-menu [data-action="insert-header"]').boundingBox(); await p.mouse.move(bb.x + 20, bb.y + 5); await p.mouse.down(); await p.waitForTimeout(1600); await p.mouse.up(); await p.waitForTimeout(400);
+await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+console.log('dialog after hold', await p.evaluate(() => !document.getElementById('insert-header-dialog').hidden));
+console.log('columns', await p.$$eval('#columns > .column:not(.collapsed)', cs => cs.map(c => [...c.querySelectorAll('.column-line')].map(l => l.textContent).join(' / '))));
+console.log('errors', errs); await b.close();

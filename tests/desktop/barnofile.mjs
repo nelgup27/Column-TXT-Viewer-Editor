@@ -1,0 +1,13 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 700 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html'); await p.waitForTimeout(300);
+const vis = () => p.$eval('header', h => getComputedStyle(h).display !== 'none' && h.getBoundingClientRect().height > 0 && getComputedStyle(h).opacity !== '0');
+const hover = async () => { await p.mouse.move(600, 500); await p.mouse.move(600, 40); await p.mouse.move(610, 45); await p.waitForTimeout(500); };
+console.log('startup', await vis()); await hover(); console.log('startup hover', await vis());
+await p.setInputFiles('#file', { name: 'k.txt', mimeType: 'text/plain', buffer: Buffer.from('abc') }); await p.waitForTimeout(400);
+await hover(); console.log('file open hover', await vis());
+await p.mouse.move(600, 500); await p.waitForTimeout(300);
+await p.keyboard.press('Control+w'); await p.waitForTimeout(400); await hover(); console.log('all closed hover', await vis());
+console.log('errors', errs); await b.close();

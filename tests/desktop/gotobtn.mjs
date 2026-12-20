@@ -1,0 +1,13 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 600 }, deviceScaleFactor: 2 })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+console.log('disabled before file', await p.$eval('#goto-btn', b => b.disabled));
+await p.setInputFiles('#file', { name: 'k.txt', mimeType: 'text/plain', buffer: Buffer.from(Array.from({ length: 40 }, (_, i) => `L${i + 1}`).join('\n')) }); await p.waitForTimeout(400);
+await p.mouse.move(600, 500); await p.mouse.move(600, 18); await p.mouse.move(610, 20); await p.waitForTimeout(400);
+await p.screenshot({ path: '/tmp/tests/gotobtn.png', clip: { x: 0, y: 36, width: 220, height: 64 } });
+await p.click('#goto-btn'); await p.waitForTimeout(300);
+await p.keyboard.press('Control+a'); await p.keyboard.type('25'); await p.keyboard.press('Enter'); await p.waitForTimeout(400);
+console.log('went', await p.evaluate(() => { const t = document.querySelector('.column-editor'); return t && t.value.slice(t.selectionStart, t.selectionStart + 3); }));
+console.log('errors', errs); await b.close();

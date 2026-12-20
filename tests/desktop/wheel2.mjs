@@ -1,0 +1,14 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+const text = Array.from({ length: 3000 }, (_, i) => `Line ${i + 1} text`).join('\n');
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from(text) });
+await p.waitForTimeout(500); await p.mouse.move(700, 400);
+const sl = () => p.evaluate(() => [Math.round(document.getElementById('reader').scrollLeft), document.getElementById('reader').scrollWidth]);
+await p.evaluate(() => { window.__n = 0; document.getElementById('reader').addEventListener('wheel', () => __n++, true); });
+console.log(await sl());
+await p.mouse.wheel(0, 100); await p.waitForTimeout(2500); console.log(await sl(), await p.evaluate(() => __n));
+await p.mouse.wheel(0, 100); await p.waitForTimeout(2500); console.log(await sl(), await p.evaluate(() => __n));
+await p.mouse.move(600, 450); await p.mouse.wheel(0, 100); await p.waitForTimeout(2500); console.log(await sl(), await p.evaluate(() => __n), await p.evaluate(() => document.elementFromPoint(600,450).className));
+await b.close();

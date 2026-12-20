@@ -1,0 +1,38 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 }, deviceScaleFactor: 2 })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.evaluate(() => localStorage.removeItem('column-txt-insert-header'));
+const text = ['Chapter 1', '', 'First paragraph text here.', 'More text.', 'Second para line.', 'Another line.'].join('\n');
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from(text) }); await p.waitForTimeout(400);
+const rc = async n => { const r = await p.locator('#columns .column-line', { hasText: n }).first().boundingBox(); await p.mouse.click(r.x + 5, r.y + 5, { button: 'right' }); await p.waitForTimeout(200); };
+await rc('Second para');
+console.log('menu items', await p.$$eval('#context-menu button', bs => bs.slice(0,4).map(b => b.textContent.trim() + (b.disabled ? '[x]' : ''))));
+await p.click('#context-menu [data-action="insert-header"]'); await p.waitForTimeout(300);
+console.log('picker open', await p.evaluate(() => !document.getElementById('insert-header-dialog').hidden));
+await p.screenshot({ path: '/tmp/tests/inshdr_dialog.png' });
+await p.locator('.ih-list input[value="keyword"]').check();
+await p.click('[data-ih="insert"]'); await p.waitForTimeout(400);
+const src = () => p.evaluate(() => { const ta = document.querySelector('.column-editor'); return { editing: !!ta, sel: ta ? ta.value.slice(ta.selectionStart, ta.selectionEnd) + '|' + ta.selectionStart : null }; });
+console.log('after insert', await src());
+await p.keyboard.type(': The Middle'); await p.keyboard.press('Escape'); await p.waitForTimeout(300);
+const all = () => p.$$eval('#columns .column-line', ls => ls.map(l => l.textContent));
+console.log('text', JSON.stringify(await all()));
+// second time: click inserts directly with shown type
+await rc('Another line');
+console.log('label', await p.$eval('#context-menu [data-action="insert-header"]', b => b.textContent.trim()));
+await p.click('#context-menu [data-action="insert-header"]'); await p.waitForTimeout(400);
+console.log('picker open?', await p.evaluate(() => !document.getElementById('insert-header-dialog').hidden), await src());
+await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+console.log('text', JSON.stringify(await all()));
+// hold reopens picker
+await rc('First paragraph');
+const bb = await p.locator('#context-menu [data-action="insert-header"]').boundingBox();
+await p.mouse.move(bb.x + 30, bb.y + 10); await p.mouse.down(); await p.waitForTimeout(800); await p.mouse.up(); await p.waitForTimeout(300);
+console.log('hold -> picker open', await p.evaluate(() => !document.getElementById('insert-header-dialog').hidden), 'checked', await p.$eval('.ih-list input:checked', i => i.value));
+await p.locator('.ih-list input[value="markdown"]').check(); await p.click('[data-ih="insert"]'); await p.waitForTimeout(300);
+console.log('md insert', await src()); await p.keyboard.type('Intro'); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+console.log('text', JSON.stringify(await all()));
+await p.keyboard.press('Control+z'); await p.waitForTimeout(200);
+console.log('errors', errs); await b.close();

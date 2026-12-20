@@ -1,0 +1,22 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const ctx = await b.newContext({ viewport: { width: 1400, height: 836 } });
+await ctx.grantPermissions(['clipboard-read', 'clipboard-write']);
+const p = await ctx.newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+const long = 'A long line with many words '.repeat(8) + 'END';
+const lines = ['First line', long, 'Third line', 'Fourth'];
+await p.setInputFiles('#file', { name: 'c.txt', mimeType: 'text/plain', buffer: Buffer.from(lines.join('\n')) });
+await p.waitForTimeout(500);
+console.log('cut lines', await p.$$eval('.column-line.cut', x => x.length));
+const l1 = await p.locator('.column-line').nth(0).boundingBox(), l3 = await p.locator('.column-line').nth(2).boundingBox();
+await p.mouse.move(l1.x + 2, l1.y + l1.height / 2); await p.mouse.down(); await p.mouse.move(l3.x + 40, l3.y + l3.height / 2, { steps: 8 }); await p.mouse.up(); await p.waitForTimeout(300);
+const sel = await p.evaluate(() => window.getSelection().toString());
+console.log('selection has END:', sel.includes('END'), 'has extra …:', (sel.match(/…/g) || []).length, JSON.stringify(sel.slice(-40)));
+await p.keyboard.press('Control+c'); await p.waitForTimeout(200);
+const clip = await p.evaluate(() => navigator.clipboard.readText());
+console.log('clipboard has END:', clip.includes('END'), 'has …:', clip.includes('…'), 'length', clip.length, JSON.stringify(clip));
+// select only the cut line by triple-click-ish: drag across it fully
+await p.screenshot({ path: '/tmp/tests/ellipsel.png', clip: { x: l1.x, y: l1.y - 5, width: 700, height: 120 } });
+console.log('errors', errs); await b.close();

@@ -1,0 +1,25 @@
+import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 1400, height: 836 } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto('file:///tmp/src2/x/column_txt_reader_pwa/index.html');
+await p.setInputFiles('#file', { name: 'f.txt', mimeType: 'text/plain', buffer: Buffer.from('hello cat\nworld') });
+await p.waitForTimeout(400);
+const shown = () => p.evaluate(() => document.body.classList.contains('bar-shown'));
+await p.mouse.move(600, 18); await p.mouse.move(610, 20); await p.waitForTimeout(400);
+console.log('hover tab bar → shown', await shown());
+const fb = await p.locator('#find-btn').boundingBox();
+await p.mouse.move(fb.x + 10, fb.y + 10); await p.waitForTimeout(200);
+await p.mouse.click(fb.x + 10, fb.y + 10); await p.waitForTimeout(300);
+console.log('after Find click: shown', await shown(), '| find open', await p.$eval('#find-bar', e => !e.hidden), '| focus', await p.evaluate(() => document.activeElement.className));
+await p.mouse.move(fb.x + 14, fb.y + 12); await p.waitForTimeout(500);
+console.log('pointer still there: shown', await shown());
+await p.mouse.move(600, 500); await p.waitForTimeout(200); await p.mouse.move(600, 18); await p.mouse.move(605, 20); await p.waitForTimeout(400);
+console.log('left and came back: shown', await shown());
+await p.keyboard.press('Escape');
+// New file via + menu
+await p.click('#new-tab'); await p.waitForTimeout(200);
+await p.click('#tab-menu [data-action="new"]').catch(async () => { await p.$eval('#new', b => b.click()); });
+await p.waitForTimeout(400);
+console.log('after New file: shown', await shown(), '| tabs', await p.$$eval('#tabs > *', x => x.length));
+console.log('errors', errs); await b.close();
