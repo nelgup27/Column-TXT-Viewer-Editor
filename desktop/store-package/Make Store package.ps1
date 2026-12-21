@@ -45,9 +45,31 @@ if (-not $makeappx) {
   Write-Host '  winget install --id Microsoft.WindowsSDK.10.0.26100 -e'
   exit 1
 }
-$out = Join-Path $here ("ColumnTxtViewer_" + $s.Version + "_x64.msix")
-& $makeappx.FullName pack /d $files /p $out /o
-if ($LASTEXITCODE -ne 0) { throw "MakeAppx failed (exit $LASTEXITCODE)." }
+# One package per processor: x64 from "files", and ARM64 from "files-arm64" when that folder has
+# ColumnTxtViewer.exe (from the windows-arm64 zip). Upload every .msix made here to the same submission.
+$made = @()
+foreach ($arch in @('x64', 'arm64')) {
+  $src = if ($arch -eq 'x64') { $files } else { Join-Path $here 'files-arm64' }
+  if (-not (Test-Path (Join-Path $src 'ColumnTxtViewer.exe'))) {
+    if ($arch -eq 'x64') { throw 'files\ColumnTxtViewer.exe is missing.' }
+    Write-Host 'No ARM64 package: put the ARM64 ColumnTxtViewer.exe in "files-arm64" to make one.' -ForegroundColor Yellow
+    continue
+  }
+  if ($arch -ne 'x64') {
+    $stage = Join-Path $env:TEMP ('ctv-msix-' + $arch)
+    if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
+    New-Item -ItemType Directory $stage | Out-Null
+    Copy-Item (Join-Path $src '*') $stage -Recurse
+    Copy-Item (Join-Path $files 'Assets') $stage -Recurse -Force
+    $archXml = $xml.Replace('ProcessorArchitecture="x64"', 'ProcessorArchitecture="' + $arch + '"')
+    [System.IO.File]::WriteAllText((Join-Path $stage 'AppxManifest.xml'), $archXml, (New-Object System.Text.UTF8Encoding($false)))
+    $src = $stage
+  }
+  $out = Join-Path $here ("ColumnTxtViewer_" + $s.Version + "_" + $arch + ".msix")
+  & $makeappx.FullName pack /d $src /p $out /o
+  if ($LASTEXITCODE -ne 0) { throw "MakeAppx failed for $arch (exit $LASTEXITCODE)." }
+  $made += $out
+}
 Write-Host ''
-Write-Host "Done: $out" -ForegroundColor Green
-Write-Host 'Upload this file on the Packages page of your Partner Center submission.'
+foreach ($m in $made) { Write-Host "Done: $m" -ForegroundColor Green }
+Write-Host 'Upload these files on the Packages page of your Partner Center submission (both in the same submission).'

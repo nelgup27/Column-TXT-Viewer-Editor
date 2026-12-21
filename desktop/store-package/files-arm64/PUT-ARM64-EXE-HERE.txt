@@ -1,0 +1,2 @@
+Put the ARM64 ColumnTxtViewer.exe here (from ColumnTxtViewer-v...-windows-arm64.zip),
+plus any other files from that zip except README.txt. Then run "Make Store package.bat".
