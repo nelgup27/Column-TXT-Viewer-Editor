@@ -7,7 +7,7 @@ $port = 8765
 $dir = $PSScriptRoot
 $url = "http://127.0.0.1:$port/"
 
-$version = '2026.12.18-200'
+$version = '2026.12.18-201'
 function Test-Server {
   # 'ours' only if this exact version of the server is running from this folder; anything else gets replaced.
   try {
