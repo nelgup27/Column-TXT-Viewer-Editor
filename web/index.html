@@ -602,7 +602,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   </div>
   <div id="reader" tabindex="0" aria-label="Scrollable text columns" hidden><div id="columns"></div></div>
   <div id="xscroll" hidden aria-hidden="true"><div class="xs-thumb"></div></div>
-  <footer title="Column TXT Viewer &amp; Editor, version 2026.12.18-200">
+  <footer title="Column TXT Viewer &amp; Editor, version 2026.12.18-201">
     <span id="status">Ready</span>
     <span id="position" aria-live="polite"></span>
   </footer>
@@ -3232,7 +3232,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   // files in place. That makes saving work in every browser (Chrome and Edge can also do it themselves).
   let filePath = null; // full path of the open file, when it was opened through the local server
   const API_HEADERS = { 'X-Column-Reader': '1' };
-  const APP_VERSION = '2026.12.18-200';
+  const APP_VERSION = '2026.12.18-201';
   let serverFiles = null, serverUp = false, serverProblem = ''; // serverFiles: dialogs available; serverUp: can write files
   // Asks the local server what it can do. Checked again whenever it was not reachable, so the app recovers
   // when the server starts after the app window (for example when the installed app was opened directly).
