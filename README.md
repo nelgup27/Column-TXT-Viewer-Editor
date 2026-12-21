@@ -82,16 +82,11 @@ please [open an issue](../../issues) if something doesn't work.
 
 | Folder | What it is |
 |---|---|
-| `desktop/` | The desktop app for Windows (plus macOS and Linux betas), built with [Tauri 2](https://tauri.app). The Rust side (`src-tauri/src/main.rs`) does the helper's work; `tools/make_desktop_page.py` turns `web/index.html` into the desktop page. `installer/` makes the setup .exe and `store-package/` makes the Microsoft Store `.msix`. |
-| `store-pwa/` | `make_store_build.py`, which turns the web app into an installable PWA build for hosting or PWABuilder. |
+| `desktop/` | The desktop app for Windows (plus macOS and Linux betas), built with [Tauri 2](https://tauri.app). The Rust side (`src-tauri/src/main.rs`) handles files (open, save, recent files, Open with); `tools/make_desktop_page.py` turns the app's page in `web/index.html` into the desktop page. `installer/` makes the setup .exe and `store-package/` makes the Microsoft Store `.msix`. |
 | `tests/` | Headless Playwright scripts used while developing features. They are working notes rather than a maintained test suite, and some expect paths from the build machine. |
 | `docs/` | Screenshots and Store listing images. |
 
 ## Running and building
-
-On Windows, double-click `web/Start Column TXT Viewer and Editor.bat` instead. You can
-also open `web/index.html` directly in a browser; open and save then use the browser's
-own file access.
 
 **Desktop app (needs [Rust](https://rustup.rs) and the Tauri prerequisites):**
 
@@ -128,9 +123,8 @@ MakeAppx from the Windows SDK) and enter the identity values from Partner Center
 ## Privacy
 
 The app works fully offline. File contents stay on your computer and are only written
-when you press Save. The local helper listens on `127.0.0.1` only. View settings are
-kept in the browser's local storage, or in `%APPDATA%\com.columntxt.viewer` for the
-desktop app.
+when you press Save. View settings and recent files are kept in
+`%APPDATA%\com.columntxt.viewer` on Windows (the app's data folder on macOS and Linux).
 
 ## License
 
