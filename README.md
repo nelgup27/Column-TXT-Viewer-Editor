@@ -52,7 +52,10 @@ Get the Windows app from the [Releases](../../releases) page:
   lists the app under **Open with** for text files, and can be removed from
   **Settings → Apps**.
 - **Portable zip:** extract it and run `ColumnTxtViewer.exe` (keep `WebView2Loader.dll`
-  next to it).
+  next to it). There are two: `…-windows-x64.zip` for most PCs, and
+  `…-windows-arm64.zip` for Windows on ARM PCs (such as Snapdragon laptops), which runs
+  natively there. The installer is x64 only; on an ARM PC it still works through
+  Windows' built-in emulation, but the ARM64 zip runs faster.
 
 Windows may show "Windows protected your PC" because the builds are not signed: click
 **More info → Run anyway**.
@@ -82,7 +85,7 @@ please [open an issue](../../issues) if something doesn't work.
 
 | Folder | What it is |
 |---|---|
-| `desktop/` | The desktop app for Windows (plus macOS and Linux betas), built with [Tauri 2](https://tauri.app). The Rust side (`src-tauri/src/main.rs`) handles files (open, save, recent files, Open with); `tools/make_desktop_page.py` turns the app's page in `web/index.html` into the desktop page. `installer/` makes the setup .exe and `store-package/` makes the Microsoft Store `.msix`. |
+| `desktop/` | The desktop app for Windows (x64 and ARM64, plus macOS and Linux betas), built with [Tauri 2](https://tauri.app). The Rust side (`src-tauri/src/main.rs`) handles files (open, save, recent files, Open with); `tools/make_desktop_page.py` turns the app's page in `web/index.html` into the desktop page. `installer/` makes the setup .exe and `store-package/` makes the Microsoft Store `.msix`. |
 | `tests/` | Headless Playwright scripts used while developing features. They are working notes rather than a maintained test suite, and some expect paths from the build machine. |
 | `docs/` | Screenshots and Store listing images. |
 
@@ -99,6 +102,13 @@ cargo build --release
 The exe is written to `desktop/src-tauri/target/release/ColumnTxtViewer.exe`.
 Release builds are cross-compiled from Linux with the `x86_64-pc-windows-gnu` target
 and `mingw-w64`.
+
+The Windows ARM64 version is built natively on GitHub's Windows 11 ARM machine by the
+[Windows ARM64 build](.github/workflows/windows-arm64.yml) workflow. It checks that the
+exe really is ARM64, runs a short launch test, and attaches
+`ColumnTxtViewer-v<version>-windows-arm64.zip` to a Release when one is published. To
+build it yourself on an ARM64 Windows PC, run `cargo build --release` there after making
+the page.
 
 **Installer:** with [NSIS](https://nsis.sourceforge.io) 3 installed (`apt install nsis`
 works on Linux):
@@ -118,7 +128,10 @@ to a Release when one is published. To build them yourself on that system, run
 
 **Microsoft Store package:** copy the built exe and `WebView2Loader.dll` into
 `desktop/store-package/files/`, then run `Make Store package.bat` on Windows (needs
-MakeAppx from the Windows SDK) and enter the identity values from Partner Center.
+MakeAppx from the Windows SDK) and enter the identity values from Partner Center. To also
+make an ARM64 `.msix`, put the `ColumnTxtViewer.exe` from the windows-arm64 zip into
+`desktop/store-package/files-arm64/` first. The script then makes both, and you upload
+both to the same Partner Center submission, so each PC gets the version built for it.
 
 ## Privacy
 
