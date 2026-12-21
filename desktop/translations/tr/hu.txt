@@ -352,3 +352,39 @@
 374	Megnyitás ezzel
 375	{n}. fejezet
 376	{n}. rész
+377	Szokásos vezérlők
+378	Fájlok és lapok
+379	Lap bezárása
+380	Előző / következő lap
+381	Szerkesztés (oszlop szerkesztése közben)
+382	A teljes fájl eleje / vége
+383	Sor megkettőzése
+384	Sor mozgatása fel / le
+385	Sor törlése
+386	Sor kijelölése (újabb lenyomás a következőt is hozzáadja)
+387	Idő és dátum beszúrása
+388	Olvasás
+389	Betűméret visszaállítása
+390	Görgetés egy képernyőnyit balra / jobbra
+391	Görgetés az elejére / végére
+392	Egérgörgő, Shift + görgő
+393	Oldalirányú görgetés az oszlopokon
+394	Ctrl + görgő, csippentés az érintőpadon
+395	Görgő a lapok felett
+396	Lapváltás
+397	Középső kattintás egy lapon
+398	Lap húzása
+399	Lapok átrendezése
+400	Fájlok behúzása az ablakba
+401	Megnyitja őket új lapokon
+402	Kattintás a szövegbe
+403	Az oszlop szerkesztése
+404	Az oszlopvonal ↩ gombjának nyomva tartása
+405	Minden oszlop újra az eszköztár sortörés-beállítását követi
+406	Oszlopszélesség visszaállítása nyomva tartása (oszlopvonal menüje)
+407	Minden oszlop automatikus szélességre állítása
+408	Oszloptörés eltávolítása nyomva tartása (oszlopvonal menüje)
+409	Címsor hozzáadása nyomva tartása (szöveg menüje)
+410	Szokásos billentyűparancsok: Ki
+411	Szokásos billentyűparancsok: Be
+412	Nyomva tartás

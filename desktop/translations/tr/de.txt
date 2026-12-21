@@ -350,3 +350,39 @@
 372	Ersetzen ausblenden
 373	Öffne zuerst eine Datei.
 374	Öffnen mit
+377	Standardbedienung
+378	Dateien und Tabs
+379	Tab schließen
+380	Vorheriger / nächster Tab
+381	Bearbeiten (beim Bearbeiten einer Spalte)
+382	Anfang / Ende der ganzen Datei
+383	Zeile duplizieren
+384	Zeile nach oben / unten verschieben
+385	Zeile löschen
+386	Zeile auswählen (erneut drücken, um die nächste hinzuzufügen)
+387	Uhrzeit und Datum einfügen
+388	Lesen
+389	Schriftgröße zurücksetzen
+390	Eine Bildschirmbreite nach links / rechts scrollen
+391	Zum Anfang / Ende scrollen
+392	Mausrad, Umschalt + Mausrad
+393	Seitwärts durch die Spalten scrollen
+394	Strg + Mausrad, Touchpad-Zoomgeste
+395	Mausrad über den Tabs
+396	Tabs wechseln
+397	Mittelklick auf einen Tab
+398	Einen Tab ziehen
+399	Tabs neu anordnen
+400	Dateien ins Fenster ziehen
+401	In neuen Tabs öffnen
+402	In den Text klicken
+403	Diese Spalte bearbeiten
+404	Den ↩-Knopf an einer Spaltenlinie gedrückt halten
+405	Alle Spalten folgen wieder der Zeilenumbruch-Einstellung der Symbolleiste
+406	Spaltenbreite zurücksetzen gedrückt halten (Menü der Spaltenlinie)
+407	Alle Spalten auf automatische Breite zurücksetzen
+408	Spaltenumbruch entfernen gedrückt halten (Menü der Spaltenlinie)
+409	Überschrift hinzufügen gedrückt halten (Textmenü)
+410	Standard-Tastenkürzel: Aus
+411	Standard-Tastenkürzel: An
+412	Gedrückt halten

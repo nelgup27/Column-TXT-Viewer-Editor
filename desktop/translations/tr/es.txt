@@ -350,3 +350,39 @@
 372	Ocultar reemplazar
 373	Primero abre un archivo.
 374	Abrir con
+377	Controles estándar
+378	Archivos y pestañas
+379	Cerrar pestaña
+380	Pestaña anterior / siguiente
+381	Edición (mientras editas una columna)
+382	Inicio / final de todo el archivo
+383	Duplicar la línea
+384	Mover la línea arriba / abajo
+385	Eliminar la línea
+386	Seleccionar la línea (pulsa de nuevo para añadir la siguiente)
+387	Insertar la hora y la fecha
+388	Lectura
+389	Restablecer el tamaño de fuente
+390	Desplazar una pantalla a la izquierda / derecha
+391	Desplazar al inicio / final
+392	Rueda del ratón, Mayús + rueda
+393	Desplazarse de lado por las columnas
+394	Ctrl + rueda, pellizco en el panel táctil
+395	Rueda sobre las pestañas
+396	Cambiar de pestaña
+397	Clic central en una pestaña
+398	Arrastrar una pestaña
+399	Reordenar pestañas
+400	Arrastrar archivos a la ventana
+401	Abrirlos en pestañas nuevas
+402	Hacer clic en el texto
+403	Editar esa columna
+404	Mantener pulsado el botón ↩ de una línea de columna
+405	Todas las columnas vuelven a seguir el ajuste de ajuste de línea de la barra
+406	Mantener pulsado Restablecer ancho de columna (menú de la línea de columna)
+407	Restablecer todas las columnas al ancho automático
+408	Mantener pulsado Quitar salto de columna (menú de la línea de columna)
+409	Mantener pulsado Añadir encabezado (menú del texto)
+410	Atajos estándar: No
+411	Atajos estándar: Sí
+412	Mantener pulsado

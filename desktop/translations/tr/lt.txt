@@ -352,3 +352,39 @@
 374	Atidaryti su
 375	{n} skyrius
 376	{n} dalis
+377	Standartiniai valdikliai
+378	Failai ir kortelės
+379	Uždaryti kortelę
+380	Ankstesnė / kita kortelė
+381	Redagavimas (redaguojant stulpelį)
+382	Viso failo pradžia / pabaiga
+383	Dubliuoti eilutę
+384	Perkelti eilutę aukštyn / žemyn
+385	Ištrinti eilutę
+386	Pažymėti eilutę (paspauskite dar kartą, kad pridėtumėte kitą)
+387	Įterpti laiką ir datą
+388	Skaitymas
+389	Atkurti šrifto dydį
+390	Slinkti vienu ekranu kairėn / dešinėn
+391	Slinkti į pradžią / pabaigą
+392	Pelės ratukas, Shift + ratukas
+393	Slinkimas per stulpelius į šoną
+394	Ctrl + ratukas, suspaudimas jutikliniame kilimėlyje
+395	Ratukas virš kortelių
+396	Perjungti korteles
+397	Vidurinis spustelėjimas ant kortelės
+398	Kortelės vilkimas
+399	Kortelių tvarkos keitimas
+400	Failų vilkimas į langą
+401	Atidaro juos naujose kortelėse
+402	Spustelėjimas tekste
+403	Redaguoti tą stulpelį
+404	Laikyti nuspaudus stulpelio linijos mygtuką ↩
+405	Visi stulpeliai vėl laikosi įrankių juostos eilučių laužymo nustatymo
+406	Laikyti nuspaudus „Atkurti stulpelio plotį“ (stulpelio linijos meniu)
+407	Atkurti visų stulpelių automatinį plotį
+408	Laikyti nuspaudus „Pašalinti stulpelio lūžį“ (stulpelio linijos meniu)
+409	Laikyti nuspaudus „Pridėti antraštę“ (teksto meniu)
+410	Standartiniai spartieji klavišai: Išj.
+411	Standartiniai spartieji klavišai: Įj.
+412	Laikymas nuspaudus

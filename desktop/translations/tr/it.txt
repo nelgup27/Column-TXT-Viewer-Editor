@@ -350,3 +350,39 @@
 372	Nascondi sostituzione
 373	Apri prima un file.
 374	Apri con
+377	Comandi standard
+378	File e schede
+379	Chiudi scheda
+380	Scheda precedente / successiva
+381	Modifica (durante la modifica di una colonna)
+382	Inizio / fine dell'intero file
+383	Duplica la riga
+384	Sposta la riga su / giù
+385	Elimina la riga
+386	Seleziona la riga (premi di nuovo per aggiungere la successiva)
+387	Inserisci ora e data
+388	Lettura
+389	Ripristina la dimensione del carattere
+390	Scorri di una schermata a sinistra / destra
+391	Scorri all'inizio / alla fine
+392	Rotellina, Maiusc + rotellina
+393	Scorri lateralmente tra le colonne
+394	Ctrl + rotellina, pizzico sul touchpad
+395	Rotellina sulle schede
+396	Cambia scheda
+397	Clic centrale su una scheda
+398	Trascina una scheda
+399	Riordina le schede
+400	Trascina file nella finestra
+401	Aprili in nuove schede
+402	Clic nel testo
+403	Modifica quella colonna
+404	Tieni premuto il pulsante ↩ su una linea di colonna
+405	Tutte le colonne seguono di nuovo l'impostazione a capo della barra
+406	Tieni premuto Ripristina larghezza colonna (menu della linea di colonna)
+407	Riporta tutte le colonne alla larghezza automatica
+408	Tieni premuto Rimuovi interruzione di colonna (menu della linea di colonna)
+409	Tieni premuto Aggiungi titolo (menu del testo)
+410	Scorciatoie standard: No
+411	Scorciatoie standard: Sì
+412	Tieni premuto

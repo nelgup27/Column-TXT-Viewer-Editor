@@ -350,3 +350,39 @@
 372	Ocultar substituir
 373	Abra um ficheiro primeiro.
 374	Abrir com
+377	Controlos padrão
+378	Ficheiros e separadores
+379	Fechar separador
+380	Separador anterior / seguinte
+381	Edição (ao editar uma coluna)
+382	Início / fim do ficheiro inteiro
+383	Duplicar a linha
+384	Mover a linha para cima / baixo
+385	Eliminar a linha
+386	Selecionar a linha (prima de novo para acrescentar a seguinte)
+387	Inserir hora e data
+388	Leitura
+389	Repor o tamanho do tipo de letra
+390	Deslocar um ecrã para a esquerda / direita
+391	Deslocar até ao início / fim
+392	Roda do rato, Shift + roda
+393	Deslocar pelas colunas na horizontal
+394	Ctrl + roda, pinça no touchpad
+395	Roda sobre os separadores
+396	Mudar de separador
+397	Clique do meio num separador
+398	Arrastar um separador
+399	Reordenar separadores
+400	Arrastar ficheiros para a janela
+401	Abri-los em novos separadores
+402	Clicar no texto
+403	Editar essa coluna
+404	Manter premido o botão ↩ numa linha de coluna
+405	Todas as colunas voltam a seguir a definição de moldagem de texto da barra
+406	Manter premido Repor largura da coluna (menu da linha de coluna)
+407	Repor a largura automática em todas as colunas
+408	Manter premido Remover quebra de coluna (menu da linha de coluna)
+409	Manter premido Adicionar título (menu do texto)
+410	Atalhos padrão: Não
+411	Atalhos padrão: Sim
+412	Manter premido

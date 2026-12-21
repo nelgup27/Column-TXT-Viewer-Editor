@@ -352,3 +352,39 @@
 374	Fungua kwa
 375	Sura ya {n}
 376	Sehemu ya {n}
+377	Vidhibiti vya kawaida
+378	Faili na vichupo
+379	Funga kichupo
+380	Kichupo kilichotangulia / kinachofuata
+381	Kuhariri (unapohariri safu)
+382	Mwanzo / mwisho wa faili nzima
+383	Nakili mstari
+384	Sogeza mstari juu / chini
+385	Futa mstari
+386	Chagua mstari (bonyeza tena kuongeza unaofuata)
+387	Weka saa na tarehe
+388	Kusoma
+389	Weka upya ukubwa wa fonti
+390	Sogeza skrini moja kushoto / kulia
+391	Sogeza hadi mwanzo / mwisho
+392	Gurudumu la kipanya, Shift + gurudumu
+393	Kusogeza kando kupitia safu
+394	Ctrl + gurudumu, kubana kwenye padi ya mguso
+395	Gurudumu juu ya vichupo
+396	Badilisha kichupo
+397	Bofya kwa kitufe cha kati kwenye kichupo
+398	Buruta kichupo
+399	Panga upya vichupo
+400	Buruta faili ndani ya dirisha
+401	Huzifungua katika vichupo vipya
+402	Bofya kwenye maandishi
+403	Hariri safu hiyo
+404	Shikilia kitufe cha ↩ kwenye mstari wa safu
+405	Safu zote zinafuata tena mpangilio wa kufunga maneno kwenye upau
+406	Shikilia Weka upya upana wa safu (menyu ya mstari wa safu)
+407	Weka upya safu zote kwa upana wa kiotomatiki
+408	Shikilia Ondoa kigawanyo cha safu (menyu ya mstari wa safu)
+409	Shikilia Ongeza kichwa (menyu ya maandishi)
+410	Njia za mkato za kawaida: Imezimwa
+411	Njia za mkato za kawaida: Umewashwa
+412	Kushikilia

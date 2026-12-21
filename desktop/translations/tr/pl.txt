@@ -352,3 +352,39 @@
 374	Otwórz za pomocą
 375	Rozdział {n}
 376	Część {n}
+377	Standardne sterowanie
+378	Pliki i karty
+379	Zamknij kartę
+380	Poprzednia / następna karta
+381	Edycja (podczas edycji kolumny)
+382	Początek / koniec całego pliku
+383	Powiel wiersz
+384	Przenieś wiersz w górę / w dół
+385	Usuń wiersz
+386	Zaznacz wiersz (naciśnij ponownie, aby dodać następny)
+387	Wstaw godzinę i datę
+388	Czytanie
+389	Przywróć rozmiar czcionki
+390	Przewiń o jeden ekran w lewo / w prawo
+391	Przewiń na początek / koniec
+392	Kółko myszy, Shift + kółko
+393	Przewijanie kolumn w bok
+394	Ctrl + kółko, uszczypnięcie na touchpadzie
+395	Kółko nad kartami
+396	Przełączanie kart
+397	Kliknięcie środkowym przyciskiem na karcie
+398	Przeciągnięcie karty
+399	Zmiana kolejności kart
+400	Przeciągnięcie plików do okna
+401	Otwiera je w nowych kartach
+402	Kliknięcie w tekst
+403	Edycja tej kolumny
+404	Przytrzymaj przycisk ↩ na linii kolumny
+405	Wszystkie kolumny znowu stosują ustawienie zawijania z paska
+406	Przytrzymaj Resetuj szerokość kolumny (menu linii kolumny)
+407	Przywróć automatyczną szerokość wszystkich kolumn
+408	Przytrzymaj Usuń podział kolumny (menu linii kolumny)
+409	Przytrzymaj Dodaj nagłówek (menu tekstu)
+410	Standardowe skróty: Wył.
+411	Standardowe skróty: Wł.
+412	Przytrzymanie

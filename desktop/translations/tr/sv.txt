@@ -352,3 +352,39 @@
 374	Öppna med
 375	Kapitel {n}
 376	Del {n}
+377	Standardkontroller
+378	Filer och flikar
+379	Stäng flik
+380	Föregående / nästa flik
+381	Redigering (medan du redigerar en kolumn)
+382	Början / slutet av hela filen
+383	Duplicera raden
+384	Flytta raden upp / ned
+385	Ta bort raden
+386	Markera raden (tryck igen för att lägga till nästa)
+387	Infoga tid och datum
+388	Läsning
+389	Återställ teckenstorlek
+390	Rulla en skärm åt vänster / höger
+391	Rulla till början / slutet
+392	Mushjul, Shift + hjul
+393	Rulla i sidled genom kolumnerna
+394	Ctrl + hjul, nyp på pekplattan
+395	Hjul över flikarna
+396	Byt flik
+397	Mittenklick på en flik
+398	Dra en flik
+399	Ändra ordning på flikar
+400	Dra filer till fönstret
+401	Öppna dem i nya flikar
+402	Klicka i texten
+403	Redigera den kolumnen
+404	Håll ned ↩-knappen på en kolumnlinje
+405	Alla kolumner följer verktygsfältets radbrytning igen
+406	Håll ned Återställ kolumnbredd (kolumnlinjens meny)
+407	Återställ alla kolumner till automatisk bredd
+408	Håll ned Ta bort kolumnbrytning (kolumnlinjens meny)
+409	Håll ned Lägg till rubrik (textmenyn)
+410	Standardkortkommandon: Av
+411	Standardkortkommandon: På
+412	Håll ned

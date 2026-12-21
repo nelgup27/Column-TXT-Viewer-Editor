@@ -352,3 +352,39 @@
 374	Birlikte aç
 375	Bölüm {n}
 376	Kısım {n}
+377	Standart kontroller
+378	Dosyalar ve sekmeler
+379	Sekmeyi kapat
+380	Önceki / sonraki sekme
+381	Düzenleme (bir sütunu düzenlerken)
+382	Tüm dosyanın başı / sonu
+383	Satırı çoğalt
+384	Satırı yukarı / aşağı taşı
+385	Satırı sil
+386	Satırı seç (sonrakini eklemek için tekrar basın)
+387	Saati ve tarihi ekle
+388	Okuma
+389	Yazı tipi boyutunu sıfırla
+390	Bir ekran sola / sağa kaydır
+391	Başa / sona kaydır
+392	Fare tekerleği, Shift + tekerlek
+393	Sütunlar arasında yatay kaydırma
+394	Ctrl + tekerlek, dokunmatik yüzeyde sıkıştırma
+395	Sekmelerin üzerinde tekerlek
+396	Sekme değiştir
+397	Sekmeye orta tıklama
+398	Sekmeyi sürükle
+399	Sekmeleri yeniden sırala
+400	Dosyaları pencereye sürükle
+401	Yeni sekmelerde açar
+402	Metne tıklama
+403	O sütunu düzenler
+404	Sütun çizgisindeki ↩ düğmesini basılı tut
+405	Tüm sütunlar yeniden araç çubuğundaki sözcük kaydırma ayarını izler
+406	Sütun genişliğini sıfırla öğesini basılı tut (sütun çizgisi menüsü)
+407	Tüm sütunları otomatik genişliğe sıfırla
+408	Sütun sonunu kaldır öğesini basılı tut (sütun çizgisi menüsü)
+409	Başlık ekle öğesini basılı tut (metin menüsü)
+410	Standart kısayollar: Kapalı
+411	Standart kısayollar: Açık
+412	Basılı tutma

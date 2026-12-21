@@ -350,3 +350,39 @@
 372	Ocultar substituir
 373	Abra um arquivo primeiro.
 374	Abrir com
+377	Controles padrão
+378	Arquivos e abas
+379	Fechar aba
+380	Aba anterior / próxima
+381	Edição (ao editar uma coluna)
+382	Início / fim do arquivo inteiro
+383	Duplicar a linha
+384	Mover a linha para cima / baixo
+385	Excluir a linha
+386	Selecionar a linha (pressione de novo para adicionar a próxima)
+387	Inserir hora e data
+388	Leitura
+389	Redefinir o tamanho da fonte
+390	Rolar uma tela para a esquerda / direita
+391	Rolar até o início / fim
+392	Roda do mouse, Shift + roda
+393	Rolar pelas colunas na horizontal
+394	Ctrl + roda, pinça no touchpad
+395	Roda sobre as abas
+396	Trocar de aba
+397	Clique do meio em uma aba
+398	Arrastar uma aba
+399	Reordenar abas
+400	Arrastar arquivos para a janela
+401	Abri-los em novas abas
+402	Clicar no texto
+403	Editar essa coluna
+404	Segurar o botão ↩ em uma linha de coluna
+405	Todas as colunas voltam a seguir a configuração de quebra de linha da barra
+406	Segurar Redefinir largura da coluna (menu da linha de coluna)
+407	Redefinir todas as colunas para a largura automática
+408	Segurar Remover quebra de coluna (menu da linha de coluna)
+409	Segurar Adicionar título (menu do texto)
+410	Atalhos padrão: Não
+411	Atalhos padrão: Sim
+412	Segurar

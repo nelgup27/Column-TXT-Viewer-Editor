@@ -352,3 +352,39 @@
 374	Otvori pomoću
 375	Poglavlje {n}
 376	Dio {n}
+377	Standardne kontrole
+378	Datoteke i kartice
+379	Zatvori karticu
+380	Prethodna / sljedeća kartica
+381	Uređivanje (dok uređujete stupac)
+382	Početak / kraj cijele datoteke
+383	Dupliciraj redak
+384	Pomakni redak gore / dolje
+385	Izbriši redak
+386	Odaberi redak (pritisnite ponovno za dodavanje sljedećeg)
+387	Umetni vrijeme i datum
+388	Čitanje
+389	Vrati veličinu fonta
+390	Pomakni za jedan zaslon lijevo / desno
+391	Pomakni na početak / kraj
+392	Kotačić miša, Shift + kotačić
+393	Bočno pomicanje kroz stupce
+394	Ctrl + kotačić, štipanje na dodirnoj podlozi
+395	Kotačić iznad kartica
+396	Promjena kartice
+397	Srednji klik na karticu
+398	Povlačenje kartice
+399	Promjena redoslijeda kartica
+400	Povlačenje datoteka u prozor
+401	Otvara ih u novim karticama
+402	Klik u tekst
+403	Uređivanje tog stupca
+404	Zadrži gumb ↩ na crti stupca
+405	Svi stupci ponovno slijede postavku prijeloma redaka na alatnoj traci
+406	Zadrži Vrati širinu stupca (izbornik crte stupca)
+407	Vrati sve stupce na automatsku širinu
+408	Zadrži Ukloni prijelom stupca (izbornik crte stupca)
+409	Zadrži Dodaj naslov (izbornik teksta)
+410	Standardni prečaci: Isklj.
+411	Standardni prečaci: Uklj.
+412	Zadržavanje

@@ -350,3 +350,39 @@
 372	Masquer le remplacement
 373	Ouvrez d’abord un fichier.
 374	Ouvrir avec
+377	Commandes standard
+378	Fichiers et onglets
+379	Fermer l'onglet
+380	Onglet précédent / suivant
+381	Édition (pendant la modification d'une colonne)
+382	Début / fin du fichier entier
+383	Dupliquer la ligne
+384	Déplacer la ligne vers le haut / bas
+385	Supprimer la ligne
+386	Sélectionner la ligne (appuyer à nouveau pour ajouter la suivante)
+387	Insérer l'heure et la date
+388	Lecture
+389	Réinitialiser la taille de police
+390	Défiler d'un écran vers la gauche / droite
+391	Défiler jusqu'au début / à la fin
+392	Molette, Maj + molette
+393	Défiler latéralement dans les colonnes
+394	Ctrl + molette, pincement sur le pavé tactile
+395	Molette sur les onglets
+396	Changer d'onglet
+397	Clic du milieu sur un onglet
+398	Faire glisser un onglet
+399	Réorganiser les onglets
+400	Faire glisser des fichiers dans la fenêtre
+401	Les ouvrir dans de nouveaux onglets
+402	Cliquer dans le texte
+403	Modifier cette colonne
+404	Maintenir le bouton ↩ d'une ligne de colonne
+405	Toutes les colonnes suivent de nouveau le réglage du retour à la ligne de la barre
+406	Maintenir Rétablir la largeur de colonne (menu de la ligne de colonne)
+407	Remettre toutes les colonnes en largeur automatique
+408	Maintenir Supprimer le saut de colonne (menu de la ligne de colonne)
+409	Maintenir Ajouter un titre (menu du texte)
+410	Raccourcis standard: Non
+411	Raccourcis standard: Oui
+412	Maintenir

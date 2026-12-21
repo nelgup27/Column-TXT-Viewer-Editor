@@ -352,3 +352,39 @@
 374	Avaa sovelluksella
 375	Luku {n}
 376	Osa {n}
+377	Vakio-ohjaimet
+378	Tiedostot ja välilehdet
+379	Sulje välilehti
+380	Edellinen / seuraava välilehti
+381	Muokkaus (saraketta muokattaessa)
+382	Koko tiedoston alku / loppu
+383	Monista rivi
+384	Siirrä riviä ylös / alas
+385	Poista rivi
+386	Valitse rivi (paina uudelleen lisätäksesi seuraavan)
+387	Lisää kellonaika ja päivämäärä
+388	Lukeminen
+389	Palauta fonttikoko
+390	Vieritä näytön verran vasemmalle / oikealle
+391	Vieritä alkuun / loppuun
+392	Hiiren rulla, Vaihto + rulla
+393	Vieritä sarakkeita sivuttain
+394	Ctrl + rulla, kosketuslevyn nipistys
+395	Rulla välilehtien päällä
+396	Vaihda välilehteä
+397	Keskipainikkeen napsautus välilehteen
+398	Vedä välilehteä
+399	Järjestä välilehdet uudelleen
+400	Vedä tiedostoja ikkunaan
+401	Avaa ne uusiin välilehtiin
+402	Napsauta tekstiä
+403	Muokkaa saraketta
+404	Pidä sarakeviivan ↩-painiketta painettuna
+405	Kaikki sarakkeet noudattavat taas työkalurivin rivitysasetusta
+406	Pidä Palauta sarakkeen leveys painettuna (sarakeviivan valikko)
+407	Palauta kaikki sarakkeet automaattiseen leveyteen
+408	Pidä Poista sarakkeenvaihto painettuna (sarakeviivan valikko)
+409	Pidä Lisää otsikko painettuna (tekstivalikko)
+410	Vakiopikanäppäimet: Pois
+411	Vakiopikanäppäimet: Käytössä
+412	Pidä painettuna
