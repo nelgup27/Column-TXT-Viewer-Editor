@@ -352,3 +352,58 @@
 374	Buksan gamit
 375	Kabanata {n}
 376	Bahagi {n}
+377	Mga karaniwang kontrol
+378	Mga file at tab
+379	Isara ang tab
+380	Nakaraan / susunod na tab
+381	Pag-edit (habang nag-e-edit ng column)
+382	Simula / dulo ng buong file
+383	I-duplicate ang linya
+384	Ilipat ang linya pataas / pababa
+385	Burahin ang linya
+386	Piliin ang linya (pindutin muli para idagdag ang kasunod)
+387	Ilagay ang oras at petsa
+388	Pagbabasa
+389	I-reset ang laki ng font
+390	Mag-scroll nang isang screen pakaliwa / pakanan
+391	Mag-scroll sa simula / dulo
+392	Mouse wheel, Shift + wheel
+393	Mag-scroll patagilid sa mga column
+394	Ctrl + wheel, pag-pinch sa touchpad
+395	Wheel sa ibabaw ng mga tab
+396	Lumipat ng tab
+397	Middle-click sa isang tab
+398	I-drag ang isang tab
+399	Ayusin muli ang mga tab
+400	I-drag ang mga file sa window
+401	Bubuksan ang mga ito sa bagong tab
+402	Pag-click sa text
+403	I-edit ang column na iyon
+404	I-hold ang ↩ button sa linya ng column
+405	Susunod muli ang lahat ng column sa Word Wrap ng toolbar
+406	I-hold ang I-reset ang lapad ng column (menu ng linya ng column)
+407	I-reset ang lahat ng column sa awtomatikong lapad
+408	I-hold ang Alisin ang column break (menu ng linya ng column)
+409	I-hold ang Magdagdag ng heading (menu ng text)
+410	Mga karaniwang shortcut: Off
+411	Mga karaniwang shortcut: On
+412	Pag-hold
+413	Ipinapakita: mga hotkey/mouse action ng app
+414	Ipinapakita: mga karaniwang hotkey/mouse action
+415	Mga column break, Magdagdag ng heading, Menu ng heading (pindutin nang matagal para magsimula ng bagong column)
+416	I-reset ang lapad, alisin ang break (pag-hold: bawat column)
+417	Pindutin nang matagal ang ↩ button ng column
+418	Sumusunod muli ang bawat column sa word wrap
+419	Direksyon ng scrollbar: sa ibaba (Pahalang) o sa kanang gilid (Patayo). Tinatandaan ang haba at posisyon para sa bawat isa.
+420	Haba ng scrollbar
+421	Gaano kahaba ang scrollbar. 100% = buong haba. Kapag mas mababa sa 67%, may lalabas na slider para sa posisyon ng scrollbar.
+422	Posisyon ng scrollbar
+423	Kung saan nakapuwesto ang maikling scrollbar sa gilid nito: 0% = kaliwa (itaas), 50% = gitna, 100% = kanan (ibaba).
+424	Pahalang
+425	Patayo
+426	Kaliwa
+427	Gitna
+428	Kanan
+429	Itaas
+430	Gitna
+431	Ibaba

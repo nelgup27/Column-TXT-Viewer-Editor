@@ -352,3 +352,58 @@
 374	Otvoriť v
 375	Kapitola {n}
 376	Časť {n}
+377	Štandardné ovládanie
+378	Súbory a karty
+379	Zavrieť kartu
+380	Predchádzajúca / ďalšia karta
+381	Úpravy (pri úprave stĺpca)
+382	Začiatok / koniec celého súboru
+383	Duplikovať riadok
+384	Presunúť riadok nahor / nadol
+385	Odstrániť riadok
+386	Vybrať riadok (ďalším stlačením pridáte ďalší)
+387	Vložiť čas a dátum
+388	Čítanie
+389	Obnoviť veľkosť písma
+390	Posunúť o obrazovku doľava / doprava
+391	Posunúť na začiatok / koniec
+392	Koliesko myši, Shift + koliesko
+393	Posúvanie stĺpcov do strany
+394	Ctrl + koliesko, zovretie na touchpade
+395	Koliesko nad kartami
+396	Prepínanie kariet
+397	Kliknutie stredným tlačidlom na kartu
+398	Presunutie karty
+399	Zmena poradia kariet
+400	Presunutie súborov do okna
+401	Otvorí ich v nových kartách
+402	Kliknutie do textu
+403	Úprava tohto stĺpca
+404	Podržať tlačidlo ↩ na čiare stĺpca
+405	Všetky stĺpce sa znova riadia nastavením zalamovania na paneli
+406	Podržať Obnoviť šírku stĺpca (ponuka čiary stĺpca)
+407	Obnoviť automatickú šírku všetkých stĺpcov
+408	Podržať Odstrániť zlom stĺpca (ponuka čiary stĺpca)
+409	Podržať Pridať nadpis (ponuka textu)
+410	Štandardné klávesové skratky: Vyp.
+411	Štandardné klávesové skratky: Zap.
+412	Podržanie
+413	Zobrazené: klávesové skratky/akcie myši aplikácie
+414	Zobrazené: štandardné klávesové skratky/akcie myši
+415	Zlomy stĺpcov, Pridať nadpis, Ponuka nadpisov (podržaním začnete nový stĺpec)
+416	Obnoviť šírku, odstrániť zlom (podržanie: všetky stĺpce)
+417	Podržať tlačidlo ↩ stĺpca
+418	Všetky stĺpce opäť nasledujú zalamovanie
+419	Orientácia posúvača: pozdĺž spodného okraja (Vodorovne) alebo pravého okraja (Zvislo). Dĺžka a poloha sa pamätajú pre každú.
+420	Dĺžka posúvača
+421	Aký dlhý je posúvač. 100 % = plná dĺžka. Pod 67 % sa zobrazí jazdec polohy posúvača.
+422	Poloha posúvača
+423	Kde krátky posúvač leží na svojom okraji: 0 % = vľavo (hore), 50 % = v strede, 100 % = vpravo (dole).
+424	Vodorovne
+425	Zvislo
+426	Vľavo
+427	V strede
+428	Vpravo
+429	Hore
+430	V strede
+431	Dole

@@ -352,3 +352,58 @@
 374	Atidaryti su
 375	{n} skyrius
 376	{n} dalis
+377	Standartiniai valdikliai
+378	Failai ir kortelės
+379	Uždaryti kortelę
+380	Ankstesnė / kita kortelė
+381	Redagavimas (redaguojant stulpelį)
+382	Viso failo pradžia / pabaiga
+383	Dubliuoti eilutę
+384	Perkelti eilutę aukštyn / žemyn
+385	Ištrinti eilutę
+386	Pažymėti eilutę (paspauskite dar kartą, kad pridėtumėte kitą)
+387	Įterpti laiką ir datą
+388	Skaitymas
+389	Atkurti šrifto dydį
+390	Slinkti vienu ekranu kairėn / dešinėn
+391	Slinkti į pradžią / pabaigą
+392	Pelės ratukas, Shift + ratukas
+393	Slinkimas per stulpelius į šoną
+394	Ctrl + ratukas, suspaudimas jutikliniame kilimėlyje
+395	Ratukas virš kortelių
+396	Perjungti korteles
+397	Vidurinis spustelėjimas ant kortelės
+398	Kortelės vilkimas
+399	Kortelių tvarkos keitimas
+400	Failų vilkimas į langą
+401	Atidaro juos naujose kortelėse
+402	Spustelėjimas tekste
+403	Redaguoti tą stulpelį
+404	Laikyti nuspaudus stulpelio linijos mygtuką ↩
+405	Visi stulpeliai vėl laikosi įrankių juostos eilučių laužymo nustatymo
+406	Laikyti nuspaudus „Atkurti stulpelio plotį“ (stulpelio linijos meniu)
+407	Atkurti visų stulpelių automatinį plotį
+408	Laikyti nuspaudus „Pašalinti stulpelio lūžį“ (stulpelio linijos meniu)
+409	Laikyti nuspaudus „Pridėti antraštę“ (teksto meniu)
+410	Standartiniai spartieji klavišai: Išj.
+411	Standartiniai spartieji klavišai: Įj.
+412	Laikymas nuspaudus
+413	Rodoma: programos spartieji klavišai/pelės veiksmai
+414	Rodoma: įprasti spartieji klavišai/pelės veiksmai
+415	Stulpelių lūžiai, Pridėti antraštę, Antraščių meniu (laikykite, kad pradėtumėte naują stulpelį)
+416	Atkurti plotį, pašalinti lūžį (laikymas: visi stulpeliai)
+417	Laikyti stulpelio mygtuką ↩
+418	Visi stulpeliai vėl paiso laužymo
+419	Slinkties juostos kryptis: palei apačią (Horizontali) arba palei dešinį kraštą (Vertikali). Ilgis ir padėtis įsimenami kiekvienai.
+420	Slinkties juostos ilgis
+421	Kokio ilgio slinkties juosta. 100 % = visas ilgis. Žemiau 67 % atsiranda slinkties juostos padėties slankiklis.
+422	Slinkties juostos padėtis
+423	Kur trumpa slinkties juosta yra savo krašte: 0 % = kairėje (viršuje), 50 % = centre, 100 % = dešinėje (apačioje).
+424	Horizontali
+425	Vertikali
+426	Kairėje
+427	Centre
+428	Dešinėje
+429	Viršuje
+430	Viduryje
+431	Apačioje

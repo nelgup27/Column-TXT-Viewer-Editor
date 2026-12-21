@@ -352,3 +352,58 @@
 374	Ava rakendusega
 375	{n}. peatükk
 376	{n}. osa
+377	Tavajuhtimine
+378	Failid ja vahekaardid
+379	Sulge vahekaart
+380	Eelmine / järgmine vahekaart
+381	Redigeerimine (veeru redigeerimise ajal)
+382	Kogu faili algus / lõpp
+383	Dubleeri rida
+384	Liiguta rida üles / alla
+385	Kustuta rida
+386	Vali rida (vajuta uuesti, et lisada järgmine)
+387	Lisa kellaaeg ja kuupäev
+388	Lugemine
+389	Lähtesta fondi suurus
+390	Keri üks ekraan vasakule / paremale
+391	Keri algusesse / lõppu
+392	Hiireratas, Shift + ratas
+393	Külgsuunas kerimine läbi veergude
+394	Ctrl + ratas, puuteplaadil näpistus
+395	Ratas vahekaartide kohal
+396	Vahekaartide vahetamine
+397	Keskmine klõps vahekaardil
+398	Vahekaardi lohistamine
+399	Vahekaartide ümberjärjestamine
+400	Failide lohistamine aknasse
+401	Avab need uutel vahekaartidel
+402	Klõps tekstis
+403	Selle veeru redigeerimine
+404	Hoia all veerujoone nuppu ↩
+405	Kõik veerud järgivad taas tööriistariba reamurdmise sätet
+406	Hoia all „Lähtesta veeru laius“ (veerujoone menüü)
+407	Lähtesta kõigi veergude automaatne laius
+408	Hoia all „Eemalda veerupiir“ (veerujoone menüü)
+409	Hoia all „Lisa pealkiri“ (teksti menüü)
+410	Tavalised kiirklahvid: Väljas
+411	Tavalised kiirklahvid: Sees
+412	Allhoidmine
+413	Kuvatud: rakenduse kiirklahvid/hiiretoimingud
+414	Kuvatud: tavalised kiirklahvid/hiiretoimingud
+415	Veerupiirid, Lisa pealkiri, Pealkirjade menüü (uue veeru alustamiseks hoia all)
+416	Lähtesta laius, eemalda piir (allhoidmine: kõik veerud)
+417	Hoia veeru ↩-nuppu all
+418	Kõik veerud järgivad taas reamurdmist
+419	Kerimisriba suund: mööda alaserva (Horisontaalne) või paremat serva (Vertikaalne). Pikkus ja asukoht jäetakse kummagi jaoks meelde.
+420	Kerimisriba pikkus
+421	Kui pikk kerimisriba on. 100% = täispikkus. Alla 67% ilmub kerimisriba asukoha liugur.
+422	Kerimisriba asukoht
+423	Kus lühike kerimisriba oma serval asub: 0% = vasakul (üleval), 50% = keskel, 100% = paremal (all).
+424	Horisontaalne
+425	Vertikaalne
+426	Vasakul
+427	Keskel
+428	Paremal
+429	Üleval
+430	Keskel
+431	All

@@ -350,3 +350,58 @@
 372	Ersetzen ausblenden
 373	Öffne zuerst eine Datei.
 374	Öffnen mit
+377	Standardbedienung
+378	Dateien und Tabs
+379	Tab schließen
+380	Vorheriger / nächster Tab
+381	Bearbeiten (beim Bearbeiten einer Spalte)
+382	Anfang / Ende der ganzen Datei
+383	Zeile duplizieren
+384	Zeile nach oben / unten verschieben
+385	Zeile löschen
+386	Zeile auswählen (erneut drücken, um die nächste hinzuzufügen)
+387	Uhrzeit und Datum einfügen
+388	Lesen
+389	Schriftgröße zurücksetzen
+390	Eine Bildschirmbreite nach links / rechts scrollen
+391	Zum Anfang / Ende scrollen
+392	Mausrad, Umschalt + Mausrad
+393	Seitwärts durch die Spalten scrollen
+394	Strg + Mausrad, Touchpad-Zoomgeste
+395	Mausrad über den Tabs
+396	Tabs wechseln
+397	Mittelklick auf einen Tab
+398	Einen Tab ziehen
+399	Tabs neu anordnen
+400	Dateien ins Fenster ziehen
+401	In neuen Tabs öffnen
+402	In den Text klicken
+403	Diese Spalte bearbeiten
+404	Den ↩-Knopf an einer Spaltenlinie gedrückt halten
+405	Alle Spalten folgen wieder der Zeilenumbruch-Einstellung der Symbolleiste
+406	Spaltenbreite zurücksetzen gedrückt halten (Menü der Spaltenlinie)
+407	Alle Spalten auf automatische Breite zurücksetzen
+408	Spaltenumbruch entfernen gedrückt halten (Menü der Spaltenlinie)
+409	Überschrift hinzufügen gedrückt halten (Textmenü)
+410	Standard-Tastenkürzel: Aus
+411	Standard-Tastenkürzel: An
+412	Gedrückt halten
+413	Angezeigt: App-Tastenkürzel/Mausaktionen
+414	Angezeigt: Standard-Tastenkürzel/Mausaktionen
+415	Spaltenumbrüche, Überschrift hinzufügen, Überschriften-Menü (gedrückt halten, um eine neue Spalte zu beginnen)
+416	Breite zurücksetzen, Umbruch entfernen (gedrückt halten: alle Spalten)
+417	↩-Schaltfläche einer Spalte gedrückt halten
+418	Alle Spalten folgen wieder dem Zeilenumbruch
+419	Ausrichtung der Bildlaufleiste: unten entlang (Horizontal) oder am rechten Rand (Vertikal). Länge und Position werden für jede gespeichert.
+420	Länge der Bildlaufleiste
+421	Wie lang die Bildlaufleiste ist. 100 % = volle Länge. Unter 67 % erscheint ein Regler für die Position der Bildlaufleiste.
+422	Position der Bildlaufleiste
+423	Wo die kurze Bildlaufleiste an ihrem Rand sitzt: 0 % = links (oben), 50 % = Mitte, 100 % = rechts (unten).
+424	Horizontal
+425	Vertikal
+426	Links
+427	Mitte
+428	Rechts
+429	Oben
+430	Mitte
+431	Unten

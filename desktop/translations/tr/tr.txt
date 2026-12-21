@@ -352,3 +352,58 @@
 374	Birlikte aç
 375	Bölüm {n}
 376	Kısım {n}
+377	Standart kontroller
+378	Dosyalar ve sekmeler
+379	Sekmeyi kapat
+380	Önceki / sonraki sekme
+381	Düzenleme (bir sütunu düzenlerken)
+382	Tüm dosyanın başı / sonu
+383	Satırı çoğalt
+384	Satırı yukarı / aşağı taşı
+385	Satırı sil
+386	Satırı seç (sonrakini eklemek için tekrar basın)
+387	Saati ve tarihi ekle
+388	Okuma
+389	Yazı tipi boyutunu sıfırla
+390	Bir ekran sola / sağa kaydır
+391	Başa / sona kaydır
+392	Fare tekerleği, Shift + tekerlek
+393	Sütunlar arasında yatay kaydırma
+394	Ctrl + tekerlek, dokunmatik yüzeyde sıkıştırma
+395	Sekmelerin üzerinde tekerlek
+396	Sekme değiştir
+397	Sekmeye orta tıklama
+398	Sekmeyi sürükle
+399	Sekmeleri yeniden sırala
+400	Dosyaları pencereye sürükle
+401	Yeni sekmelerde açar
+402	Metne tıklama
+403	O sütunu düzenler
+404	Sütun çizgisindeki ↩ düğmesini basılı tut
+405	Tüm sütunlar yeniden araç çubuğundaki sözcük kaydırma ayarını izler
+406	Sütun genişliğini sıfırla öğesini basılı tut (sütun çizgisi menüsü)
+407	Tüm sütunları otomatik genişliğe sıfırla
+408	Sütun sonunu kaldır öğesini basılı tut (sütun çizgisi menüsü)
+409	Başlık ekle öğesini basılı tut (metin menüsü)
+410	Standart kısayollar: Kapalı
+411	Standart kısayollar: Açık
+412	Basılı tutma
+413	Gösterilen: uygulamanın kısayolları/fare eylemleri
+414	Gösterilen: standart kısayollar/fare eylemleri
+415	Sütun sonları, Başlık ekle, Başlık menüsü (yeni bir sütun başlatmak için basılı tutun)
+416	Genişliği sıfırla, sütun sonunu kaldır (basılı tutma: tüm sütunlar)
+417	Bir sütunun ↩ düğmesini basılı tutun
+418	Tüm sütunlar yeniden sözcük kaydırmayı izler
+419	Kaydırma çubuğu yönü: alt kenar boyunca (Yatay) veya sağ kenar boyunca (Dikey). Uzunluk ve konum her biri için hatırlanır.
+420	Kaydırma çubuğu uzunluğu
+421	Kaydırma çubuğunun uzunluğu. %100 = tam uzunluk. %67'nin altında kaydırma çubuğu konumu kaydırıcısı görünür.
+422	Kaydırma çubuğu konumu
+423	Kısa kaydırma çubuğunun kenarındaki yeri: %0 = sol (üst), %50 = orta, %100 = sağ (alt).
+424	Yatay
+425	Dikey
+426	Sol
+427	Orta
+428	Sağ
+429	Üst
+430	Orta
+431	Alt

@@ -352,3 +352,58 @@
 374	Obre amb
 375	Capítol {n}
 376	Part {n}
+377	Controls estàndard
+378	Fitxers i pestanyes
+379	Tanca la pestanya
+380	Pestanya anterior / següent
+381	Edició (mentre edites una columna)
+382	Inici / final de tot el fitxer
+383	Duplica la línia
+384	Mou la línia amunt / avall
+385	Suprimeix la línia
+386	Selecciona la línia (torna a prémer per afegir la següent)
+387	Insereix l'hora i la data
+388	Lectura
+389	Restableix la mida de la lletra
+390	Desplaça una pantalla a l'esquerra / dreta
+391	Desplaça a l'inici / final
+392	Roda del ratolí, Maj + roda
+393	Desplaçar-se de costat per les columnes
+394	Ctrl + roda, pessic al ratolí tàctil
+395	Roda sobre les pestanyes
+396	Canviar de pestanya
+397	Clic central en una pestanya
+398	Arrossegar una pestanya
+399	Reordenar les pestanyes
+400	Arrossegar fitxers a la finestra
+401	Els obre en pestanyes noves
+402	Clic al text
+403	Editar aquella columna
+404	Mantenir premut el botó ↩ d'una línia de columna
+405	Totes les columnes tornen a seguir l'ajust de línies de la barra
+406	Mantenir premut Restableix l'amplada de la columna (menú de la línia de columna)
+407	Restablir l'amplada automàtica a totes les columnes
+408	Mantenir premut Elimina el salt de columna (menú de la línia de columna)
+409	Mantenir premut Afegeix un encapçalament (menú del text)
+410	Dreceres estàndard: No
+411	Dreceres estàndard: Sí
+412	Mantenir premut
+413	Mostrant: dreceres/accions del ratolí de l'app
+414	Mostrant: dreceres/accions del ratolí estàndard
+415	Salts de columna, Afegeix un encapçalament, Menú d'encapçalaments (mantén premut per començar una columna nova)
+416	Restableix l'amplada, elimina un salt (mantenir premut: totes les columnes)
+417	Mantenir premut el botó ↩ d'una columna
+418	Totes les columnes tornen a seguir l'ajust de línia
+419	Orientació de la barra de desplaçament: a baix (Horitzontal) o a la vora dreta (Vertical). La longitud i la posició es guarden per a cadascuna.
+420	Longitud de la barra de desplaçament
+421	Longitud de la barra de desplaçament. 100% = longitud completa. Per sota del 67% apareix un control de posició de la barra.
+422	Posició de la barra de desplaçament
+423	On se situa la barra curta a la seva vora: 0% = esquerra (dalt), 50% = centre, 100% = dreta (baix).
+424	Horitzontal
+425	Vertical
+426	Esquerra
+427	Centre
+428	Dreta
+429	Dalt
+430	Mig
+431	Baix

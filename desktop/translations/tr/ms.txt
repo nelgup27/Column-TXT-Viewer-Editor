@@ -352,3 +352,58 @@
 374	Buka dengan
 375	Bab {n}
 376	Bahagian {n}
+377	Kawalan standard
+378	Fail dan tab
+379	Tutup tab
+380	Tab sebelumnya / seterusnya
+381	Mengedit (semasa mengedit lajur)
+382	Permulaan / penghujung seluruh fail
+383	Gandakan baris
+384	Alihkan baris ke atas / bawah
+385	Padam baris
+386	Pilih baris (tekan lagi untuk menambah baris seterusnya)
+387	Sisipkan masa dan tarikh
+388	Membaca
+389	Tetapkan semula saiz fon
+390	Tatal satu skrin ke kiri / kanan
+391	Tatal ke permulaan / penghujung
+392	Roda tetikus, Shift + roda
+393	Tatal ke sisi melalui lajur
+394	Ctrl + roda, cubit pad sentuh
+395	Roda di atas tab
+396	Tukar tab
+397	Klik tengah pada tab
+398	Seret tab
+399	Susun semula tab
+400	Seret fail ke dalam tetingkap
+401	Membukanya dalam tab baharu
+402	Klik dalam teks
+403	Edit lajur itu
+404	Tahan butang ↩ pada garis lajur
+405	Semua lajur kembali mengikut tetapan balut perkataan bar alat
+406	Tahan Set semula lebar lajur (menu garis lajur)
+407	Tetapkan semula semua lajur kepada lebar automatik
+408	Tahan Buang pemisah lajur (menu garis lajur)
+409	Tahan Tambah tajuk (menu teks)
+410	Pintasan standard: Mati
+411	Pintasan standard: Hidup
+412	Tahan
+413	Dipaparkan: kekunci pintas/tindakan tetikus apl
+414	Dipaparkan: kekunci pintas/tindakan tetikus standard
+415	Pemisah lajur, Tambah tajuk, Menu tajuk (tahan untuk memulakan lajur baharu)
+416	Set semula lebar, buang pemisah (tahan: semua lajur)
+417	Tahan butang ↩ sesuatu lajur
+418	Semua lajur kembali mengikut balut perkataan
+419	Arah bar skrol: di sepanjang bawah (Mendatar) atau di tepi kanan (Menegak). Panjang dan kedudukan diingat bagi setiap satu.
+420	Panjang bar skrol
+421	Berapa panjang bar skrol. 100% = panjang penuh. Di bawah 67%, peluncur kedudukan bar skrol muncul.
+422	Kedudukan bar skrol
+423	Tempat bar skrol pendek di tepinya: 0% = kiri (atas), 50% = tengah, 100% = kanan (bawah).
+424	Mendatar
+425	Menegak
+426	Kiri
+427	Tengah
+428	Kanan
+429	Atas
+430	Tengah
+431	Bawah

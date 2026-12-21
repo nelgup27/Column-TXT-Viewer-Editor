@@ -352,3 +352,58 @@
 374	Megnyitás ezzel
 375	{n}. fejezet
 376	{n}. rész
+377	Szokásos vezérlők
+378	Fájlok és lapok
+379	Lap bezárása
+380	Előző / következő lap
+381	Szerkesztés (oszlop szerkesztése közben)
+382	A teljes fájl eleje / vége
+383	Sor megkettőzése
+384	Sor mozgatása fel / le
+385	Sor törlése
+386	Sor kijelölése (újabb lenyomás a következőt is hozzáadja)
+387	Idő és dátum beszúrása
+388	Olvasás
+389	Betűméret visszaállítása
+390	Görgetés egy képernyőnyit balra / jobbra
+391	Görgetés az elejére / végére
+392	Egérgörgő, Shift + görgő
+393	Oldalirányú görgetés az oszlopokon
+394	Ctrl + görgő, csippentés az érintőpadon
+395	Görgő a lapok felett
+396	Lapváltás
+397	Középső kattintás egy lapon
+398	Lap húzása
+399	Lapok átrendezése
+400	Fájlok behúzása az ablakba
+401	Megnyitja őket új lapokon
+402	Kattintás a szövegbe
+403	Az oszlop szerkesztése
+404	Az oszlopvonal ↩ gombjának nyomva tartása
+405	Minden oszlop újra az eszköztár sortörés-beállítását követi
+406	Oszlopszélesség visszaállítása nyomva tartása (oszlopvonal menüje)
+407	Minden oszlop automatikus szélességre állítása
+408	Oszloptörés eltávolítása nyomva tartása (oszlopvonal menüje)
+409	Címsor hozzáadása nyomva tartása (szöveg menüje)
+410	Szokásos billentyűparancsok: Ki
+411	Szokásos billentyűparancsok: Be
+412	Nyomva tartás
+413	Látható: az app gyorsbillentyűi/egérműveletei
+414	Látható: szokásos gyorsbillentyűk/egérműveletek
+415	Oszloptörések, Címsor hozzáadása, Címsor menü (nyomva tartva új oszlopot kezd)
+416	Szélesség visszaállítása, törés eltávolítása (nyomva tartás: minden oszlop)
+417	Egy oszlop ↩ gombjának nyomva tartása
+418	Minden oszlop ismét a sortörést követi
+419	A görgetősáv iránya: alul (Vízszintes) vagy a jobb szélen (Függőleges). A hossz és a hely mindkettőnél megmarad.
+420	Görgetősáv hossza
+421	Milyen hosszú a görgetősáv. 100% = teljes hossz. 67% alatt megjelenik a görgetősáv helyének csúszkája.
+422	Görgetősáv helye
+423	Hol áll a rövid görgetősáv a szélén: 0% = bal (fent), 50% = közép, 100% = jobb (lent).
+424	Vízszintes
+425	Függőleges
+426	Bal
+427	Közép
+428	Jobb
+429	Fent
+430	Középen
+431	Lent

@@ -352,3 +352,58 @@
 374	Otvori pomoću
 375	Poglavlje {n}
 376	Dio {n}
+377	Standardne kontrole
+378	Datoteke i kartice
+379	Zatvori karticu
+380	Prethodna / sljedeća kartica
+381	Uređivanje (dok uređujete stupac)
+382	Početak / kraj cijele datoteke
+383	Dupliciraj redak
+384	Pomakni redak gore / dolje
+385	Izbriši redak
+386	Odaberi redak (pritisnite ponovno za dodavanje sljedećeg)
+387	Umetni vrijeme i datum
+388	Čitanje
+389	Vrati veličinu fonta
+390	Pomakni za jedan zaslon lijevo / desno
+391	Pomakni na početak / kraj
+392	Kotačić miša, Shift + kotačić
+393	Bočno pomicanje kroz stupce
+394	Ctrl + kotačić, štipanje na dodirnoj podlozi
+395	Kotačić iznad kartica
+396	Promjena kartice
+397	Srednji klik na karticu
+398	Povlačenje kartice
+399	Promjena redoslijeda kartica
+400	Povlačenje datoteka u prozor
+401	Otvara ih u novim karticama
+402	Klik u tekst
+403	Uređivanje tog stupca
+404	Zadrži gumb ↩ na crti stupca
+405	Svi stupci ponovno slijede postavku prijeloma redaka na alatnoj traci
+406	Zadrži Vrati širinu stupca (izbornik crte stupca)
+407	Vrati sve stupce na automatsku širinu
+408	Zadrži Ukloni prijelom stupca (izbornik crte stupca)
+409	Zadrži Dodaj naslov (izbornik teksta)
+410	Standardni prečaci: Isklj.
+411	Standardni prečaci: Uklj.
+412	Zadržavanje
+413	Prikazano: prečaci/radnje mišem aplikacije
+414	Prikazano: standardni prečaci/radnje mišem
+415	Prijelomi stupaca, Dodaj naslov, Izbornik naslova (zadržite za početak novog stupca)
+416	Vrati širinu, ukloni prijelom (zadržavanje: svi stupci)
+417	Zadržite gumb ↩ stupca
+418	Svi stupci ponovno slijede prelamanje
+419	Smjer trake za pomicanje: uz donji rub (Vodoravno) ili uz desni rub (Okomito). Duljina i položaj pamte se za svaki.
+420	Duljina trake za pomicanje
+421	Koliko je duga traka za pomicanje. 100 % = puna duljina. Ispod 67 % pojavljuje se klizač položaja trake.
+422	Položaj trake za pomicanje
+423	Gdje kratka traka stoji uz svoj rub: 0 % = lijevo (gore), 50 % = sredina, 100 % = desno (dolje).
+424	Vodoravno
+425	Okomito
+426	Lijevo
+427	Sredina
+428	Desno
+429	Gore
+430	Sredina
+431	Dolje

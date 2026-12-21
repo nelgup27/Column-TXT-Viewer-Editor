@@ -352,3 +352,58 @@
 374	Åbn med
 375	Kapitel {n}
 376	Del {n}
+377	Standardbetjening
+378	Filer og faner
+379	Luk fane
+380	Forrige / næste fane
+381	Redigering (mens du redigerer en kolonne)
+382	Start / slut på hele filen
+383	Dupliker linjen
+384	Flyt linjen op / ned
+385	Slet linjen
+386	Markér linjen (tryk igen for at tilføje den næste)
+387	Indsæt klokkeslæt og dato
+388	Læsning
+389	Nulstil skriftstørrelse
+390	Rul én skærm til venstre / højre
+391	Rul til start / slut
+392	Musehjul, Shift + hjul
+393	Rul sidelæns gennem kolonnerne
+394	Ctrl + hjul, knib på touchpad
+395	Hjul over fanerne
+396	Skift fane
+397	Midterklik på en fane
+398	Træk en fane
+399	Omarranger faner
+400	Træk filer ind i vinduet
+401	Åbn dem i nye faner
+402	Klik i teksten
+403	Redigér den kolonne
+404	Hold ↩-knappen på en kolonnelinje nede
+405	Alle kolonner følger igen værktøjslinjens tekstombrydning
+406	Hold Nulstil kolonnebredde nede (kolonnelinjens menu)
+407	Nulstil alle kolonner til automatisk bredde
+408	Hold Fjern kolonneskift nede (kolonnelinjens menu)
+409	Hold Tilføj overskrift nede (tekstmenuen)
+410	Standardgenveje: Fra
+411	Standardgenveje: Til
+412	Hold nede
+413	Vist: appens genveje/musehandlinger
+414	Vist: standardgenveje/musehandlinger
+415	Kolonneskift, Tilføj overskrift, Overskriftsmenu (hold nede for at starte en ny kolonne)
+416	Nulstil bredde, fjern et skift (hold nede: alle kolonner)
+417	Hold en kolonnes ↩-knap nede
+418	Alle kolonner følger igen tekstombrydning
+419	Rullepanelets retning: langs bunden (Vandret) eller langs højre kant (Lodret). Længde og placering huskes for hver.
+420	Rullepanelets længde
+421	Hvor langt rullepanelet er. 100 % = fuld længde. Under 67 % vises en skyder til rullepanelets placering.
+422	Rullepanelets placering
+423	Hvor det korte rullepanel sidder langs kanten: 0 % = venstre (top), 50 % = midten, 100 % = højre (bund).
+424	Vandret
+425	Lodret
+426	Venstre
+427	Midten
+428	Højre
+429	Top
+430	Midten
+431	Bund

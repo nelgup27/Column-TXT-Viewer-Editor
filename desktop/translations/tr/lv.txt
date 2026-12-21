@@ -352,3 +352,58 @@
 374	Atvērt ar
 375	{n}. nodaļa
 376	{n}. daļa
+377	Standarta vadīklas
+378	Faili un cilnes
+379	Aizvērt cilni
+380	Iepriekšējā / nākamā cilne
+381	Rediģēšana (rediģējot kolonnu)
+382	Visa faila sākums / beigas
+383	Dublēt rindu
+384	Pārvietot rindu augšup / lejup
+385	Dzēst rindu
+386	Atlasīt rindu (nospiediet vēlreiz, lai pievienotu nākamo)
+387	Ievietot laiku un datumu
+388	Lasīšana
+389	Atiestatīt fonta lielumu
+390	Ritināt par vienu ekrānu pa kreisi / pa labi
+391	Ritināt uz sākumu / beigām
+392	Peles ritenītis, Shift + ritenītis
+393	Ritināšana sāniski cauri kolonnām
+394	Ctrl + ritenītis, savilkšana uz skārienpaliktņa
+395	Ritenītis virs cilnēm
+396	Cilņu pārslēgšana
+397	Vidējās pogas klikšķis uz cilnes
+398	Cilnes vilkšana
+399	Cilņu secības maiņa
+400	Failu ievilkšana logā
+401	Atver tos jaunās cilnēs
+402	Klikšķis tekstā
+403	Rediģēt šo kolonnu
+404	Turēt nospiestu kolonnas līnijas pogu ↩
+405	Visas kolonnas atkal ievēro rīkjoslas teksta aplaušanas iestatījumu
+406	Turēt nospiestu “Atiestatīt kolonnas platumu” (kolonnas līnijas izvēlne)
+407	Atiestatīt visām kolonnām automātisko platumu
+408	Turēt nospiestu “Noņemt kolonnas pārtraukumu” (kolonnas līnijas izvēlne)
+409	Turēt nospiestu “Pievienot virsrakstu” (teksta izvēlne)
+410	Standarta īsinājumtaustiņi: Izsl.
+411	Standarta īsinājumtaustiņi: Iesl.
+412	Turēšana
+413	Rādīti: lietotnes īsinājumtaustiņi/peles darbības
+414	Rādīti: standarta īsinājumtaustiņi/peles darbības
+415	Kolonnu pārtraukumi, Pievienot virsrakstu, Virsrakstu izvēlne (turiet, lai sāktu jaunu kolonnu)
+416	Atiestatīt platumu, noņemt pārtraukumu (turēšana: visas kolonnas)
+417	Turēt kolonnas pogu ↩
+418	Visas kolonnas atkal ievēro aplaušanu
+419	Ritjoslas virziens: gar apakšu (Horizontāli) vai gar labo malu (Vertikāli). Garums un novietojums tiek atcerēts katram.
+420	Ritjoslas garums
+421	Cik gara ir ritjosla. 100% = pilns garums. Zem 67% parādās ritjoslas novietojuma slīdnis.
+422	Ritjoslas novietojums
+423	Kur īsā ritjosla atrodas pie savas malas: 0% = pa kreisi (augšā), 50% = centrā, 100% = pa labi (apakšā).
+424	Horizontāli
+425	Vertikāli
+426	Pa kreisi
+427	Centrā
+428	Pa labi
+429	Augšā
+430	Vidū
+431	Apakšā

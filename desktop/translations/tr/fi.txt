@@ -352,3 +352,58 @@
 374	Avaa sovelluksella
 375	Luku {n}
 376	Osa {n}
+377	Vakio-ohjaimet
+378	Tiedostot ja välilehdet
+379	Sulje välilehti
+380	Edellinen / seuraava välilehti
+381	Muokkaus (saraketta muokattaessa)
+382	Koko tiedoston alku / loppu
+383	Monista rivi
+384	Siirrä riviä ylös / alas
+385	Poista rivi
+386	Valitse rivi (paina uudelleen lisätäksesi seuraavan)
+387	Lisää kellonaika ja päivämäärä
+388	Lukeminen
+389	Palauta fonttikoko
+390	Vieritä näytön verran vasemmalle / oikealle
+391	Vieritä alkuun / loppuun
+392	Hiiren rulla, Vaihto + rulla
+393	Vieritä sarakkeita sivuttain
+394	Ctrl + rulla, kosketuslevyn nipistys
+395	Rulla välilehtien päällä
+396	Vaihda välilehteä
+397	Keskipainikkeen napsautus välilehteen
+398	Vedä välilehteä
+399	Järjestä välilehdet uudelleen
+400	Vedä tiedostoja ikkunaan
+401	Avaa ne uusiin välilehtiin
+402	Napsauta tekstiä
+403	Muokkaa saraketta
+404	Pidä sarakeviivan ↩-painiketta painettuna
+405	Kaikki sarakkeet noudattavat taas työkalurivin rivitysasetusta
+406	Pidä Palauta sarakkeen leveys painettuna (sarakeviivan valikko)
+407	Palauta kaikki sarakkeet automaattiseen leveyteen
+408	Pidä Poista sarakkeenvaihto painettuna (sarakeviivan valikko)
+409	Pidä Lisää otsikko painettuna (tekstivalikko)
+410	Vakiopikanäppäimet: Pois
+411	Vakiopikanäppäimet: Käytössä
+412	Pidä painettuna
+413	Näytetään: sovelluksen pikanäppäimet/hiiritoiminnot
+414	Näytetään: tavalliset pikanäppäimet/hiiritoiminnot
+415	Sarakevaihdot, Lisää otsikko, Otsikkovalikko (aloita uusi sarake pitämällä painettuna)
+416	Palauta leveys, poista vaihto (pidä painettuna: kaikki sarakkeet)
+417	Pidä sarakkeen ↩-painiketta painettuna
+418	Kaikki sarakkeet noudattavat taas rivitystä
+419	Vierityspalkin suunta: alareunaa pitkin (Vaaka) tai oikeaa reunaa pitkin (Pysty). Pituus ja sijainti muistetaan kummallekin.
+420	Vierityspalkin pituus
+421	Kuinka pitkä vierityspalkki on. 100 % = täysi pituus. Alle 67 %:ssa näkyy vierityspalkin sijainnin liukusäädin.
+422	Vierityspalkin sijainti
+423	Missä lyhyt vierityspalkki on reunallaan: 0 % = vasen (ylä), 50 % = keski, 100 % = oikea (ala).
+424	Vaaka
+425	Pysty
+426	Vasen
+427	Keski
+428	Oikea
+429	Ylä
+430	Keski
+431	Ala

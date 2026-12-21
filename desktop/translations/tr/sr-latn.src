@@ -352,3 +352,58 @@
 374	Otvori pomoću
 375	Poglavlje {n}
 376	Deo {n}
+377	Standardne kontrole
+378	Datoteke i kartice
+379	Zatvori karticu
+380	Prethodna / sledeća kartica
+381	Uređivanje (dok uređujete kolonu)
+382	Početak / kraj cele datoteke
+383	Dupliraj red
+384	Pomeri red gore / dole
+385	Obriši red
+386	Izaberi red (pritisnite ponovo da dodate sledeći)
+387	Umetni vreme i datum
+388	Čitanje
+389	Vrati veličinu fonta
+390	Pomeri za jedan ekran levo / desno
+391	Pomeri na početak / kraj
+392	Točkić miša, Shift + točkić
+393	Bočno pomeranje kroz kolone
+394	Ctrl + točkić, štipanje na tačpedu
+395	Točkić iznad kartica
+396	Promena kartice
+397	Srednji klik na karticu
+398	Prevlačenje kartice
+399	Promena redosleda kartica
+400	Prevlačenje datoteka u prozor
+401	Otvara ih u novim karticama
+402	Klik u tekst
+403	Uređivanje te kolone
+404	Zadrži dugme ↩ na liniji kolone
+405	Sve kolone ponovo prate podešavanje prelamanja na traci
+406	Zadrži Vrati širinu kolone (meni linije kolone)
+407	Vrati sve kolone na automatsku širinu
+408	Zadrži Ukloni prelom kolone (meni linije kolone)
+409	Zadrži Dodaj naslov (meni teksta)
+410	Standardne prečice: Isklj.
+411	Standardne prečice: Uklj.
+412	Zadržavanje
+413	Prikazano: prečice/radnje mišem aplikacije
+414	Prikazano: standardne prečice/radnje mišem
+415	Prelomi kolona, Dodaj naslov, Meni naslova (zadržite da započnete novu kolonu)
+416	Vrati širinu, ukloni prelom (zadržavanje: sve kolone)
+417	Zadržite dugme ↩ kolone
+418	Sve kolone ponovo prate prelamanje
+419	Smer trake za pomeranje: duž donje ivice (Horizontalno) ili duž desne ivice (Vertikalno). Dužina i položaj se pamte za svaku.
+420	Dužina trake za pomeranje
+421	Koliko je duga traka za pomeranje. 100% = puna dužina. Ispod 67% pojavljuje se klizač položaja trake.
+422	Položaj trake za pomeranje
+423	Gde kratka traka stoji uz svoju ivicu: 0% = levo (gore), 50% = sredina, 100% = desno (dole).
+424	Horizontalno
+425	Vertikalno
+426	Levo
+427	Sredina
+428	Desno
+429	Gore
+430	Sredina
+431	Dole
