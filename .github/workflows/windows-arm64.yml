@@ -1,0 +1,116 @@
+# Builds the native Windows ARM64 version of the desktop app on GitHub's Windows 11 ARM machine,
+# then starts it once (smoke test) and saves a screenshot of the window.
+# - On a pull request or "Run workflow": the zip and screenshot are downloadable artifacts on the run's page.
+# - When a Release is published: the zip is also attached to that Release.
+name: Windows ARM64 build
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+  pull_request:
+    paths:
+      - "web/index.html"
+      - "desktop/**"
+      - ".github/workflows/windows-arm64.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Windows (ARM64)
+    runs-on: windows-11-arm
+    permissions:
+      contents: write # only used to attach files to a published Release
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop/src-tauri
+
+      - name: Make the desktop page from web/
+        run: python desktop/tools/make_desktop_page.py web desktop/dist
+
+      - name: Build
+        working-directory: desktop/src-tauri
+        run: cargo build --release
+
+      - name: Check it is a native ARM64 program
+        shell: pwsh
+        run: |
+          $exe = "desktop/src-tauri/target/release/column-txt-viewer.exe"
+          $b = [IO.File]::ReadAllBytes($exe)
+          $pe = [BitConverter]::ToInt32($b, 0x3C)
+          $machine = [BitConverter]::ToUInt16($b, $pe + 4)
+          "PE machine: 0x{0:X4}" -f $machine
+          if ($machine -ne 0xAA64) { throw "Not an ARM64 program" }
+          "Host: $env:PROCESSOR_ARCHITECTURE"
+          Get-ChildItem desktop/src-tauri/target/release -File | Select-Object Name, Length | Format-Table
+
+      - name: Smoke test (start the app with a text file and take a screenshot)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $exe = (Resolve-Path "desktop/src-tauri/target/release/column-txt-viewer.exe").Path
+          New-Item -ItemType Directory -Force out | Out-Null
+          $txt = Join-Path $PWD "out/smoke.txt"
+          $lines = 1..400 | ForEach-Object { "Line $_ of the smoke test file, running natively on Windows ARM64." }
+          Set-Content -Path $txt -Value $lines -Encoding UTF8
+          $p = Start-Process -FilePath $exe -ArgumentList "`"$txt`"" -PassThru
+          Start-Sleep -Seconds 20
+          $p.Refresh()
+          if ($p.HasExited) { throw "The app exited early with code $($p.ExitCode)" }
+          "Running: pid $($p.Id), responding: $($p.Responding), window: '$($p.MainWindowTitle)'"
+          $wv = Get-Process msedgewebview2 -ErrorAction SilentlyContinue
+          "WebView2 processes: $(@($wv).Count)"
+          if (@($wv).Count -eq 0) { throw "WebView2 did not start, so the page was not shown" }
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $bounds = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          $bmp = New-Object System.Drawing.Bitmap $bounds.Width, $bounds.Height
+          $g = [System.Drawing.Graphics]::FromImage($bmp)
+          $g.CopyFromScreen($bounds.Location, [System.Drawing.Point]::Empty, $bounds.Size)
+          $bmp.Save((Join-Path $PWD "out/arm64-smoke-test.png"), [System.Drawing.Imaging.ImageFormat]::Png)
+          Stop-Process -Id $p.Id -Force
+          "Smoke test passed"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arm64-smoke-test-screenshot
+          path: out/arm64-smoke-test.png
+          if-no-files-found: ignore
+
+      - name: Make the zip
+        shell: pwsh
+        run: |
+          $ver = (Select-String -Path web/index.html -Pattern "const APP_VERSION = '([^']*)'").Matches[0].Groups[1].Value
+          $name = "ColumnTxtViewer-v$ver-windows-arm64"
+          New-Item -ItemType Directory -Force "pkg/$name" | Out-Null
+          Copy-Item desktop/src-tauri/target/release/column-txt-viewer.exe "pkg/$name/ColumnTxtViewer.exe"
+          Get-ChildItem desktop/src-tauri/target/release/WebView2Loader.dll -ErrorAction SilentlyContinue | Copy-Item -Destination "pkg/$name/"
+          @"
+          Column TXT Viewer & Editor v$ver (Windows on ARM, ARM64, portable)
+
+          Double-click ColumnTxtViewer.exe. Keep any other files in this folder next to it.
+          Windows may say "Windows protected your PC" because this build isn't signed:
+          click More info -> Run anyway.
+          "@ -replace '(?m)^\s+', '' | Set-Content "pkg/$name/README.txt" -Encoding UTF8
+          Compress-Archive -Path "pkg/$name" -DestinationPath "out/$name.zip" -Force
+          Get-ChildItem out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-arm64
+          path: out/*.zip
+          if-no-files-found: error
+
+      - name: Attach to the Release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: gh release upload "${{ github.event.release.tag_name }}" (Get-ChildItem out/*.zip).FullName --clobber --repo "${{ github.repository }}"
