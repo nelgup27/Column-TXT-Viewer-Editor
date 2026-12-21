@@ -62,6 +62,13 @@ Or get the Windows app from the [Releases](../../releases) page:
   natively there. The installer is x64 only; on an ARM PC it still works through
   Windows' built-in emulation, but the ARM64 zip runs faster.
 
+- **MSIX package:** `ColumnTxtViewer-v<version>-msix-sideload.zip` holds one bundle with
+  both the x64 and ARM64 versions, so Windows installs the one that fits your PC. Extract
+  it and double-click `Install.bat`. Windows asks once for admin permission to trust the
+  app's certificate, then installs the app the modern Windows way (clean install and
+  uninstall, from **Settings → Apps**). The certificate is self-signed rather than bought,
+  which is why it has to be trusted first, and each release has its own.
+
 Windows may show "Windows protected your PC" because the builds are not signed: click
 **More info → Run anyway**.
 
@@ -107,6 +114,13 @@ cargo build --release
 The exe is written to `desktop/src-tauri/target/release/ColumnTxtViewer.exe`.
 Release builds are cross-compiled from Linux with the `x86_64-pc-windows-gnu` target
 and `mingw-w64`.
+
+The sideload MSIX is made by the
+[Sideload MSIX installer](.github/workflows/sideload-msix.yml) workflow. It builds the
+app natively for x64 and ARM64, packs a `.msix` for each into one `.msixbundle`, signs it
+with a self-signed certificate made for that run, and adds `Install.bat`. Then it test
+installs the bundle on a Windows runner, starts the app, and uninstalls it. When a Release
+is published, it attaches `ColumnTxtViewer-v<version>-msix-sideload.zip`.
 
 The Windows ARM64 version is built natively on GitHub's Windows 11 ARM machine by the
 [Windows ARM64 build](.github/workflows/windows-arm64.yml) workflow. It checks that the
