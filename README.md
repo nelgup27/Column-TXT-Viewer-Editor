@@ -1,5 +1,7 @@
 # Column TXT Viewer & Editor
 
+<a href="https://apps.microsoft.com/detail/9p2rzqwcb2cq"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
+
 Column TXT Viewer & Editor is an offline Windows app for *reading* plain-text files
 comfortably. It lays a `.txt`, `.md`, `.log` or any other text file out in
 newspaper-style columns, like the pages of a book, and you scroll sideways through
@@ -45,7 +47,10 @@ Nothing is uploaded: files are read and written on your own computer.
 
 ## Download
 
-Get the Windows app from the [Releases](../../releases) page:
+The easiest way on Windows is the **[Microsoft Store](https://apps.microsoft.com/detail/9p2rzqwcb2cq)**: it installs and updates
+the app for you, and picks the x64 or ARM64 version that fits your PC.
+
+Or get the Windows app from the [Releases](../../releases) page:
 
 - **Installer:** run `ColumnTxtViewer-<version>-setup.exe`. It installs for your user
   only (no admin needed), adds a Start menu shortcut (and a desktop one if you tick it),
