@@ -352,3 +352,58 @@
 374	Openen met
 375	Hoofdstuk {n}
 376	Deel {n}
+377	Standaardbediening
+378	Bestanden en tabbladen
+379	Tabblad sluiten
+380	Vorig / volgend tabblad
+381	Bewerken (tijdens het bewerken van een kolom)
+382	Begin / einde van het hele bestand
+383	Regel dupliceren
+384	Regel omhoog / omlaag verplaatsen
+385	Regel verwijderen
+386	Regel selecteren (nogmaals drukken voegt de volgende toe)
+387	Tijd en datum invoegen
+388	Lezen
+389	Lettergrootte herstellen
+390	Eén scherm naar links / rechts scrollen
+391	Naar begin / einde scrollen
+392	Muiswiel, Shift + wiel
+393	Zijwaarts door de kolommen scrollen
+394	Ctrl + wiel, knijpen op touchpad
+395	Wiel boven de tabbladen
+396	Van tabblad wisselen
+397	Middelklik op een tabblad
+398	Een tabblad slepen
+399	Tabbladen herschikken
+400	Bestanden naar het venster slepen
+401	Ze openen in nieuwe tabbladen
+402	In de tekst klikken
+403	Die kolom bewerken
+404	De ↩-knop op een kolomlijn ingedrukt houden
+405	Alle kolommen volgen weer de terugloopinstelling van de werkbalk
+406	Kolombreedte terugzetten ingedrukt houden (menu van de kolomlijn)
+407	Alle kolommen terugzetten naar automatische breedte
+408	Kolomeinde verwijderen ingedrukt houden (menu van de kolomlijn)
+409	Koptekst toevoegen ingedrukt houden (tekstmenu)
+410	Standaardsneltoetsen: Uit
+411	Standaardsneltoetsen: Aan
+412	Ingedrukt houden
+413	Getoond: sneltoetsen/muisacties van de app
+414	Getoond: standaard sneltoetsen/muisacties
+415	Kolomeinden, Koptekst toevoegen, Koptekstmenu (ingedrukt houden om een nieuwe kolom te beginnen)
+416	Breedte terugzetten, een einde verwijderen (ingedrukt houden: alle kolommen)
+417	De ↩-knop van een kolom ingedrukt houden
+418	Alle kolommen volgen weer de tekstterugloop
+419	Richting van de schuifbalk: langs de onderkant (Horizontaal) of langs de rechterrand (Verticaal). Lengte en positie worden voor elk onthouden.
+420	Lengte van de schuifbalk
+421	Hoe lang de schuifbalk is. 100% = volledige lengte. Onder 67% verschijnt een schuifregelaar voor de positie.
+422	Positie van de schuifbalk
+423	Waar de korte schuifbalk langs zijn rand staat: 0% = links (boven), 50% = midden, 100% = rechts (onder).
+424	Horizontaal
+425	Verticaal
+426	Links
+427	Midden
+428	Rechts
+429	Boven
+430	Midden
+431	Onder

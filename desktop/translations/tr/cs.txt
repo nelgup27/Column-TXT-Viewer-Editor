@@ -352,3 +352,58 @@
 374	Otevřít v
 375	Kapitola {n}
 376	Část {n}
+377	Standardní ovládání
+378	Soubory a karty
+379	Zavřít kartu
+380	Předchozí / další karta
+381	Úpravy (při úpravě sloupce)
+382	Začátek / konec celého souboru
+383	Duplikovat řádek
+384	Přesunout řádek nahoru / dolů
+385	Smazat řádek
+386	Vybrat řádek (dalším stisknutím přidáte další)
+387	Vložit čas a datum
+388	Čtení
+389	Obnovit velikost písma
+390	Posunout o obrazovku doleva / doprava
+391	Posunout na začátek / konec
+392	Kolečko myši, Shift + kolečko
+393	Posouvání sloupců do strany
+394	Ctrl + kolečko, sevření na touchpadu
+395	Kolečko nad kartami
+396	Přepínání karet
+397	Kliknutí prostředním tlačítkem na kartu
+398	Přetažení karty
+399	Změna pořadí karet
+400	Přetažení souborů do okna
+401	Otevře je v nových kartách
+402	Kliknutí do textu
+403	Úprava tohoto sloupce
+404	Podržet tlačítko ↩ na čáře sloupce
+405	Všechny sloupce se znovu řídí nastavením zalamování na panelu
+406	Podržet Obnovit šířku sloupce (nabídka čáry sloupce)
+407	Obnovit automatickou šířku všech sloupců
+408	Podržet Odstranit zalomení sloupce (nabídka čáry sloupce)
+409	Podržet Přidat nadpis (nabídka textu)
+410	Standardní klávesové zkratky: Vyp.
+411	Standardní klávesové zkratky: Zap.
+412	Podržení
+413	Zobrazeno: klávesové zkratky/akce myši aplikace
+414	Zobrazeno: standardní klávesové zkratky/akce myši
+415	Zalomení sloupců, Přidat nadpis, Nabídka nadpisů (podržením začnete nový sloupec)
+416	Obnovit šířku, odstranit zalomení (podržení: všechny sloupce)
+417	Podržet tlačítko ↩ sloupce
+418	Všechny sloupce opět řídí zalamování
+419	Orientace posuvníku: podél dolního okraje (Vodorovně) nebo podél pravého okraje (Svisle). Délka a poloha se pamatují pro každou.
+420	Délka posuvníku
+421	Jak dlouhý je posuvník. 100 % = plná délka. Pod 67 % se objeví jezdec polohy posuvníku.
+422	Poloha posuvníku
+423	Kde krátký posuvník leží na svém okraji: 0 % = vlevo (nahoře), 50 % = uprostřed, 100 % = vpravo (dole).
+424	Vodorovně
+425	Svisle
+426	Vlevo
+427	Uprostřed
+428	Vpravo
+429	Nahoře
+430	Uprostřed
+431	Dole

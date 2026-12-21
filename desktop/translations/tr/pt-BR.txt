@@ -350,3 +350,58 @@
 372	Ocultar substituir
 373	Abra um arquivo primeiro.
 374	Abrir com
+377	Controles padrão
+378	Arquivos e abas
+379	Fechar aba
+380	Aba anterior / próxima
+381	Edição (ao editar uma coluna)
+382	Início / fim do arquivo inteiro
+383	Duplicar a linha
+384	Mover a linha para cima / baixo
+385	Excluir a linha
+386	Selecionar a linha (pressione de novo para adicionar a próxima)
+387	Inserir hora e data
+388	Leitura
+389	Redefinir o tamanho da fonte
+390	Rolar uma tela para a esquerda / direita
+391	Rolar até o início / fim
+392	Roda do mouse, Shift + roda
+393	Rolar pelas colunas na horizontal
+394	Ctrl + roda, pinça no touchpad
+395	Roda sobre as abas
+396	Trocar de aba
+397	Clique do meio em uma aba
+398	Arrastar uma aba
+399	Reordenar abas
+400	Arrastar arquivos para a janela
+401	Abri-los em novas abas
+402	Clicar no texto
+403	Editar essa coluna
+404	Segurar o botão ↩ em uma linha de coluna
+405	Todas as colunas voltam a seguir a configuração de quebra de linha da barra
+406	Segurar Redefinir largura da coluna (menu da linha de coluna)
+407	Redefinir todas as colunas para a largura automática
+408	Segurar Remover quebra de coluna (menu da linha de coluna)
+409	Segurar Adicionar título (menu do texto)
+410	Atalhos padrão: Não
+411	Atalhos padrão: Sim
+412	Segurar
+413	Mostrando: atalhos/ações do mouse do app
+414	Mostrando: atalhos/ações do mouse padrão
+415	Quebras de coluna, Adicionar título, Menu de títulos (segure para começar uma nova coluna)
+416	Redefinir largura, remover uma quebra (segurar: todas as colunas)
+417	Segurar o botão ↩ de uma coluna
+418	Todas as colunas voltam a seguir a quebra de linha
+419	Orientação da barra de rolagem: embaixo (Horizontal) ou na borda direita (Vertical). Comprimento e posição são guardados para cada uma.
+420	Comprimento da barra de rolagem
+421	Comprimento da barra de rolagem. 100% = comprimento total. Abaixo de 67%, aparece um controle de posição da barra.
+422	Posição da barra de rolagem
+423	Onde a barra curta fica na sua borda: 0% = esquerda (topo), 50% = centro, 100% = direita (base).
+424	Horizontal
+425	Vertical
+426	Esquerda
+427	Centro
+428	Direita
+429	Topo
+430	Meio
+431	Base

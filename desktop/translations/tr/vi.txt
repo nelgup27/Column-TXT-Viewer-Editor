@@ -352,3 +352,58 @@
 374	Mở bằng
 375	Chương {n}
 376	Phần {n}
+377	Điều khiển tiêu chuẩn
+378	Tệp và thẻ
+379	Đóng thẻ
+380	Thẻ trước / sau
+381	Chỉnh sửa (khi đang sửa một cột)
+382	Đầu / cuối toàn bộ tệp
+383	Nhân đôi dòng
+384	Di chuyển dòng lên / xuống
+385	Xóa dòng
+386	Chọn dòng (nhấn lại để thêm dòng tiếp theo)
+387	Chèn giờ và ngày
+388	Đọc
+389	Đặt lại cỡ chữ
+390	Cuộn một màn hình sang trái / phải
+391	Cuộn đến đầu / cuối
+392	Con lăn chuột, Shift + con lăn
+393	Cuộn ngang qua các cột
+394	Ctrl + con lăn, chụm trên bàn di chuột
+395	Con lăn trên các thẻ
+396	Chuyển thẻ
+397	Nhấp chuột giữa vào thẻ
+398	Kéo một thẻ
+399	Sắp xếp lại các thẻ
+400	Kéo tệp vào cửa sổ
+401	Mở chúng trong thẻ mới
+402	Nhấp vào văn bản
+403	Sửa cột đó
+404	Nhấn giữ nút ↩ trên đường cột
+405	Mọi cột lại theo cài đặt ngắt dòng trên thanh công cụ
+406	Nhấn giữ Đặt lại độ rộng cột (menu đường cột)
+407	Đặt lại mọi cột về độ rộng tự động
+408	Nhấn giữ Xóa ngắt cột (menu đường cột)
+409	Nhấn giữ Thêm tiêu đề (menu văn bản)
+410	Phím tắt tiêu chuẩn: Tắt
+411	Phím tắt tiêu chuẩn: Bật
+412	Nhấn giữ
+413	Đang hiện: phím tắt/thao tác chuột của ứng dụng
+414	Đang hiện: phím tắt/thao tác chuột tiêu chuẩn
+415	Ngắt cột, Thêm tiêu đề, Menu tiêu đề (nhấn giữ để bắt đầu cột mới)
+416	Đặt lại độ rộng, xóa ngắt (nhấn giữ: mọi cột)
+417	Nhấn giữ nút ↩ của một cột
+418	Mọi cột lại theo cài đặt ngắt dòng
+419	Hướng thanh cuộn: dọc theo cạnh dưới (Ngang) hoặc cạnh phải (Dọc). Độ dài và vị trí được ghi nhớ riêng cho từng hướng.
+420	Độ dài thanh cuộn
+421	Thanh cuộn dài bao nhiêu. 100% = toàn bộ độ dài. Dưới 67% sẽ có thanh trượt vị trí thanh cuộn.
+422	Vị trí thanh cuộn
+423	Thanh cuộn ngắn nằm ở đâu trên cạnh của nó: 0% = trái (trên), 50% = giữa, 100% = phải (dưới).
+424	Ngang
+425	Dọc
+426	Trái
+427	Giữa
+428	Phải
+429	Trên
+430	Giữa
+431	Dưới

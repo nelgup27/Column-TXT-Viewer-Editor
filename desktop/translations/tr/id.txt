@@ -352,3 +352,58 @@
 374	Buka dengan
 375	Bab {n}
 376	Bagian {n}
+377	Kontrol standar
+378	File dan tab
+379	Tutup tab
+380	Tab sebelumnya / berikutnya
+381	Mengedit (saat mengedit kolom)
+382	Awal / akhir seluruh file
+383	Duplikat baris
+384	Pindahkan baris ke atas / bawah
+385	Hapus baris
+386	Pilih baris (tekan lagi untuk menambah baris berikutnya)
+387	Sisipkan waktu dan tanggal
+388	Membaca
+389	Reset ukuran font
+390	Gulir satu layar ke kiri / kanan
+391	Gulir ke awal / akhir
+392	Roda mouse, Shift + roda
+393	Gulir menyamping melalui kolom
+394	Ctrl + roda, cubit touchpad
+395	Roda di atas tab
+396	Beralih tab
+397	Klik tengah pada tab
+398	Seret tab
+399	Atur ulang urutan tab
+400	Seret file ke jendela
+401	Membukanya di tab baru
+402	Klik di teks
+403	Edit kolom itu
+404	Tahan tombol ↩ pada garis kolom
+405	Semua kolom kembali mengikuti pengaturan bungkus kata di toolbar
+406	Tahan Atur ulang lebar kolom (menu garis kolom)
+407	Reset semua kolom ke lebar otomatis
+408	Tahan Hapus pemisah kolom (menu garis kolom)
+409	Tahan Tambah judul (menu teks)
+410	Pintasan standar: Mati
+411	Pintasan standar: Aktif
+412	Tahan
+413	Ditampilkan: pintasan/aksi mouse aplikasi
+414	Ditampilkan: pintasan/aksi mouse standar
+415	Pemisah kolom, Tambah judul, Menu judul (tahan untuk memulai kolom baru)
+416	Atur ulang lebar, hapus pemisah (tahan: semua kolom)
+417	Tahan tombol ↩ sebuah kolom
+418	Semua kolom kembali mengikuti bungkus kata
+419	Arah bilah gulir: di sepanjang bawah (Horizontal) atau di tepi kanan (Vertikal). Panjang dan posisi diingat untuk masing-masing.
+420	Panjang bilah gulir
+421	Seberapa panjang bilah gulir. 100% = panjang penuh. Di bawah 67%, muncul penggeser posisi bilah gulir.
+422	Posisi bilah gulir
+423	Letak bilah gulir pendek di tepinya: 0% = kiri (atas), 50% = tengah, 100% = kanan (bawah).
+424	Horizontal
+425	Vertikal
+426	Kiri
+427	Tengah
+428	Kanan
+429	Atas
+430	Tengah
+431	Bawah

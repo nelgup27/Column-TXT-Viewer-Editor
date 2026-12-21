@@ -352,3 +352,58 @@
 374	Odpri z
 375	Poglavje {n}
 376	Del {n}
+377	Standardni kontrolniki
+378	Datoteke in zavihki
+379	Zapri zavihek
+380	Prejšnji / naslednji zavihek
+381	Urejanje (med urejanjem stolpca)
+382	Začetek / konec celotne datoteke
+383	Podvoji vrstico
+384	Premakni vrstico gor / dol
+385	Izbriši vrstico
+386	Izberi vrstico (pritisnite znova, da dodate naslednjo)
+387	Vstavi čas in datum
+388	Branje
+389	Ponastavi velikost pisave
+390	Pomakni za en zaslon levo / desno
+391	Pomakni na začetek / konec
+392	Kolesce miške, Shift + kolesce
+393	Bočno pomikanje po stolpcih
+394	Ctrl + kolesce, ščip na sledilni ploščici
+395	Kolesce nad zavihki
+396	Preklop zavihkov
+397	Srednji klik na zavihek
+398	Vlečenje zavihka
+399	Prerazporeditev zavihkov
+400	Vlečenje datotek v okno
+401	Odpre jih v novih zavihkih
+402	Klik v besedilo
+403	Urejanje tega stolpca
+404	Pridrži gumb ↩ na črti stolpca
+405	Vsi stolpci znova sledijo nastavitvi preloma v orodni vrstici
+406	Pridrži Ponastavi širino stolpca (meni črte stolpca)
+407	Ponastavi vse stolpce na samodejno širino
+408	Pridrži Odstrani prelom stolpca (meni črte stolpca)
+409	Pridrži Dodaj naslov (meni besedila)
+410	Standardne bližnjice: Izklop
+411	Standardne bližnjice: Vklop
+412	Pridržanje
+413	Prikazano: bližnjice/dejanja z miško aplikacije
+414	Prikazano: standardne bližnjice/dejanja z miško
+415	Prelomi stolpcev, Dodaj naslov, Meni naslovov (pridržite za začetek novega stolpca)
+416	Ponastavi širino, odstrani prelom (pridržanje: vsi stolpci)
+417	Pridržite gumb ↩ stolpca
+418	Vsi stolpci znova sledijo prelomu
+419	Usmerjenost drsnega traku: vzdolž spodnjega roba (Vodoravno) ali desnega roba (Navpično). Dolžina in položaj se zapomnita za vsako.
+420	Dolžina drsnega traku
+421	Kako dolg je drsni trak. 100 % = polna dolžina. Pod 67 % se pojavi drsnik za položaj drsnega traku.
+422	Položaj drsnega traku
+423	Kje kratki drsni trak stoji ob svojem robu: 0 % = levo (zgoraj), 50 % = sredina, 100 % = desno (spodaj).
+424	Vodoravno
+425	Navpično
+426	Levo
+427	Sredina
+428	Desno
+429	Zgoraj
+430	Sredina
+431	Spodaj

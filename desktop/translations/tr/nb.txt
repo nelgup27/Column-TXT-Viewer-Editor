@@ -352,3 +352,58 @@
 374	Åpne med
 375	Kapittel {n}
 376	Del {n}
+377	Standardkontroller
+378	Filer og faner
+379	Lukk fane
+380	Forrige / neste fane
+381	Redigering (mens du redigerer en kolonne)
+382	Starten / slutten av hele filen
+383	Dupliser linjen
+384	Flytt linjen opp / ned
+385	Slett linjen
+386	Merk linjen (trykk igjen for å legge til den neste)
+387	Sett inn klokkeslett og dato
+388	Lesing
+389	Tilbakestill skriftstørrelse
+390	Rull én skjerm til venstre / høyre
+391	Rull til starten / slutten
+392	Musehjul, Shift + hjul
+393	Rull sidelengs gjennom kolonnene
+394	Ctrl + hjul, knip på styreflaten
+395	Hjul over fanene
+396	Bytt fane
+397	Midtklikk på en fane
+398	Dra en fane
+399	Endre rekkefølgen på faner
+400	Dra filer inn i vinduet
+401	Åpne dem i nye faner
+402	Klikk i teksten
+403	Rediger den kolonnen
+404	Hold inne ↩-knappen på en kolonnelinje
+405	Alle kolonner følger verktøylinjens tekstbryting igjen
+406	Hold inne Tilbakestill kolonnebredde (kolonnelinjens meny)
+407	Tilbakestill alle kolonner til automatisk bredde
+408	Hold inne Fjern kolonneskift (kolonnelinjens meny)
+409	Hold inne Legg til overskrift (tekstmenyen)
+410	Standard hurtigtaster: Av
+411	Standard hurtigtaster: På
+412	Hold inne
+413	Vises: appens hurtigtaster/mushandlinger
+414	Vises: vanlige hurtigtaster/mushandlinger
+415	Kolonneskift, Legg til overskrift, Overskriftsmeny (hold inne for å starte en ny kolonne)
+416	Tilbakestill bredde, fjern et skift (hold inne: alle kolonner)
+417	Hold inne ↩-knappen til en kolonne
+418	Alle kolonner følger tekstbryting igjen
+419	Rullefeltets retning: langs bunnen (Vannrett) eller langs høyre kant (Loddrett). Lengde og plassering huskes for hver.
+420	Rullefeltets lengde
+421	Hvor langt rullefeltet er. 100 % = full lengde. Under 67 % vises en glidebryter for rullefeltets plassering.
+422	Rullefeltets plassering
+423	Hvor det korte rullefeltet står langs kanten: 0 % = venstre (topp), 50 % = midten, 100 % = høyre (bunn).
+424	Vannrett
+425	Loddrett
+426	Venstre
+427	Midten
+428	Høyre
+429	Topp
+430	Midten
+431	Bunn

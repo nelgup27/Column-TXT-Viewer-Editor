@@ -352,3 +352,58 @@
 374	Deschide cu
 375	Capitolul {n}
 376	Partea {n}
+377	Comenzi standard
+378	Fișiere și file
+379	Închide fila
+380	Fila anterioară / următoare
+381	Editare (în timp ce editezi o coloană)
+382	Începutul / sfârșitul întregului fișier
+383	Duplică rândul
+384	Mută rândul în sus / jos
+385	Șterge rândul
+386	Selectează rândul (apasă din nou pentru a-l adăuga pe următorul)
+387	Inserează ora și data
+388	Citire
+389	Resetează dimensiunea fontului
+390	Derulează un ecran la stânga / dreapta
+391	Derulează la început / sfârșit
+392	Rotița mouse-ului, Shift + rotiță
+393	Derulare laterală prin coloane
+394	Ctrl + rotiță, ciupire pe touchpad
+395	Rotița deasupra filelor
+396	Comutare între file
+397	Clic mijloc pe o filă
+398	Tragerea unei file
+399	Reordonarea filelor
+400	Tragerea fișierelor în fereastră
+401	Le deschide în file noi
+402	Clic în text
+403	Editează acea coloană
+404	Ține apăsat butonul ↩ de pe o linie de coloană
+405	Toate coloanele urmează din nou setarea de încadrare a barei
+406	Ține apăsat Resetează lățimea coloanei (meniul liniei de coloană)
+407	Resetează toate coloanele la lățimea automată
+408	Ține apăsat Elimină saltul de coloană (meniul liniei de coloană)
+409	Ține apăsat Adaugă titlu (meniul textului)
+410	Comenzi rapide standard: Dezactivată
+411	Comenzi rapide standard: Activată
+412	Ținere apăsată
+413	Afișate: comenzi rapide/acțiuni mouse ale aplicației
+414	Afișate: comenzi rapide/acțiuni mouse standard
+415	Salturi de coloană, Adaugă titlu, Meniul titluri (ține apăsat pentru a începe o coloană nouă)
+416	Resetează lățimea, elimină un salt (ținere apăsată: toate coloanele)
+417	Ține apăsat butonul ↩ al unei coloane
+418	Toate coloanele urmează din nou încadrarea textului
+419	Orientarea barei de derulare: de-a lungul marginii de jos (Orizontal) sau al marginii din dreapta (Vertical). Lungimea și poziția sunt reținute pentru fiecare.
+420	Lungimea barei de derulare
+421	Cât de lungă este bara de derulare. 100% = lungime completă. Sub 67% apare un glisor pentru poziția barei.
+422	Poziția barei de derulare
+423	Unde stă bara scurtă de-a lungul marginii: 0% = stânga (sus), 50% = centru, 100% = dreapta (jos).
+424	Orizontal
+425	Vertical
+426	Stânga
+427	Centru
+428	Dreapta
+429	Sus
+430	Mijloc
+431	Jos

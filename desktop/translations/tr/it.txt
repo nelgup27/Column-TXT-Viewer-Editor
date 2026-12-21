@@ -350,3 +350,58 @@
 372	Nascondi sostituzione
 373	Apri prima un file.
 374	Apri con
+377	Comandi standard
+378	File e schede
+379	Chiudi scheda
+380	Scheda precedente / successiva
+381	Modifica (durante la modifica di una colonna)
+382	Inizio / fine dell'intero file
+383	Duplica la riga
+384	Sposta la riga su / giù
+385	Elimina la riga
+386	Seleziona la riga (premi di nuovo per aggiungere la successiva)
+387	Inserisci ora e data
+388	Lettura
+389	Ripristina la dimensione del carattere
+390	Scorri di una schermata a sinistra / destra
+391	Scorri all'inizio / alla fine
+392	Rotellina, Maiusc + rotellina
+393	Scorri lateralmente tra le colonne
+394	Ctrl + rotellina, pizzico sul touchpad
+395	Rotellina sulle schede
+396	Cambia scheda
+397	Clic centrale su una scheda
+398	Trascina una scheda
+399	Riordina le schede
+400	Trascina file nella finestra
+401	Aprili in nuove schede
+402	Clic nel testo
+403	Modifica quella colonna
+404	Tieni premuto il pulsante ↩ su una linea di colonna
+405	Tutte le colonne seguono di nuovo l'impostazione a capo della barra
+406	Tieni premuto Ripristina larghezza colonna (menu della linea di colonna)
+407	Riporta tutte le colonne alla larghezza automatica
+408	Tieni premuto Rimuovi interruzione di colonna (menu della linea di colonna)
+409	Tieni premuto Aggiungi titolo (menu del testo)
+410	Scorciatoie standard: No
+411	Scorciatoie standard: Sì
+412	Tieni premuto
+413	Visualizzati: scorciatoie/azioni mouse dell'app
+414	Visualizzati: scorciatoie/azioni mouse standard
+415	Interruzioni di colonna, Aggiungi titolo, Menu titoli (tieni premuto per iniziare una nuova colonna)
+416	Ripristina larghezza, rimuovi un'interruzione (tieni premuto: tutte le colonne)
+417	Tieni premuto il pulsante ↩ di una colonna
+418	Tutte le colonne seguono di nuovo l'a capo
+419	Orientamento della barra di scorrimento: in basso (Orizzontale) o lungo il bordo destro (Verticale). Lunghezza e posizione vengono ricordate per ciascuno.
+420	Lunghezza della barra di scorrimento
+421	Lunghezza della barra di scorrimento. 100% = lunghezza piena. Sotto il 67% compare un cursore per la posizione della barra.
+422	Posizione della barra di scorrimento
+423	Dove si trova la barra corta lungo il suo bordo: 0% = sinistra (alto), 50% = centro, 100% = destra (basso).
+424	Orizzontale
+425	Verticale
+426	Sinistra
+427	Centro
+428	Destra
+429	In alto
+430	Al centro
+431	In basso

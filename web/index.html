@@ -186,9 +186,19 @@
   main { flex: 1 1 auto; height: auto; padding: 28px 0 6px; display: flex; flex-direction: column; min-height: 0; }
   #reader {
     flex: 1; min-height: 0; width: 100%; overflow-x: scroll; overflow-y: hidden; /* scrollbar always shown, so the layout can allow for it */
-    scrollbar-color: color-mix(in srgb, #626975 var(--bar-opacity), transparent) color-mix(in srgb, #24272d var(--bar-opacity), transparent); scrollbar-width: auto;
+    scrollbar-color: color-mix(in srgb, #626975 var(--bar-opacity), transparent) color-mix(in srgb, #3a3f48 var(--bar-opacity), transparent); scrollbar-width: auto;
     padding: 2px 2px 14px; outline: none; /* 22px below the columns holds the column numbers */
   }
+  /* Own scrollbar, used when it is shortened or turned vertical in App-Wide Settings (the browser's can't be). */
+  main { position: relative; }
+  body.own-scroll #reader { scrollbar-width: none; padding-bottom: 32px; }
+  body.own-scroll #reader::-webkit-scrollbar { display: none; }
+  body.own-scroll.vscroll #reader { padding-bottom: 14px; }
+  body.own-scroll.vscroll main { padding-right: 18px; }
+  #xscroll { position: absolute; z-index: 5; background: color-mix(in srgb, #3a3f48 var(--bar-opacity), transparent); border-radius: 7px; touch-action: none; }
+  #xscroll .xs-thumb { position: absolute; background: color-mix(in srgb, #626975 var(--bar-opacity), transparent); border-radius: 7px; }
+  #xscroll:hover .xs-thumb, #xscroll.dragging .xs-thumb { background: color-mix(in srgb, #7b8392 var(--bar-opacity), transparent); }
+  body.clean #xscroll { visibility: hidden; }
   #columns { display: flex; align-items: flex-start; gap: var(--column-gap); width: max-content; min-height: 100%; }
   .column {
     position: relative; flex: 0 0 auto; height: 100%; overflow: visible; white-space: pre;
@@ -327,7 +337,7 @@
   main:has(> #empty:not([hidden])) { padding-top: 6px; }
   #empty > :first-child { margin-top: 0; }
   #empty > :last-child { margin-bottom: 0; }
-  .ab-box { width: min(720px, calc(100vw - 32px)); }
+  .hd-box.ab-box { width: min(1040px, calc(100vw - 32px)); }
   .ab-scroll { overflow-y: auto; min-height: 0; padding-right: 6px; line-height: 1.5; }
   .ab-scroll p { margin: 0 0 10px; }
   .ab-id { display: flex; align-items: center; gap: 14px; margin: 2px 0 14px; }
@@ -337,9 +347,44 @@
   .ab-scroll h3 { font-size: 11.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 500; margin: 16px 0 6px; }
   .ab-keys { border-collapse: collapse; width: 100%; font-size: 12.5px; }
   .ab-keys td { padding: 4px 8px 4px 0; vertical-align: top; }
-  .ab-keys td:first-child { white-space: nowrap; width: 1%; padding-right: 18px; color: var(--muted); }
-  .ab-keys .ab-group th { text-align: left; font-weight: 600; padding: 12px 0 4px; color: var(--text); }
+  .ab-keys td:first-child, .ab-two td:nth-child(3) { white-space: nowrap; width: 1%; padding-right: 10px; color: var(--muted); text-align: right; }
+  .ab-keys .ab-group th { text-align: center; font-weight: 600; padding: 12px 0 4px; color: var(--text); }
   .ab-keys kbd { font: 11.5px/1 var(--font-family); color: var(--text); background: #1b1e23; border: 1px solid #4a505b; border-bottom-width: 2px; border-radius: 4px; padding: 2px 5px; white-space: nowrap; }
+  .ab-keys .ab-mouse { display: inline-block; font-size: 11.5px; line-height: 1; color: var(--text); background: #1b1e23; border: 1px solid #4a505b; border-radius: 0; padding: 3px 6px; white-space: nowrap; }
+  .hd-box.ab-box.ab-wide { width: min(1040px, calc(100vw - 32px)); }
+  .rtl-ui .ab-keys kbd { direction: ltr; unicode-bidi: isolate; }
+  .rtl-ui .ab-keys .ab-mouse { unicode-bidi: plaintext; }
+  .ab-shead { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 16px 0 6px; }
+  .ab-shead h3 { margin: 0 !important; }
+  .ab-toggle { font-size: 12.5px; padding: 4px 14px; text-transform: uppercase; letter-spacing: .04em; }
+  .ab-std { display: flex; flex-direction: column; align-items: center; }
+  .ab-std .ab-keys { width: auto; }
+  .ab-std .ab-keys td { white-space: nowrap; width: auto; }
+  .ab-two td:nth-child(3) { padding-left: 36px; }
+  .ab-std[hidden] { display: none; }
+  /* app list: keyboard shortcuts left, mouse controls right (like the standard list) */
+  .ab-pair { display: grid; grid-template-columns: auto auto; justify-content: center; gap: 0 32px; align-items: start; }
+  .ab-pair .ab-keys { width: auto; }
+  .ab-app > .ab-muted { text-align: center; }
+  .ab-pair .ab-keys td:last-child { max-width: 300px; }
+  .ab-pair > .ab-keys:last-child { border-left: 1px solid #343840; padding-left: 28px; border-collapse: separate; border-spacing: 0; }
+  .ab-pair .ab-keys tr:first-child th { padding-top: 0; }
+  .ab-std .ab-keys tr:first-child th { padding-top: 0; }
+  /* every line centred: the key sits right before its description, the pair centred as one unit (nel's wish) */
+  .ab-keys, .ab-keys tbody { display: block; }
+  .ab-keys tr { display: flex; justify-content: center; align-items: baseline; }
+  .ab-keys td, .ab-std .ab-keys td { display: block; width: auto; text-align: left; padding: 4px 0; }
+  .ab-keys td:first-child, .ab-two td:nth-child(3) { padding-right: 10px; width: auto; flex: none; }
+  .ab-two td:nth-child(3) { padding-left: 10px; }
+  .ab-pair .ab-keys tr:not(.ab-group), .ab-keys tr.ab-left { justify-content: flex-start; }
+  .ab-keys td:empty { display: none; }
+  .ab-keys td.ab-stack { text-align: left; line-height: 2; }
+  .ab-keys .ab-group { display: block; text-align: center; }
+  .ab-keys .ab-group th { display: block; text-align: center; }
+  .ab-pair > .ab-keys:last-child { border-collapse: collapse; }
+  .ab-std { display: grid; grid-template-columns: auto auto; justify-content: center; gap: 0 32px; align-items: start; }
+  .ab-std > .ab-keys:last-child { border-left: 1px solid #343840; padding-left: 28px; }
+  .ab-std[hidden] { display: none; }
   .ab-foot { justify-content: center; }
   .hd-sub.ih-sub { padding: 2px 0 0; }
   .ih-starts { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 2px 0 6px; }
@@ -357,7 +402,9 @@
     position: fixed; z-index: 60; padding: 10px 12px; background: var(--panel); color: var(--text);
     border: 1px solid #4a505b; border-radius: 8px; box-shadow: 0 6px 24px #0009; font-size: 13px; min-width: 200px;
   }
-  #popover .pop-title { color: var(--muted); margin-bottom: 8px; }
+  #popover .pop-title { color: var(--text); margin-bottom: 8px; }
+  #popover .pop-title-btn { display: flex; align-items: baseline; gap: 0.3em; }
+  #popover .pop-orient { font-size: 12px; line-height: 1.2; padding: 1px 5px; min-width: 0; width: auto; flex: none; }
   #popover .step-options { display: flex; gap: 6px; }
   #popover .step-options button { padding: 5px 10px; }
   #popover .step-options button[aria-pressed="true"] { background: var(--accent); color: #101318; border-color: var(--accent); }
@@ -518,7 +565,7 @@
   }
 </style>
 </head>
-<body>
+<body class="own-scroll">
 <div id="tabbar"><div id="app-title"><img src="icon-192.png" alt="">Column TXT Viewer &amp; Editor</div><div id="view-history"><button id="view-undo" class="off" type="button" aria-label="Undo view change" aria-disabled="true">↶</button><button id="view-redo" class="off" type="button" aria-label="Redo view change" aria-disabled="true">↷</button></div><div id="tabs" role="tablist" aria-label="Open files"></div><button id="new-tab" type="button" title="New file, open a file, or recent files" aria-label="New tab menu" aria-haspopup="menu">+<span class="new-tab-label">New file, open a file, or recent files</span></button></div>
 <div id="bar-hotzone" aria-hidden="true"></div>
 <header>
@@ -554,7 +601,8 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     <p>Drag the right edge of any column to resize it. Right-click a column edge to restore automatic width or remove a column break. A thick edge marks a column you resized; a dashed edge marks a column break. Toggle word wrap in the toolbar. Pinch the touchpad or hold Ctrl and scroll to change the font size. Use the horizontal scrollbar, Shift + mouse wheel, or the left and right arrow keys to move between columns.</p>
   </div>
   <div id="reader" tabindex="0" aria-label="Scrollable text columns" hidden><div id="columns"></div></div>
-  <footer title="Column TXT Viewer &amp; Editor, version 2026.12.18-184">
+  <div id="xscroll" hidden aria-hidden="true"><div class="xs-thumb"></div></div>
+  <footer title="Column TXT Viewer &amp; Editor, version 2026.12.18-200">
     <span id="status">Ready</span>
     <span id="position" aria-live="polite"></span>
   </footer>
@@ -595,8 +643,10 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       <p>Everything happens on your computer. The app works offline and your files are never uploaded.</p>
       <p class="view-note"><strong>Your view never changes your file.</strong> Text changes (typing, cutting, pasting, adding a header) are the only thing Save writes to the file, and they have their own undo: Ctrl+Z / Ctrl+Y. View changes (column widths, column breaks, word wrap, typeface, font size, gap) only change how the file is shown. They have a separate undo, Ctrl+Shift+Z / Ctrl+Shift+Y, are never saved into the file, and are remembered for each file only in the app's own data on this computer.</p>
       <p class="ab-muted">© 2026 Column TXT Viewer &amp; Editor.</p>
-      <h3>Shortcuts</h3>
+      <div class="ab-shead"><button type="button" class="ab-toggle" aria-pressed="false">Showing: App hotkeys/mouse actions</button></div>
+      <div class="ab-app">
       <p class="ab-muted">Only the ones special to this app. The usual ones (Ctrl+S, Ctrl+O, Ctrl+F, Ctrl+Z, Ctrl+C and so on) work as you would expect.</p>
+      <div class="ab-pair">
       <table class="ab-keys">
 <tr class="ab-group"><th colspan="2">Columns and headers (while editing a column)</th></tr>
 <tr><td><kbd>Ctrl+Enter</kbd></td><td>Start a new column at the cursor</td></tr>
@@ -605,17 +655,58 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
 <tr><td><kbd>Ctrl+Alt+Enter</kbd></td><td>Start a new column and add your header</td></tr>
 <tr><td><kbd>Esc</kbd></td><td>Finish editing the column</td></tr>
 <tr class="ab-group"><th colspan="2">View</th></tr>
-<tr><td><kbd>Ctrl+Shift+Z</kbd>  /  <kbd>Ctrl+Shift+Y</kbd></td><td>Undo / redo a view change (widths, wrap, breaks, sizes), separate from text undo</td></tr>
+<tr><td class="ab-stack"><kbd>Ctrl+Shift+Z</kbd> /<br><kbd>Ctrl+Shift+Y</kbd></td><td>Undo / redo a view change (widths, wrap, breaks, sizes), separate from text undo</td></tr>
 <tr><td><kbd>Ctrl+Tab</kbd></td><td>Clean view on / off</td></tr>
-<tr class="ab-group"><th colspan="2">Mouse</th></tr>
-<tr><td>Right-click text</td><td>Column breaks, Add header, Header menu</td></tr>
-<tr><td>Right-click a column line</td><td>Reset width, remove a break</td></tr>
-<tr><td>Drag a column line</td><td>Resize the column</td></tr>
-<tr><td>Hold a button  or  menu item</td><td>Its &quot;Hold&quot; action (shown in its tooltip)</td></tr>
-<tr><td>Right-click a tab</td><td>Open with, rename, folder, reload, auto break, reset view</td></tr>
-<tr><td>Right-click the control bar</td><td>Bar and scrollbar opacity</td></tr>
-<tr><td>Right-click A−  /  A+</td><td>Font size step</td></tr>
       </table>
+      <table class="ab-keys">
+<tr class="ab-group"><th colspan="2">Mouse</th></tr>
+<tr><td><span class="ab-mouse">Right-click text</span></td><td>Column breaks, Add header, Header menu (click and hold to start a new column)</td></tr>
+<tr><td><span class="ab-mouse">Right-click a column line</span></td><td>Reset width, remove a break (hold: every column)</td></tr>
+<tr><td><span class="ab-mouse">Drag a column line</span></td><td>Resize the column</td></tr>
+<tr><td><span class="ab-mouse">Hold a column's ↩ button</span></td><td>Every column follows Word Wrap again</td></tr>
+<tr><td><span class="ab-mouse">Right-click a tab</span></td><td>Open with, rename, folder, reload, auto break, reset view</td></tr>
+<tr><td><span class="ab-mouse">Right-click the control bar</span></td><td>Bar and scrollbar opacity</td></tr>
+<tr><td><span class="ab-mouse">Right-click A−  /  A+</span></td><td>Font size step</td></tr>
+      </table>
+      </div>
+      </div>
+      <div class="ab-std" hidden>
+      <table class="ab-keys ab-two">
+<tr class="ab-group"><th colspan="4">Files and tabs</th></tr>
+<tr><td><kbd>Ctrl+N</kbd></td><td>New file</td><td><kbd>Ctrl+O</kbd></td><td>Open file…</td></tr>
+<tr><td><kbd>Ctrl+S</kbd></td><td>Save</td><td><kbd>Ctrl+Shift+S</kbd></td><td>Save as…</td></tr>
+<tr><td><kbd>Ctrl+W</kbd>  /  <kbd>Ctrl+F4</kbd></td><td>Close tab</td></tr>
+<tr><td><kbd>Ctrl+PageUp</kbd>  /  <kbd>Ctrl+PageDown</kbd></td><td>Previous / next tab</td></tr>
+<tr class="ab-group"><th colspan="4">Find</th></tr>
+<tr><td><kbd>Ctrl+F</kbd></td><td>Find</td><td><kbd>Ctrl+H</kbd>  /  <kbd>Ctrl+Shift+F</kbd></td><td>Replace</td></tr>
+<tr><td><kbd>Enter</kbd>  /  <kbd>F3</kbd></td><td>Next match</td></tr>
+<tr><td><kbd>Shift+Enter</kbd>  /  <kbd>Shift+F3</kbd></td><td>Previous match</td></tr>
+<tr><td><kbd>Ctrl+G</kbd></td><td>Go to line</td></tr>
+<tr class="ab-group"><th colspan="4">Reading</th></tr>
+<tr><td><kbd>Ctrl+=</kbd>  /  <kbd>Ctrl+−</kbd></td><td>Font size</td><td><kbd>Ctrl+0</kbd></td><td>Reset font size</td></tr>
+<tr><td><kbd>←</kbd>  /  <kbd>→</kbd>  /  <kbd>PageUp</kbd>  /  <kbd>PageDown</kbd></td><td>Scroll one screen left / right</td></tr>
+<tr><td><kbd>Home</kbd>  /  <kbd>End</kbd></td><td>Scroll to the start / end</td></tr>
+      </table>
+      <table class="ab-keys ab-two">
+<tr class="ab-group"><th colspan="4">Editing (while editing a column)</th></tr>
+<tr><td><kbd>Ctrl+X</kbd></td><td>Cut</td><td><kbd>Ctrl+C</kbd></td><td>Copy</td></tr>
+<tr><td><kbd>Ctrl+V</kbd></td><td>Paste</td><td><kbd>Ctrl+Z</kbd></td><td>Undo</td></tr>
+<tr><td><kbd>Ctrl+Y</kbd></td><td>Redo</td><td><kbd>Ctrl+A</kbd></td><td>Select All</td></tr>
+<tr><td><kbd>Ctrl+Home</kbd>  /  <kbd>Ctrl+End</kbd></td><td>Start / end of the whole file</td></tr>
+<tr><td><kbd>Ctrl+D</kbd></td><td>Duplicate the line</td></tr>
+<tr><td><kbd>Alt+↑</kbd>  /  <kbd>Alt+↓</kbd></td><td>Move the line up / down</td></tr>
+<tr><td><kbd>Ctrl+Shift+K</kbd></td><td>Delete the line</td></tr>
+<tr><td><kbd>Ctrl+L</kbd></td><td>Select the line (press again to add the next)</td></tr>
+<tr><td><kbd>F5</kbd></td><td>Insert the time and date</td></tr>
+<tr class="ab-group"><th colspan="4">Mouse</th></tr>
+<tr class="ab-left"><td><span class="ab-mouse">Mouse wheel, Shift + wheel</span></td><td>Scroll sideways through the columns</td></tr>
+<tr class="ab-left"><td><span class="ab-mouse">Ctrl + wheel, touchpad pinch</span></td><td>Font size</td></tr>
+<tr class="ab-left"><td><span class="ab-mouse">Wheel over the tabs</span></td><td>Switch tabs</td></tr>
+<tr class="ab-left"><td><span class="ab-mouse">Middle-click a tab</span></td><td>Close tab</td></tr>
+<tr class="ab-left"><td><span class="ab-mouse">Drag a tab</span></td><td>Reorder tabs</td></tr>
+<tr class="ab-left"><td><span class="ab-mouse">Drag files into the window</span></td><td>Open them in new tabs</td></tr>
+      </table>
+      </div>
     </div>
     <div class="hd-foot ab-foot"><button type="button" class="hd-apply" data-ab="close">Close</button></div>
   </div>
@@ -852,23 +943,25 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   let fileHandle = null; // file handle (Chrome/Edge) so Save can write straight back to the opened file
   let eol = '\n';      // the file's original line ending, restored on save
 
-  function wrapLine(text, maxWidth, measure) {
+  function wrapLine(text, maxWidth, measure, widthOf) {
+    // widthOf(a, b), if given, is the width of text.slice(a, b) (a quicker way to get the same number).
+    const ms = widthOf || ((a, b) => measure(text.slice(a, b)));
     // Returns [{s, e}] ranges into text, one per display row. Leading indentation stays on the first row.
     if (text === '') return [{ s: 0, e: 0 }];
     const segs = [];
     let ls = 0, le = 0, has = false;
     for (const m of text.matchAll(/\S+/g)) {
       const ws = m.index, we = ws + m[0].length;
-      if (has && measure(text.slice(ls, we)) > maxWidth) {
+      if (has && ms(ls, we) > maxWidth) {
         segs.push({ s: ls, e: le });
         ls = ws; has = false;
       }
-      if (!has && measure(text.slice(ls, we)) > maxWidth) {
+      if (!has && ms(ls, we) > maxWidth) {
         // Break exceptionally long unspaced strings so the column respects its max width.
         let cs = ls, p = ls;
         for (const ch of text.slice(ls, we)) {
           const np = p + ch.length;
-          if (p > cs && measure(text.slice(cs, np)) > maxWidth) { segs.push({ s: cs, e: p }); cs = p; }
+          if (p > cs && ms(cs, np) > maxWidth) { segs.push({ s: cs, e: p }); cs = p; }
           p = np;
         }
         ls = cs;
@@ -905,30 +998,96 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   }
 
   let keepOpenAt = null;   // start offset of a blank column to keep visible (a keyboard break you're typing into)
+  // Only the columns on and near the screen exist as page elements, so even very large files open quickly.
+  // rebuild() works out the whole layout first (where every column starts and ends, and how wide it is);
+  // the columns are then drawn as they come near the screen.
+  let rowStart = [], rowEnd = [], rowWrapped = [];   // every display row of every column (layout[i].r0 … r1)
+  let colX = [];        // left edge of each column, measured from the left edge of column 1 (gaps included)
+  let colsTotal = 0;    // width of all the columns together
+  let renderLo = 0, renderHi = -1; // the columns that are on the page now
+  let layoutGen = 0;    // goes up with every rebuild
+  let onColumnsDrawn = null; // set by Find, to mark matches in newly drawn columns
+  let geom = null;      // what the columns are drawn with: { textHeight, numberTop }
+  const BIG_TEXT = 2e6; // from this size on, lines are measured with a per-character width table (much faster)
+  const MAX_RENDERED = 2000;
+  // Browsers can't make a page much wider than 17–33 million pixels. For a file whose columns are wider than
+  // that together, the page holds a FRAME-wide stretch of them at a time, starting at `origin` (measured like colX),
+  // and the stretch moves along (without moving what is on screen) as you scroll near either end of it.
+  const FRAME = 15e6;
+  let origin = 0;
+  let barHeld = false;  // a scrollbar thumb is being dragged: the stretch waits until it is let go
+  const clampOrigin = o => Math.max(0, Math.min(Math.max(0, colsTotal - FRAME), o));
+
+  // Width of a piece of text. Large files: add up per-character widths (exact for the monospace typeface),
+  // measuring each character once. Text in scripts whose letters join or combine (Arabic, Hindi, accents
+  // typed as separate marks, emoji…) is measured as a whole with the canvas, as for smaller files.
+  function makeMeasure(ctx) {
+    const exact = s => ctx.measureText(s).width;
+    if (sourceText.length < BIG_TEXT) return { measure: exact, fast: false };
+    const table = new Float64Array(65536).fill(NaN);
+    const joins = c => (c >= 0x0300 && c <= 0x036F) || (c >= 0x0483 && c <= 0x0489) || (c >= 0x0590 && c <= 0x08FF) ||
+      (c >= 0x0900 && c <= 0x109F) || (c >= 0x1100 && c <= 0x11FF) || (c >= 0x1780 && c <= 0x18AF) || (c >= 0x1AB0 && c <= 0x1AFF) ||
+      (c >= 0x1DC0 && c <= 0x1DFF) || (c >= 0x200B && c <= 0x200F) || (c >= 0x202A && c <= 0x202E) || (c >= 0x2060 && c <= 0x206F) ||
+      (c >= 0x20D0 && c <= 0x20FF) || (c >= 0x302A && c <= 0x302F) || (c >= 0x3099 && c <= 0x309A) || (c >= 0xA8E0 && c <= 0xA8FF) ||
+      (c >= 0xD800 && c <= 0xDFFF) || (c >= 0xFB1D && c <= 0xFDFF) || (c >= 0xFE00 && c <= 0xFE0F) || (c >= 0xFE20 && c <= 0xFE2F) ||
+      (c >= 0xFE70 && c <= 0xFEFF);
+    const charWidth = c => {
+      let w = table[c];
+      if (w !== w) w = table[c] = joins(c) ? -1 : exact(String.fromCharCode(c));
+      return w;
+    };
+    for (let c = 0; c < 128; c++) charWidth(c);
+    const measure = s => {
+      let w = 0;
+      for (let i = 0; i < s.length; i++) { const cw = charWidth(s.charCodeAt(i)); if (cw < 0) return exact(s); w += cw; }
+      return w;
+    };
+    // Prefix widths for one line, so wrapping a long line doesn't measure the same text over and over.
+    // (One buffer, reused for every line: only the line being wrapped needs it.)
+    let p = new Float64Array(4096);
+    const widthOf = (a, b) => p[b] - p[a];
+    const prefix = s => {
+      if (p.length < s.length + 1) p = new Float64Array(2 * s.length + 2);
+      for (let i = 0; i < s.length; i++) { const cw = charWidth(s.charCodeAt(i)); if (cw < 0) return null; p[i + 1] = p[i] + cw; }
+      return widthOf;
+    };
+    return { measure, prefix, fast: true };
+  }
+
   function rebuild() {
     if (editing) applyEdit();
     columnSel = null;
     hideMenu();
+    layoutGen++;
     const fontSize = +fontControl.value;
     const maxWidth = +widthControl.value;
+    const gap = +gapControl.value || 0;
     const lineHeight = fontSize * 1.65;
     lastReaderHeight = reader.clientHeight;
     const availableHeight = Math.max(100, reader.clientHeight - 2 - 20); // 2px top padding, and 20px below the text for the column numbers
     const linesPerColumn = Math.max(1, Math.floor(availableHeight / lineHeight));
     // Columns end at their last row; each column number sits halfway between that and the scrollbar.
     const textHeight = linesPerColumn * lineHeight;
-    const numberTop = textHeight + Math.max(1, (reader.clientHeight - 2 - textHeight - 18) / 2);
+    const ownBarRoom = document.body.classList.contains('own-scroll') && !document.body.classList.contains('vscroll') ? 18 : 0; // own horizontal scrollbar sits inside the reader
+    const numberTop = textHeight + Math.max(1, (reader.clientHeight - 2 - textHeight - 18 - ownBarRoom) / 2);
+    geom = { textHeight, numberTop };
     const canvas = document.createElement('canvas');
     const ctx = canvas.getContext('2d');
     ctx.font = `${fontSize}px ${fontStack()}`;
-    const measure = s => ctx.measureText(s).width;
+    const M = makeMeasure(ctx);
+    const measure = M.measure;
     const pieces = buildPieces();
     let pieceIndex = 0;
     let pending = null; // part of a line carried over from the previous column
     let columnIndex = 0;
+    let lastVisible = -1;
     const prevScroll = reader.scrollLeft;
     columnsEl.replaceChildren();
+    renderLo = 0; renderHi = -1;
     layout = [];
+    rowStart = []; rowEnd = []; rowWrapped = [];
+    const text = sourceText;
+    const notBlank = /\S/;
 
     while (pieceIndex < pieces.length || pending !== null) {
       const requestedWidth = columnWidths[columnIndex];
@@ -941,238 +1100,412 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       const inheritedWidth = !hasWidthOverride && prevL && prevL.colWrap && prevL.fixedWidth && !startsAtBreak ? prevL.fixedWidth : null;
       const wrapLimit = hasWidthOverride ? Math.max(40, requestedWidth - 26) : inheritedWidth ? Math.max(40, inheritedWidth - 26) : Math.max(40, maxWidth - 26);
       const capacity = linesPerColumn;
-      const rows = [];
+      const r0 = rowStart.length;
       let manualBreak = false;
-      while (rows.length < capacity && (pending !== null || pieceIndex < pieces.length)) {
+      while (rowStart.length - r0 < capacity && (pending !== null || pieceIndex < pieces.length)) {
         let cur, continuing;
         if (pending !== null) { cur = pending; continuing = true; pending = null; }
         else {
           const piece = pieces[pieceIndex];
-          if (piece.breakBefore && rows.length > 0) break; // manual column break: start the next column here
+          if (piece.breakBefore && rowStart.length > r0) break; // manual column break: start the next column here
           if (piece.breakBefore && columnIndex > 0) manualBreak = true;
           cur = piece; continuing = false; pieceIndex++;
         }
         const lineWrap = colWrap || continuing;
-        const segs = lineWrap ? wrapLine(cur.text, wrapLimit, measure) : [{ s: 0, e: cur.text.length }];
-        const room = capacity - rows.length;
-        segs.slice(0, room).forEach(sg => rows.push({ start: cur.start + sg.s, text: cur.text.slice(sg.s, sg.e), wrapped: lineWrap }));
+        let segs;
+        if (!lineWrap) segs = [{ s: 0, e: cur.text.length }];
+        else {
+          const ws = M.fast ? M.prefix(cur.text) : null;
+          if (M.fast && (ws ? ws(0, cur.text.length) : measure(cur.text)) <= wrapLimit) segs = [{ s: 0, e: cur.text.trimEnd().length || cur.text.length }]; // fits: one row (as wrapLine would give)
+          else segs = wrapLine(cur.text, wrapLimit, measure, ws);
+        }
+        const room = capacity - (rowStart.length - r0);
+        const take = Math.min(room, segs.length);
+        for (let k = 0; k < take; k++) { rowStart.push(cur.start + segs[k].s); rowEnd.push(cur.start + segs[k].e); rowWrapped.push(lineWrap); }
         if (segs.length > room) {
           const rs = segs[room].s;
           pending = { start: cur.start + rs, text: cur.text.slice(rs) };
         }
       }
+      const r1 = rowStart.length;
       const thisColumnIndex = columnIndex;
-      layout.push({ start: rows.length ? rows[0].start : sourceText.length, end: sourceText.length, colWrap, manualBreak, wrapLimit });
-      if (thisColumnIndex > 0) layout[thisColumnIndex - 1].end = layout[thisColumnIndex].start;
-      const col = document.createElement('div');
-      col.className = 'column' + (manualBreak ? ' manual-break' : '') + (hasWidthOverride ? ' custom-width' : '');
+      const L = { start: r1 > r0 ? rowStart[r0] : text.length, end: text.length, colWrap, manualBreak, wrapLimit, r0, r1, hasWidthOverride };
+      layout.push(L);
+      if (thisColumnIndex > 0) layout[thisColumnIndex - 1].end = L.start;
       // A column with no text (only blank lines) collapses out of sight; the others keep their numbers.
       // (Except the new empty column you just broke into from the keyboard, while you type in it.)
-      if (rows.every(row => row.text.trim() === '') && !(keepOpenAt !== null && rows.length && rows[0].start === keepOpenAt)) { col.classList.add('collapsed'); col.setAttribute('aria-hidden', 'true'); }
-      col.dataset.index = String(thisColumnIndex);
-      const contentWidth = rows.reduce((widest, row) => Math.max(widest, measure(row.text)), 0) + 26;
+      let blank = true;
+      for (let r = r0; r < r1 && blank; r++) if (notBlank.test(text.slice(rowStart[r], rowEnd[r]))) blank = false;
+      L.collapsed = blank && !(keepOpenAt !== null && r1 > r0 && rowStart[r0] === keepOpenAt);
+      let widest = 0;
+      for (let r = r0; r < r1; r++) { const w = measure(text.slice(rowStart[r], rowEnd[r])); if (w > widest) widest = w; }
+      const contentWidth = widest + 26;
       const autoWidth = Math.max(140, Math.min(maxWidth, contentWidth));
       const colWidth = hasWidthOverride ? Math.max(140, Math.min(1100, requestedWidth)) : inheritedWidth || autoWidth;
-      col.style.width = `${colWidth}px`;
-      layout[thisColumnIndex].fixedWidth = hasWidthOverride || inheritedWidth ? colWidth : null;
-      if (!hasWidthOverride && !inheritedWidth) col.dataset.autoWidth = String(autoWidth); // evened out after the loop
-      col.style.height = `${textHeight}px`;
-      const clip = document.createElement('div');
-      clip.className = 'column-clip';
-      const text = document.createElement('span');
-      text.className = 'column-text';
-      // One element per row. With word wrap off, long lines are cut off with an ellipsis at the column edge.
-      rows.forEach(row => {
-        const el = document.createElement('span');
-        el.className = 'column-line' + (row.wrapped ? ' wrapped' : '');
-        el.dataset.start = String(row.start);
-        el.textContent = row.text;
-        text.appendChild(el);
-      });
-      clip.appendChild(text);
-      const handle = document.createElement('div');
-      handle.className = 'resize-handle';
-      handle.title = _t('Drag to resize this column');
-      handle.setAttribute('role', 'separator');
-      handle.setAttribute('aria-orientation', 'vertical');
-      handle.setAttribute('aria-label', _t('Resize column {col}', { col: columnIndex + 1 }));
-      const resetButton = document.createElement('button');
-      resetButton.className = 'column-tool reset-width-button';
-      resetButton.type = 'button';
-      resetButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M8.3 12h7.4M10.3 10l-2 2 2 2M13.7 10l2 2-2 2" stroke-width="1.7"/></svg>';
-      resetButton.title = _t('Click: reset this column to automatic width\nHold: reset every column');
-      resetButton.setAttribute('aria-label', _t('Reset column {col} to automatic width', { col: columnIndex + 1 }));
-      addHold(resetButton, () => {
-        columnWidths = [];
-        rebuild();
-        savePreferences();
-        updateStatus('All columns reset to automatic width');
-      });
-      resetButton.addEventListener('click', event => {
-        event.stopPropagation();
-        if (holdFired()) return;
-        columnWidths[thisColumnIndex] = null;
-        rebuild();
-        savePreferences();
-      });
-      handle.addEventListener('pointerdown', event => {
-        if (event.button !== 0) return; // right-click opens the line menu instead
-        event.preventDefault();
-        if (editing) {
-          // Finish the edit first; the layout may change, so the drag starts on the next press.
-          finishEdit();
-          return;
-        }
-        const startX = event.clientX;
-        const startWidth = col.getBoundingClientRect().width;
-        handle.classList.add('dragging');
-        handle.setPointerCapture(event.pointerId);
-        const move = e => {
-          const next = Math.max(140, Math.min(1100, startWidth + e.clientX - startX));
-          columnWidths[thisColumnIndex] = Math.round(next);
-          col.style.width = `${next}px`;
-        };
-        const finish = () => {
-          handle.classList.remove('dragging');
-          handle.removeEventListener('pointermove', move);
-          handle.removeEventListener('pointerup', finish);
-          handle.removeEventListener('pointercancel', finish);
-          rebuild();
-          savePreferences();
-        };
-        handle.addEventListener('pointermove', move);
-        handle.addEventListener('pointerup', finish);
-        handle.addEventListener('pointercancel', finish);
-      });
-      const wrapButton = document.createElement('button');
-      wrapButton.className = 'column-tool wrap-column-button' + (colWrap ? ' active' : '');
-      wrapButton.type = 'button';
-      wrapButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v6.5a4 4 0 0 1-4 4H6"/><path d="m9.5 12-3.5 3.5 3.5 3.5"/></svg>';
-      wrapButton.title = colWrap ? _t('Word wrap is on for this column (click to turn off)\nHold: every column follows the toolbar Word wrap setting again') : _t('Word wrap is off for this column (click to turn on)\nHold: every column follows the toolbar Word wrap setting again');
-      wrapButton.setAttribute('aria-label', _t('Toggle word wrap for column {col}', { col: columnIndex + 1 }));
-      wrapButton.setAttribute('aria-pressed', String(colWrap));
-      addHold(wrapButton, () => {
-        columnWrap = [];
-        rebuild();
-        savePreferences();
-        updateStatus(wordWrap ? _t('Word wrap reset for all columns (on)') : _t('Word wrap reset for all columns (off)'));
-      });
-      wrapButton.addEventListener('click', event => {
-        event.stopPropagation();
-        if (holdFired()) return;
-        const next = !colWrap;
-        columnWrap[thisColumnIndex] = next === wordWrap ? null : next;
-        rebuild();
-        savePreferences();
-      });
-      // The same three actions for the line's right-click menu.
-      handle.lineActions = {
-        wrapOn: colWrap,
-        wrap: () => { columnWrap[thisColumnIndex] = !colWrap === wordWrap ? null : !colWrap; rebuild(); savePreferences(); },
-        reset: hasWidthOverride ? () => { columnWidths[thisColumnIndex] = null; rebuild(); savePreferences(); } : null,
-        removeBreak: null,
-        wrapAll: () => { columnWrap = []; rebuild(); savePreferences(); updateStatus(wordWrap ? _t('Word wrap reset for all columns (on)') : _t('Word wrap reset for all columns (off)')); },
-        resetAll: () => { columnWidths = []; rebuild(); savePreferences(); updateStatus('All columns reset to automatic width'); },
-      };
-      handle.addEventListener('contextmenu', event => {
-        event.preventDefault();
-        event.stopPropagation();
-        showLineMenu(handle, event.clientX, event.clientY);
-      });
-      const stack = document.createElement('div');
-      stack.className = 'tool-stack';
-      stack.appendChild(wrapButton);
-      // Reset width and remove break are in the line's right-click menu (no round buttons for them).
-      handle.appendChild(stack);
-      const number = document.createElement('span');
-      number.className = 'column-number';
-      number.style.top = `${numberTop}px`;
-      number.textContent = String(thisColumnIndex + 1);
-      number.setAttribute('aria-hidden', 'true');
-      col.append(number, clip, handle);
+      L.width = colWidth;
+      L.fixedWidth = hasWidthOverride || inheritedWidth ? colWidth : null;
+      L.auto = !hasWidthOverride && !inheritedWidth;
+      if (L.auto) L.autoWidth = autoWidth; // evened out after the loop
+      L.removeBreakOf = null;
       if (manualBreak) {
-        // A round button to remove this break (hold it to remove every break).
-        const removeButton = document.createElement('button');
-        removeButton.className = 'column-tool remove-break-button';
-        removeButton.type = 'button';
-        removeButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7.6v8.8" stroke-width="2" stroke-dasharray="1.4 2.2"/></svg>';
-        removeButton.title = _t('Click: remove this column break\nHold: remove every column break');
-        removeButton.setAttribute('aria-label', _t('Remove the column break before column {col}', { col: thisColumnIndex + 1 }));
-        addHold(removeButton, removeAllBreaks, () => removeBreakBefore(thisColumnIndex));
-        removeButton.addEventListener('click', event => { event.stopPropagation(); holdFired(); });
-        // Always shown on the nearest visible column line before the break (which turns dotted), with that
-        // line's other buttons, so there is never a second, separate break line. Blank columns are hidden,
-        // so skip back over them. If nothing visible comes before the break, the button goes on this column's own line.
-        let prev = columnsEl.lastElementChild;
-        while (prev && prev.classList.contains('collapsed')) prev = prev.previousElementSibling;
-        const prevStack = prev && prev.querySelector('.resize-handle .tool-stack');
-        const removeThis = () => removeBreakBefore(thisColumnIndex);
-        if (prevStack) {
-          prev.classList.add('break-after');
-          prevStack.parentElement.lineActions.removeBreak = removeThis;
-        } else {
-          handle.lineActions.removeBreak = removeThis;
-        }
+        // The break's line (dotted) and its "remove break" action go on the nearest visible column line
+        // before the break, so there is never a second, separate break line. Blank columns are hidden, so skip
+        // back over them. If nothing visible comes before the break, it goes on this column's own line.
+        if (lastVisible >= 0) { layout[lastVisible].breakAfter = true; layout[lastVisible].removeBreakOf = thisColumnIndex; }
+        else L.removeBreakOf = thisColumnIndex;
       }
-      columnsEl.appendChild(col);
+      if (!L.collapsed) lastVisible = thisColumnIndex;
       columnIndex++;
     }
     // Keep at least one column visible (e.g. a new, empty file) so there is somewhere to click and type.
-    if (!columnsEl.querySelector('.column:not(.collapsed)') && columnsEl.firstElementChild) {
-      columnsEl.firstElementChild.classList.remove('collapsed');
-      columnsEl.firstElementChild.removeAttribute('aria-hidden');
-    }
+    if (layout.length && lastVisible < 0) layout[0].collapsed = false;
     // Columns hidden because they are blank: show their numbers in [ ] under the line where they would be.
     {
-      const all = [...columnsEl.children];
-      let i = 0;
-      while (i < all.length) {
-        if (!all[i].classList.contains('collapsed')) { i++; continue; }
-        const run = [];
-        while (i < all.length && all[i].classList.contains('collapsed')) { run.push(+all[i].dataset.index + 1); i++; }
-        const before = all.slice(0, i - run.length).reverse().find(c => !c.classList.contains('collapsed'));
-        const host = before || all.slice(i).find(c => !c.classList.contains('collapsed'));
-        if (!host) continue;
-        const tag = document.createElement('span');
-        tag.className = 'hidden-columns' + (before ? '' : ' at-start');
-        tag.style.top = `${numberTop}px`;
-        tag.textContent = '[' + (run.length === 1 ? run[0] : run.length === 2 ? run.join(', ') : `${run[0]}–${run[run.length - 1]}`) + ']';
-        tag.title = run.length === 1 ? _t('Column {col} is hidden because it only has blank lines', { col: run[0] }) : _t('Columns {cols} are hidden because they only have blank lines', { cols: tag.textContent.slice(1, -1) });
-        tag.setAttribute('aria-hidden', 'true');
-        host.appendChild(tag);
+      let i = 0, before = -1;
+      while (i < layout.length) {
+        if (!layout[i].collapsed) { before = i; i++; continue; }
+        const first = i;
+        while (i < layout.length && layout[i].collapsed) i++;
+        const host = before >= 0 ? before : (i < layout.length ? i : -1);
+        if (host < 0) continue;
+        const a = first + 1, b = i;
+        const label = b === a ? String(a) : b === a + 1 ? `${a}, ${b}` : `${a}–${b}`;
+        (layout[host].hiddenTags = layout[host].hiddenTags || []).push({
+          text: '[' + label + ']', atStart: before < 0,
+          title: b === a ? _t('Column {col} is hidden because it only has blank lines', { col: a }) : _t('Columns {cols} are hidden because they only have blank lines', { cols: label })
+        });
       }
     }
     // Every column you haven't resized gets the same width: the widest one's automatic width (up to the maximum).
-    const autoCols = [...columnsEl.querySelectorAll('.column[data-auto-width]')];
-    const visibleAuto = autoCols.filter(c => !c.classList.contains('collapsed'));
-    const sharedWidth = Math.max(140, ...(visibleAuto.length ? visibleAuto : autoCols).map(c => +c.dataset.autoWidth));
-    autoCols.forEach(c => { c.style.width = `${sharedWidth}px`; });
-    // Mark the lines that are cut off at the column edge, so they end in a bold "…".
-    for (const el of columnsEl.querySelectorAll('.column:not(.collapsed) .column-line:not(.wrapped):not(.continued)')) {
-      if (el.scrollWidth > el.clientWidth + 1) el.classList.add('cut');
+    {
+      let widestAll = 140, widestVisible = 140, anyVisible = false;
+      for (const L of layout) if (L.auto) {
+        widestAll = Math.max(widestAll, L.autoWidth);
+        if (!L.collapsed) { anyVisible = true; widestVisible = Math.max(widestVisible, L.autoWidth); }
+      }
+      const sharedWidth = anyVisible ? widestVisible : widestAll;
+      for (const L of layout) if (L.auto) L.width = sharedWidth;
     }
-    // Each line's tooltip says what its look means: thick = resized, dashed = a column break follows.
-    for (const c of columnsEl.querySelectorAll('.column')) {
-      const h = c.querySelector(':scope > .resize-handle');
-      if (!h) continue;
-      const custom = c.classList.contains('custom-width'), brk = c.classList.contains('break-after');
-      const width = _t(custom ? 'Width status: Resized by you' : c.dataset.autoWidth ? 'Width status: Shared automatic width' : 'Width status: Same width as the column it wraps on from');
-      const kind = _t(brk ? 'Break status: A column break starts the next column' : 'Break status: No break');
-      h.title = _t('Drag to resize this column.\nRight-click for options.') + `\n${width}\n${kind}`;
+    // Where each column sits (blank, hidden columns take no room).
+    colX = new Float64Array(layout.length + 1);
+    let x = 0, anyShown = false;
+    for (let i = 0; i < layout.length; i++) {
+      colX[i] = x;
+      if (!layout[i].collapsed) { x += layout[i].width + gap; anyShown = true; }
     }
+    colsTotal = anyShown ? x - gap : 0;
+    colX[layout.length] = colsTotal;
     columnWidths.length = columnIndex;
     columnWrap.length = columnIndex;
     // Blank space of exactly one screen width on both sides, so all the columns can scroll
     // completely off the right edge (start) or completely off the left edge (end).
     const newPad = Math.max(0, reader.clientWidth - 2);
-    const rel = pendingRel !== null ? pendingRel : resetScroll ? -HOME_INSET : Math.max(-leadPad, prevScroll - leadPad);
-    columnsEl.style.paddingLeft = `${newPad}px`;
-    columnsEl.style.paddingRight = `${newPad}px`;
-    reader.scrollLeft = newPad + Math.max(-newPad, rel); // keeps your place; a newly opened file starts with column 1 at the left edge
+    const rel = pendingRel !== null ? pendingRel : resetScroll ? -HOME_INSET : Math.max(-leadPad, prevScroll - leadPad + origin);
     leadPad = newPad;
+    const relX = Math.max(-newPad, rel);
+    origin = colsTotal > FRAME ? clampOrigin(relX - FRAME / 2) : 0;
+    const target = newPad + relX - origin;
+    const want = rangeAround(relX);
+    renderRange(want.lo, want.hi);
+    reader.scrollLeft = target; // keeps your place; a newly opened file starts with column 1 at the left edge
     resetScroll = false;
     pendingRel = null;
     updateStatus();
+  }
+
+  // The columns to draw for a screen whose left edge is at x (measured like colX): one screen width
+  // either side of it as well, so scrolling never shows a gap.
+  function rangeAround(x) {
+    const W = Math.max(400, reader.clientWidth);
+    return columnsBetween(x - W, x + 2 * W);
+  }
+  function columnsBetween(x0, x1) {
+    const n = layout.length;
+    if (!n) return { lo: 0, hi: -1 };
+    let lo = 0, hi = n - 1;
+    { let a = 0, b = n - 1; while (a < b) { const m = (a + b + 1) >> 1; if (colX[m] <= x0) a = m; else b = m - 1; } lo = a; }
+    { let a = lo, b = n - 1; while (a < b) { const m = (a + b) >> 1; if (colX[m] >= x1) b = m; else a = m + 1; } hi = a; }
+    // Blank (hidden) columns take no room: draw the ones right before the first column too.
+    while (lo > 0 && layout[lo - 1].collapsed && colX[lo - 1] === colX[lo] && hi - lo < MAX_RENDERED) lo--;
+    if (hi - lo + 1 > MAX_RENDERED) hi = lo + MAX_RENDERED - 1;
+    return { lo, hi };
+  }
+  // Left edge of the screen, measured like colX.
+  const screenX = () => reader.scrollLeft - leadPad - 2 + origin;
+  // Where the screen is, measured from column 1 at the left edge (what is saved and restored for a file).
+  const scrollRelNow = () => Math.round(reader.scrollLeft - leadPad + origin);
+  // Scroll so the screen's left edge is at x (measured like colX).
+  function scrollToX(x, smooth) {
+    const W = Math.max(400, reader.clientWidth);
+    if (colsTotal > FRAME && (x - origin < 3 * W || origin + FRAME - x < 4 * W)) {
+      const o = clampOrigin(x - FRAME / 2);
+      if (o !== origin) {
+        if (editing) finishEdit();
+        stopReaderGlide();
+        origin = o;
+        const r = rangeAround(x);
+        renderLo = 0; renderHi = -1; columnsEl.replaceChildren();
+        renderRange(r.lo, r.hi);
+        smooth = false;
+      }
+    }
+    reader.scrollTo({ left: leadPad + 2 + x - origin, behavior: smooth ? 'smooth' : 'auto' });
+  }
+
+  function renderRange(lo, hi) {
+    const n = layout.length;
+    lo = Math.max(0, lo); hi = Math.min(n - 1, hi);
+    const added = [];
+    if (hi < lo) { columnsEl.replaceChildren(); renderLo = 0; renderHi = -1; }
+    else if (renderHi < renderLo || hi < renderLo || lo > renderHi) {
+      const frag = document.createDocumentFragment();
+      for (let i = lo; i <= hi; i++) { const el = makeColumnEl(i); added.push(el); frag.appendChild(el); }
+      columnsEl.replaceChildren(frag);
+    } else {
+      // Keep the columns that stay (a column being edited keeps its editor), and add or drop the rest.
+      for (let i = renderLo; i < lo; i++) columnsEl.firstElementChild.remove();
+      for (let i = renderHi; i > hi; i--) columnsEl.lastElementChild.remove();
+      if (lo < renderLo) {
+        const frag = document.createDocumentFragment();
+        for (let i = lo; i < renderLo; i++) { const el = makeColumnEl(i); added.push(el); frag.appendChild(el); }
+        columnsEl.prepend(frag);
+      }
+      if (hi > renderHi) {
+        const frag = document.createDocumentFragment();
+        for (let i = renderHi + 1; i <= hi; i++) { const el = makeColumnEl(i); added.push(el); frag.appendChild(el); }
+        columnsEl.appendChild(frag);
+      }
+    }
+    if (hi >= lo) { renderLo = lo; renderHi = hi; }
+    // Blank space before and after the drawn columns stands in for the ones that aren't drawn.
+    let firstVis = -1, lastVis = -1;
+    for (let i = lo; i <= hi; i++) if (!layout[i].collapsed) { if (firstVis < 0) firstVis = i; lastVis = i; }
+    const lead = firstVis >= 0 ? colX[firstVis] : hi >= lo ? colX[lo] : 0;
+    const frameEnd = origin + Math.min(colsTotal, FRAME);
+    const trail = lastVis >= 0 ? frameEnd - colX[lastVis] - layout[lastVis].width : frameEnd - lead;
+    columnsEl.style.paddingLeft = `${Math.max(0, leadPad + lead - origin)}px`;
+    columnsEl.style.paddingRight = `${leadPad + Math.max(0, trail)}px`;
+    // Mark the lines that are cut off at the column edge, so they end in a bold "…".
+    for (const c of added) {
+      if (c.classList.contains('collapsed')) continue;
+      for (const el of c.querySelectorAll('.column-line:not(.wrapped):not(.continued)')) {
+        if (el.scrollWidth > el.clientWidth + 1) el.classList.add('cut');
+      }
+    }
+    if (added.length && columnSel) {
+      // Show a selection that runs into the newly drawn columns.
+      try { const [an, ao] = domPoint(columnSel.a), [fn, fo] = domPoint(columnSel.b); window.getSelection().setBaseAndExtent(an, ao, fn, fo); } catch (_) {}
+    }
+    if (added.length && typeof onColumnsDrawn === 'function') onColumnsDrawn();
+  }
+
+  // Draw more columns as you scroll.
+  function fillScreen() {
+    if (reader.hidden || !layout.length) return;
+    const W = Math.max(400, reader.clientWidth);
+    const x = screenX();
+    if (colsTotal > FRAME && !barHeld && ((origin > 0 && x - origin < 3 * W) || (origin + FRAME < colsTotal && origin + FRAME - x < 4 * W))) {
+      // Near either end of the page's stretch of a huge file: move the stretch along, keeping the screen where it is.
+      if (editing) { finishEdit(); return; } // (finishing an edit lays the columns out again, around the screen)
+      const d = clampOrigin(x - FRAME / 2) - origin;
+      if (d) {
+        origin += d;
+        let { lo, hi } = rangeAround(x);
+        renderRange(lo, hi);
+        reader.scrollLeft -= d;
+        return;
+      }
+    }
+    const need = columnsBetween(x - W / 4, x + W * 1.25);
+    if (need.lo >= renderLo && need.hi <= renderHi) return;
+    let { lo, hi } = rangeAround(x);
+    if (editing) {
+      // The column being edited stays on the page (so its editor isn't lost)…
+      lo = Math.min(lo, editing.index); hi = Math.max(hi, editing.index);
+      if (hi - lo + 1 > MAX_RENDERED || Math.abs(colX[editing.index] - x) > FRAME / 4) { finishEdit(); return; } // …unless it is too far away: then the edit is finished first
+    }
+    renderRange(lo, hi);
+  }
+  reader.addEventListener('scroll', fillScreen);
+  // Pressing the reader's own scrollbar (the press lands on the reader itself) holds the stretch still until release.
+  reader.addEventListener('pointerdown', e => { if (e.target === reader) barHeld = true; });
+  const letGoBar = () => { if (barHeld) { barHeld = false; fillScreen(); } };
+  window.addEventListener('pointerup', letGoBar, true);
+  window.addEventListener('mouseup', letGoBar, true);
+  window.addEventListener('blur', letGoBar);
+
+  // The element for column k, drawing it (and the columns around it) first if it isn't on the page.
+  function columnEl(k) {
+    if (!(k >= 0 && k < layout.length)) return null;
+    const W = Math.max(400, reader.clientWidth);
+    if (colsTotal > FRAME && (colX[k] - origin < 3 * W || origin + FRAME - colX[k] < 4 * W) && clampOrigin(colX[k] - FRAME / 2) !== origin) {
+      // Outside the page's stretch of a huge file: move the stretch there, and the screen with it.
+      if (editing) { finishEdit(); return k < layout.length ? columnEl(k) : null; }
+      scrollToX(colX[k] - W / 3, false);
+      const r = rangeAround(colX[k] - W / 3);
+      if (k < r.lo || k > r.hi) renderRange(Math.min(r.lo, k), Math.max(r.hi, k));
+      return columnsEl.querySelector(`.column[data-index="${k}"]`);
+    }
+    if (k < renderLo || k > renderHi) {
+      let { lo, hi } = rangeAround(colX[k]);
+      lo = Math.min(lo, k); hi = Math.max(hi, k);
+      // Keep what is on screen too, when that isn't far away.
+      const here = rangeAround(screenX());
+      if (Math.max(hi, here.hi) - Math.min(lo, here.lo) + 1 <= MAX_RENDERED) { lo = Math.min(lo, here.lo); hi = Math.max(hi, here.hi); }
+      if (editing && (editing.index < lo || editing.index > hi)) {
+        if (Math.max(hi, editing.index) - Math.min(lo, editing.index) + 1 <= MAX_RENDERED) { lo = Math.min(lo, editing.index); hi = Math.max(hi, editing.index); }
+        else { finishEdit(); return k < layout.length ? columnEl(k) : null; } // too far away: finish the edit first
+      }
+      renderRange(lo, hi);
+    }
+    return columnsEl.querySelector(`.column[data-index="${k}"]`);
+  }
+  const visibleColumnEl = k => { const el = columnEl(k); return el && !el.classList.contains('collapsed') ? el : null; };
+  // The nearest column at or after (dir 1) / before (dir -1) column k that isn't hidden.
+  function shownColumn(k, dir) {
+    for (let i = k; i >= 0 && i < layout.length; i += dir) if (!layout[i].collapsed) return i;
+    return -1;
+  }
+
+  function makeColumnEl(thisColumnIndex) {
+    const L = layout[thisColumnIndex];
+    const { colWrap, hasWidthOverride, manualBreak } = L;
+    const columnIndex = thisColumnIndex;
+    const col = document.createElement('div');
+    col.className = 'column' + (manualBreak ? ' manual-break' : '') + (hasWidthOverride ? ' custom-width' : '') + (L.breakAfter ? ' break-after' : '');
+    if (L.collapsed) { col.classList.add('collapsed'); col.setAttribute('aria-hidden', 'true'); }
+    col.dataset.index = String(thisColumnIndex);
+    col.style.width = `${L.width}px`;
+    if (L.auto) col.dataset.autoWidth = String(L.autoWidth);
+    col.style.height = `${geom.textHeight}px`;
+    const clip = document.createElement('div');
+    clip.className = 'column-clip';
+    const text = document.createElement('span');
+    text.className = 'column-text';
+    // One element per row. With word wrap off, long lines are cut off with an ellipsis at the column edge.
+    for (let r = L.r0; r < L.r1; r++) {
+      const el = document.createElement('span');
+      el.className = rowWrapped[r] ? 'column-line wrapped' : 'column-line';
+      el.dataset.start = String(rowStart[r]);
+      el.textContent = sourceText.slice(rowStart[r], rowEnd[r]);
+      text.appendChild(el);
+    }
+    clip.appendChild(text);
+    const handle = document.createElement('div');
+    handle.className = 'resize-handle';
+    handle.setAttribute('role', 'separator');
+    handle.setAttribute('aria-orientation', 'vertical');
+    handle.setAttribute('aria-label', _t('Resize column {col}', { col: columnIndex + 1 }));
+    // Each line's tooltip says what its look means: thick = resized, dashed = a column break follows.
+    {
+      const width = _t(hasWidthOverride ? 'Width status: Resized by you' : L.auto ? 'Width status: Shared automatic width' : 'Width status: Same width as the column it wraps on from');
+      const kind = _t(L.breakAfter ? 'Break status: A column break starts the next column' : 'Break status: No break');
+      handle.title = _t('Drag to resize this column.\nRight-click for options.') + `\n${width}\n${kind}`;
+    }
+    const resetButton = document.createElement('button');
+    resetButton.className = 'column-tool reset-width-button';
+    resetButton.type = 'button';
+    resetButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M8.3 12h7.4M10.3 10l-2 2 2 2M13.7 10l2 2-2 2" stroke-width="1.7"/></svg>';
+    resetButton.title = _t('Click: reset this column to automatic width\nHold: reset every column');
+    resetButton.setAttribute('aria-label', _t('Reset column {col} to automatic width', { col: columnIndex + 1 }));
+    addHold(resetButton, () => {
+      columnWidths = [];
+      rebuild();
+      savePreferences();
+      updateStatus('All columns reset to automatic width');
+    });
+    resetButton.addEventListener('click', event => {
+      event.stopPropagation();
+      if (holdFired()) return;
+      columnWidths[thisColumnIndex] = null;
+      rebuild();
+      savePreferences();
+    });
+    handle.addEventListener('pointerdown', event => {
+      if (event.button !== 0) return; // right-click opens the line menu instead
+      event.preventDefault();
+      if (editing) {
+        // Finish the edit first; the layout may change, so the drag starts on the next press.
+        finishEdit();
+        return;
+      }
+      const startX = event.clientX;
+      const startWidth = col.getBoundingClientRect().width;
+      handle.classList.add('dragging');
+      handle.setPointerCapture(event.pointerId);
+      const move = e => {
+        const next = Math.max(140, Math.min(1100, startWidth + e.clientX - startX));
+        columnWidths[thisColumnIndex] = Math.round(next);
+        col.style.width = `${next}px`;
+      };
+      const finish = () => {
+        handle.classList.remove('dragging');
+        handle.removeEventListener('pointermove', move);
+        handle.removeEventListener('pointerup', finish);
+        handle.removeEventListener('pointercancel', finish);
+        rebuild();
+        savePreferences();
+      };
+      handle.addEventListener('pointermove', move);
+      handle.addEventListener('pointerup', finish);
+      handle.addEventListener('pointercancel', finish);
+    });
+    const wrapButton = document.createElement('button');
+    wrapButton.className = 'column-tool wrap-column-button' + (colWrap ? ' active' : '');
+    wrapButton.type = 'button';
+    wrapButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v6.5a4 4 0 0 1-4 4H6"/><path d="m9.5 12-3.5 3.5 3.5 3.5"/></svg>';
+    wrapButton.title = colWrap ? _t('Word wrap is on for this column (click to turn off)\nHold: every column follows the toolbar Word wrap setting again') : _t('Word wrap is off for this column (click to turn on)\nHold: every column follows the toolbar Word wrap setting again');
+    wrapButton.setAttribute('aria-label', _t('Toggle word wrap for column {col}', { col: columnIndex + 1 }));
+    wrapButton.setAttribute('aria-pressed', String(colWrap));
+    addHold(wrapButton, () => {
+      columnWrap = [];
+      rebuild();
+      savePreferences();
+      updateStatus(wordWrap ? _t('Word wrap reset for all columns (on)') : _t('Word wrap reset for all columns (off)'));
+    });
+    wrapButton.addEventListener('click', event => {
+      event.stopPropagation();
+      if (holdFired()) return;
+      const next = !colWrap;
+      columnWrap[thisColumnIndex] = next === wordWrap ? null : next;
+      rebuild();
+      savePreferences();
+    });
+    // The same three actions for the line's right-click menu.
+    handle.lineActions = {
+      wrapOn: colWrap,
+      wrap: () => { columnWrap[thisColumnIndex] = !colWrap === wordWrap ? null : !colWrap; rebuild(); savePreferences(); },
+      reset: hasWidthOverride ? () => { columnWidths[thisColumnIndex] = null; rebuild(); savePreferences(); } : null,
+      removeBreak: L.removeBreakOf !== null ? (k => () => removeBreakBefore(k))(L.removeBreakOf) : null,
+      wrapAll: () => { columnWrap = []; rebuild(); savePreferences(); updateStatus(wordWrap ? _t('Word wrap reset for all columns (on)') : _t('Word wrap reset for all columns (off)')); },
+      resetAll: () => { columnWidths = []; rebuild(); savePreferences(); updateStatus('All columns reset to automatic width'); },
+    };
+    handle.addEventListener('contextmenu', event => {
+      event.preventDefault();
+      event.stopPropagation();
+      showLineMenu(handle, event.clientX, event.clientY);
+    });
+    const stack = document.createElement('div');
+    stack.className = 'tool-stack';
+    stack.appendChild(wrapButton);
+    // Reset width and remove break are in the line's right-click menu (no round buttons for them).
+    handle.appendChild(stack);
+    const number = document.createElement('span');
+    number.className = 'column-number';
+    number.style.top = `${geom.numberTop}px`;
+    number.textContent = String(thisColumnIndex + 1);
+    number.setAttribute('aria-hidden', 'true');
+    col.append(number, clip, handle);
+    for (const h of L.hiddenTags || []) {
+      const tag = document.createElement('span');
+      tag.className = 'hidden-columns' + (h.atStart ? ' at-start' : '');
+      tag.style.top = `${geom.numberTop}px`;
+      tag.textContent = h.text;
+      tag.title = h.title;
+      tag.setAttribute('aria-hidden', 'true');
+      col.appendChild(tag);
+    }
+    return col;
   }
 
   // Press and hold a round column button to apply its reset to every column.
@@ -1216,11 +1549,22 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     const about = document.getElementById('about-dialog');
     let aboutLastFocus = null;
     const hideAppMenu = () => { appMenu.hidden = true; };
+    // "Standard shortcuts" toggle next to the Shortcuts heading: swaps the app's own list for the usual
+    // text viewer shortcuts (two columns, wider window). Always starts Off.
+    const abToggle = about.querySelector('.ab-toggle');
+    const showStdControls = on => {
+      about.querySelector('.ab-std').hidden = !on;
+      about.querySelector('.ab-app').hidden = on;
+      about.querySelector('.ab-box').classList.toggle('ab-wide', on);
+      abToggle.setAttribute('aria-pressed', String(on));
+      abToggle.textContent = on ? 'Showing: Standard hotkeys/mouse actions' : 'Showing: App hotkeys/mouse actions'; // names the list being shown (nel's choice)
+    };
+    abToggle.addEventListener('click', () => showStdControls(abToggle.getAttribute('aria-pressed') !== 'true'));
     const openAbout = () => {
       hideAppMenu();
       about.querySelector('.ab-version').textContent = APP_VERSION;
       aboutLastFocus = document.activeElement;
-      about.hidden = false;
+      about.hidden = false; showStdControls(false); // standard controls start closed
       about.querySelector('.ab-scroll').scrollTop = 0;
       about.querySelector('.ab-foot button').focus();
     };
@@ -1334,8 +1678,9 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   function updateStatus(message) {
     if (message) { status.textContent = message; return; }
     const nBreaks = normalizeBreaks(breaks).length;
-    const hidden = columnsEl.querySelectorAll('.column.collapsed').length;
-    status.textContent = _tn('{n} character', '{n} characters', sourceText.length) + ' · ' + _tn('{n} column', '{n} columns', columnsEl.children.length) +
+    let hidden = 0;
+    for (const L of layout) if (L.collapsed) hidden++;
+    status.textContent = _tn('{n} character', '{n} characters', sourceText.length) + ' · ' + _tn('{n} column', '{n} columns', layout.length) +
       (hidden ? ' ' + _t('({n} empty hidden)', { n: numFmt(hidden) }) : '') +
       (nBreaks ? ' · ' + _tn('{n} column break', '{n} column breaks', nBreaks) : '') +
       ' · ' + _t(wordWrap ? 'word wrap on' : 'word wrap off') + (dirty ? ' · ' + _t('unsaved changes') : '');
@@ -1429,7 +1774,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     // If you were typing, carry on at the same spot (brought back on screen if the change moved it away).
     if (caretAt !== null && !editing) {
       const k = layout.findIndex((L, i) => caretAt >= L.start && (caretAt < L.end || i === layout.length - 1));
-      const el = k >= 0 && columnsEl.querySelector(`.column[data-index="${k}"]:not(.collapsed)`);
+      const el = k >= 0 && visibleColumnEl(k);
       if (el) { startEdit(el, caretAt); if (editing) { const r = caretAt - editing.start; editing.textarea.setSelectionRange(r, r); revealCaret(); } }
     }
     updateStatus(_t(verb === 'Undo' ? 'Undo view change: {what}' : 'Redo view change: {what}', { what: _t(step.label) }));
@@ -1472,7 +1817,12 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     undoStack.push(snapshot(cursor));
     if (undoStack.length > 300) undoStack.shift();
     redoStack = [];
+    // Each step holds a whole copy of the text: with a very large file, keep fewer steps (at least 10).
+    let total = 0;
+    for (const st of undoStack) total += st.text.length;
+    while (undoStack.length > 10 && total > HISTORY_CHARS) total -= undoStack.shift().text.length;
   }
+  const HISTORY_CHARS = 400e6;
   function restore(from, to, label) {
     if (editing) applyEdit();
     if (!from.length) { updateStatus(_t(label === 'Undo' ? 'Nothing to undo' : 'Nothing to redo')); return; }
@@ -1491,7 +1841,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     // Put the cursor where the text changed back (the end of the restored part), ready to type.
     const caret = sourceText.length - q;
     const ci = layout.findIndex((L, i) => caret >= L.start && (caret < L.end || i === layout.length - 1));
-    const colEl = ci >= 0 && columnsEl.querySelector(`.column[data-index="${ci}"]:not(.collapsed)`);
+    const colEl = ci >= 0 && visibleColumnEl(ci);
     if (colEl && oldText !== sourceText) {
       startEdit(colEl, caret);
       if (editing) {
@@ -1585,7 +1935,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       // Nothing to leave behind in this column: stay where you were, typing.
       rebuild();
       const c = layout.findIndex((L, i) => at >= L.start && (at < L.end || i === layout.length - 1));
-      const el = c >= 0 && columnsEl.querySelector(`.column[data-index="${c}"]:not(.collapsed)`);
+      const el = c >= 0 && visibleColumnEl(c);
       if (el && fromKeys) { startEdit(el, at); if (editing) { const r = at - editing.start; editing.textarea.setSelectionRange(r, r); } }
       const Lc = layout.find((L, i) => pos >= L.start && (pos < L.end || i === layout.length - 1));
       const wholeColumnBlank = !Lc || sourceText.slice(Lc.start, Lc.end).trim() === '';
@@ -1608,7 +1958,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     addBreak(pos, false, fromKeys, exact);
     // Keep typing in the new column: at its start, or (Ctrl+Shift+Enter) where the cursor was.
     const k = breaks.length > before ? layout.findIndex(L => L.start === keepOpenAt) : -1;
-    const colEl = k >= 0 && columnsEl.querySelector(`.column[data-index="${k}"]`);
+    const colEl = k >= 0 && columnEl(k);
     if (colEl) {
       const target = !exact && lineBegin ? Math.max(layout[k].start, at) : layout[k].start;
       startEdit(colEl, target);
@@ -1618,7 +1968,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       // No new break (one is already there, say): carry on typing where you were.
       keepOpenAt = null; rebuild();
       const c = layout.findIndex((L, i) => at >= L.start && (at < L.end || i === layout.length - 1));
-      const el = c >= 0 && columnsEl.querySelector(`.column[data-index="${c}"]:not(.collapsed)`);
+      const el = c >= 0 && visibleColumnEl(c);
       if (el) { startEdit(el, at); if (editing) { const r = at - editing.start; editing.textarea.setSelectionRange(r, r); } }
       else reader.focus({ preventScroll: true });
     }
@@ -1631,9 +1981,9 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     rebuild();
     reader.scrollLeft = scroll;
     const k = layout.findIndex((L, i) => caret >= L.start && (caret < L.end || i === layout.length - 1));
-    const col = k >= 0 && columnsEl.querySelector(`.column[data-index="${k}"]`);
+    const col = k >= 0 && columnEl(k);
     if (!col || col.classList.contains('collapsed')) { if (k >= 0) keepOpenAt = layout[k].start; rebuild(); }
-    const el = k >= 0 && columnsEl.querySelector(`.column[data-index="${k}"]`);
+    const el = k >= 0 && columnEl(k);
     if (!el) return;
     startEdit(el, caret);
     if (!editing) return;
@@ -1795,15 +2145,14 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     if (editing) finishEdit();
     offset = Math.max(0, Math.min(sourceText.length, offset));
     let ci = layout.findIndex((L, k) => offset >= L.start && (offset < L.end || k === layout.length - 1));
-    let colEl = ci >= 0 && columnsEl.querySelector(`.column[data-index="${ci}"]`);
-    if (colEl && colEl.classList.contains('collapsed')) {
+    if (ci >= 0 && layout[ci].collapsed) {
       // A blank (hidden) column: use the nearest visible one after it, else before it.
-      let n = colEl.nextElementSibling; while (n && n.classList.contains('collapsed')) n = n.nextElementSibling;
-      let pv = colEl.previousElementSibling; while (pv && pv.classList.contains('collapsed')) pv = pv.previousElementSibling;
-      colEl = n || pv;
-      if (!colEl) return;
-      const L = layout[+colEl.dataset.index]; offset = n ? L.start : Math.max(L.start, L.end - 1);
+      const n = shownColumn(ci, 1), pv = shownColumn(ci, -1);
+      ci = n >= 0 ? n : pv;
+      if (ci < 0) return;
+      const L = layout[ci]; offset = n >= 0 ? L.start : Math.max(L.start, L.end - 1);
     }
+    const colEl = ci >= 0 && columnEl(ci);
     if (!colEl) return;
     const left = colEl.offsetLeft - reader.clientWidth / 2 + colEl.offsetWidth / 2;
     reader.scrollTo({ left: Math.max(0, left), behavior: 'auto' });
@@ -2050,7 +2399,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       if (typed !== null) {
         // Keep typing in the column where the replaced text now sits.
         const idx = layout.findIndex((L, i) => a + 1 >= L.start && (i === layout.length - 1 || a + 1 < layout[i + 1].start));
-        const colEl = columnsEl.children[Math.max(0, idx)];
+        const colEl = columnEl(Math.max(0, idx));
         if (colEl) startEdit(colEl, a + typed.length);
       }
     } else if (event.key === 'Escape') {
@@ -2092,7 +2441,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   // After a keyboard break, scroll so the new column's line sits one third of the way across the screen.
   function showNewColumn(at) {
     const k = layout.findIndex(L => L.start === at);
-    const col = k >= 0 && columnsEl.querySelector(`.column[data-index="${k}"]`);
+    const col = k >= 0 && columnEl(k);
     if (!col) return;
     const rr = reader.getBoundingClientRect(), cr = col.getBoundingClientRect();
     glideReaderTo(reader.scrollLeft + (cr.left - rr.left) - reader.clientWidth * jumpPos / 100);
@@ -2121,19 +2470,19 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   function glideAfterBreakGone(at) {
     at = Math.max(0, Math.min(sourceText.length, at) - 1);
     const k = layout.findIndex((L, i) => at >= L.start && (at < L.end || i === layout.length - 1));
-    glideColumnToThird(k >= 0 && columnsEl.querySelector(`.column[data-index="${k}"]:not(.collapsed)`));
+    glideColumnToThird(k >= 0 && visibleColumnEl(k));
   }
   // Scroll sideways with inertia: starts quickly and eases out. A wheel turn or click stops it.
   let glideRaf = 0;
   function stopReaderGlide() { if (glideRaf) cancelAnimationFrame(glideRaf); glideRaf = 0; }
   function glideReaderTo(target) {
     stopReaderGlide();
-    const from = reader.scrollLeft, dist = target - from;
+    const from = reader.scrollLeft, dist = target - from, o0 = origin;
     if (Math.abs(dist) < 1) return;
     const dur = Math.min(650, 280 + Math.abs(dist) * 0.25), t0 = performance.now();
     const step = now => {
       const t = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - t, 3);
-      reader.scrollLeft = from + dist * e;
+      reader.scrollLeft = from + dist * e - (origin - o0); // (a huge file's page can move along on the way)
       glideRaf = t < 1 ? requestAnimationFrame(step) : 0;
     };
     glideRaf = requestAnimationFrame(step);
@@ -2538,7 +2887,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     const usesN = /\{n\}/.test(h.text);
     const setN = usesN && activeDoc && Number.isInteger(activeDoc.ihNext) ? activeDoc.ihNext : null;
     if (setN !== null) activeDoc.ihNext = null;   // used once; later headers count on from it
-    const fit = headerFitter(ci0 >= 0 && columnsEl.querySelector(`.column[data-index="${ci0}"]`), layout[ci0]);
+    const fit = headerFitter(ci0 >= 0 && columnEl(ci0), layout[ci0]);
     const tpl = headerTemplate(h, setN !== null ? setN : countHeadersBefore(h, at) + 1, fit);
     const pre = (lastLine ? '\n' : '') + (thisLineBlank ? '' : '\n');
     // The cursor goes below the header, with one empty line between them, on a line of its own (kept apart from the text that follows).
@@ -2556,9 +2905,9 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     // Put the cursor in the new header (with "Heading" selected), so you can type the title.
     const target = caretAt !== null ? caretAt : headerAt + tpl.sel[0];
     const ci = layout.findIndex((L, k) => target >= L.start && (target < L.end || k === layout.length - 1));
-    let colEl = ci >= 0 && columnsEl.querySelector(`.column[data-index="${ci}"]`);
+    let colEl = ci >= 0 && columnEl(ci);
     // The cursor's empty line spilled into a column of its own: keep that column open to type in.
-    if (colEl && colEl.classList.contains('collapsed')) { keepOpenAt = layout[ci].start; rebuild(); colEl = columnsEl.querySelector(`.column[data-index="${ci}"]`); }
+    if (colEl && colEl.classList.contains('collapsed')) { keepOpenAt = layout[ci].start; rebuild(); colEl = columnEl(ci); }
     if (!colEl || colEl.classList.contains('collapsed')) return;
     startEdit(colEl, target);
     // The header reached into a new column: bring that column to one third of the screen.
@@ -2883,7 +3232,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   // files in place. That makes saving work in every browser (Chrome and Edge can also do it themselves).
   let filePath = null; // full path of the open file, when it was opened through the local server
   const API_HEADERS = { 'X-Column-Reader': '1' };
-  const APP_VERSION = '2026.12.18-184';
+  const APP_VERSION = '2026.12.18-200';
   let serverFiles = null, serverUp = false, serverProblem = ''; // serverFiles: dialogs available; serverUp: can write files
   // Asks the local server what it can do. Checked again whenever it was not reachable, so the app recovers
   // when the server starts after the app window (for example when the installed app was opened directly).
@@ -3036,7 +3385,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       text: sourceText, name: sourceName, size: sourceSize, handle: fileHandle, path: filePath, eol,
       breaks: breaks.slice(), columnWidths: columnWidths.slice(), columnWrap: columnWrap.slice(),
       undoStack, redoStack, savedText, dirty, settings: fileSettings(), viewUndo, viewRedo, viewBase,
-      scrollRel: Math.round(reader.scrollLeft - leadPad), cursorPos
+      scrollRel: scrollRelNow(), cursorPos
     });
   }
   function activateDoc(doc) {
@@ -3910,7 +4259,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     applyCssSettings();
     rebuild();
     saveFileState();
-    const first = columnsEl.firstElementChild;
+    const first = columnEl(0);
     if (first) startEdit(first, 0);
     // A new file opens with its column line one third of the way across the screen.
     const line = first && first.querySelector(':scope > .resize-handle');
@@ -4146,6 +4495,10 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       el.append(title, row);
     });
   }
+  let scrollLen = 100;      // scrollbar length, % of the reader (100 = the browser's own scrollbar)
+  let scrollVertical = false; // scrollbar down the right edge instead of along the bottom (top = first column)
+  let scrollPos = 50;         // where a short scrollbar sits along its edge: 0 = left / top, 50 = centre, 100 = right / bottom
+  let scrollOther = { len: 100, pos: 50 }; // length and position kept for the orientation not in use
   let jumpPos = 33;   // where automatic scroll jumps put a column's line, in % of the screen width from the left
   let barOpacity = 85, barOpacityChosen = false; // 85% unless the person picked another value
   function setBarOpacity(v) {
@@ -4203,6 +4556,56 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     row2.append(s2, l2);
     el.append(title2, row2);
   }
+  function addScrollbarRows(el) {
+    const t = document.createElement('div');
+    t.className = 'pop-title pop-title-btn'; t.style.marginTop = '12px';
+    const ob = document.createElement('button');
+    ob.type = 'button'; ob.className = 'pop-orient'; ob.id = 'scroll-dir';
+    ob.title = 'Scrollbar orientation: along the bottom (Horizontal) or down the right edge (Vertical). Length and position are kept for each.';
+    const tt = document.createElement('span'); tt.textContent = 'Scrollbar length';
+    t.append(ob, tt);
+    const row = document.createElement('div'); row.className = 'pop-row';
+    const sl = document.createElement('input');
+    sl.type = 'range'; sl.id = 'scroll-len'; sl.min = '20'; sl.max = '100'; sl.step = '1'; sl.value = String(scrollLen);
+    const lab = document.createElement('span'); lab.textContent = scrollLen + '%';
+    sl.addEventListener('input', () => { scrollLen = Math.max(20, Math.min(100, Math.round(+sl.value))); lab.textContent = scrollLen + '%'; applyScrollbarMode(); });
+    sl.addEventListener('change', savePreferences);
+    row.title = 'How long the scrollbar is. 100% = full length. Under 67%, a Scrollbar position slider appears.';
+    t.title = row.title;
+    row.append(sl, lab);
+    // Position slider: only offered while the scrollbar is shorter than two thirds of the width.
+    const pt = document.createElement('div');
+    pt.className = 'pop-title'; pt.style.marginTop = '12px'; pt.textContent = 'Scrollbar position';
+    const prow = document.createElement('div'); prow.className = 'pop-row';
+    const ps = document.createElement('input');
+    ps.type = 'range'; ps.id = 'scroll-pos'; ps.min = '0'; ps.max = '100'; ps.step = '1'; ps.value = String(scrollPos);
+    const plab = document.createElement('span');
+    const posText = () => scrollPos === 50 ? (scrollVertical ? 'Middle' : 'Centre') : scrollPos === 0 ? (scrollVertical ? 'Top' : 'Left') : scrollPos === 100 ? (scrollVertical ? 'Bottom' : 'Right') : scrollPos + '%';
+    plab.textContent = posText();
+    ps.addEventListener('input', () => { scrollPos = Math.max(0, Math.min(100, Math.round(+ps.value))); plab.textContent = posText(); applyScrollbarMode(); });
+    ps.addEventListener('change', savePreferences);
+    prow.title = 'Where the short scrollbar sits along its edge: 0% = left (top), 50% = centre, 100% = right (bottom).';
+    pt.title = prow.title;
+    prow.append(ps, plab);
+    const showPos = () => { pt.hidden = prow.hidden = !(scrollLen < 67); prow.style.display = prow.hidden ? 'none' : ''; };
+    showPos();
+    sl.addEventListener('input', showPos);
+    const showOrient = () => {
+      ob.textContent = scrollVertical ? 'Vertical' : 'Horizontal';
+      sl.value = String(scrollLen); lab.textContent = scrollLen + '%';
+      ps.value = String(scrollPos); plab.textContent = posText();
+      showPos();
+    };
+    ob.addEventListener('click', () => {
+      // Each orientation keeps its own length and position.
+      const keep = { len: scrollLen, pos: scrollPos };
+      scrollVertical = !scrollVertical;
+      scrollLen = scrollOther.len; scrollPos = scrollOther.pos; scrollOther = keep;
+      showOrient(); applyScrollbarMode(); savePreferences();
+    });
+    showOrient();
+    el.append(t, row, pt, prow);
+  }
   // Right-click on empty space on the control bar: just the opacity slider.
   function barOpacityPopover(x, y) {
     showPopover(x, y, el => addOpacityRow(el, 'Control bar and scrollbar opacity'));
@@ -4222,6 +4625,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       el.append(q, h);
       addOpacityRow(el, 'Control bar and scrollbar opacity');
       addJumpRow(el);
+      addScrollbarRows(el);
       const hm = document.createElement('button');
       hm.type = 'button'; hm.className = 'pop-wide-btn'; hm.textContent = 'Header menu…';
       hm.title = 'Make, edit and pick your headers';
@@ -4331,6 +4735,84 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     if (Math.abs(wheelSpeed) < 0.2 || reader.scrollLeft === before) { stopWheelGlide(); return; }
     wheelFrame = requestAnimationFrame(wheelStep);
   }
+  // Own scrollbar (see #xscroll CSS): drawn whenever the length is under 100% or it is vertical.
+  {
+    const bar = document.getElementById('xscroll'), thumb = bar.querySelector('.xs-thumb');
+    const THICK = 12, MIN_THUMB = 32;
+    let geo = null;
+    function layoutBar() {
+      const own = !reader.hidden; // always our own scrollbar now, so changing its length never relays the page
+      bar.hidden = !own;
+      if (!own) { geo = null; return; }
+      const mr = reader.parentElement.getBoundingClientRect(), rr = reader.getBoundingClientRect();
+      const max = Math.max(0, reader.scrollWidth - reader.clientWidth);
+      if (scrollVertical) {
+        const full = rr.height - 16, len = Math.max(60, full * scrollLen / 100);
+        const top = rr.top - mr.top + 8 + (full - len) * (scrollLen < 67 ? scrollPos : 50) / 100;
+        Object.assign(bar.style, { left: (rr.right - mr.left + 3) + 'px', top: top + 'px', width: THICK + 'px', height: len + 'px' });
+        geo = { len, max };
+      } else {
+        const full = rr.width - 24, len = Math.max(80, full * scrollLen / 100);
+        Object.assign(bar.style, { left: (rr.left - mr.left + 12 + (full - len) * (scrollLen < 67 ? scrollPos : 50) / 100) + 'px', top: (rr.bottom - mr.top - THICK - 3) + 'px', width: len + 'px', height: THICK + 'px' });
+        geo = { len, max };
+      }
+      geo.thumb = Math.min(geo.len, Math.max(MIN_THUMB, geo.len * reader.clientWidth / Math.max(1, reader.scrollWidth)));
+      placeThumb();
+    }
+    function placeThumb() {
+      if (!geo) return;
+      const pos = geo.max ? reader.scrollLeft / geo.max * (geo.len - geo.thumb) : 0;
+      if (scrollVertical) Object.assign(thumb.style, { left: '2px', right: '2px', top: pos + 'px', height: geo.thumb + 'px', width: '' , bottom: '' });
+      else Object.assign(thumb.style, { top: '2px', bottom: '2px', left: pos + 'px', width: geo.thumb + 'px', height: '', right: '' });
+    }
+    let barFrame = 0;
+    window.applyScrollbarMode = () => {
+      // Only switching between the browser's scrollbar and our own changes the page layout (and needs a
+      // rebuild, which is slow for huge files). Moving the length / position sliders just moves the bar.
+      const own = true;
+      const changed = document.body.classList.contains('own-scroll') !== own || document.body.classList.contains('vscroll') !== scrollVertical;
+      document.body.classList.toggle('own-scroll', own);
+      document.body.classList.toggle('vscroll', scrollVertical);
+      if (!barFrame) barFrame = requestAnimationFrame(() => { barFrame = 0; layoutBar(); });
+      if (changed && typeof scheduleRebuild === 'function' && !reader.hidden) scheduleRebuild();
+    };
+    reader.addEventListener('scroll', placeThumb, { passive: true });
+    new ResizeObserver(() => requestAnimationFrame(layoutBar)).observe(reader);
+    new ResizeObserver(() => requestAnimationFrame(layoutBar)).observe(columnsEl);
+    new MutationObserver(() => requestAnimationFrame(layoutBar)).observe(reader, { attributes: true, attributeFilter: ['hidden'] });
+    const along = e => scrollVertical ? e.clientY : e.clientX;
+    thumb.addEventListener('pointerdown', e => {
+      if (e.button !== 0 || !geo) return;
+      e.preventDefault(); e.stopPropagation(); stopWheelGlide();
+      const start = along(e), startLeft = reader.scrollLeft, per = geo.max / Math.max(1, geo.len - geo.thumb);
+      bar.classList.add('dragging'); thumb.setPointerCapture(e.pointerId); barHeld = true;
+      const move = ev => { reader.scrollLeft = startLeft + (along(ev) - start) * per; };
+      const up = () => { bar.classList.remove('dragging'); if (barHeld) { barHeld = false; fillScreen(); } thumb.removeEventListener('pointermove', move); thumb.removeEventListener('pointerup', up); thumb.removeEventListener('pointercancel', up); };
+      thumb.addEventListener('pointermove', move); thumb.addEventListener('pointerup', up); thumb.addEventListener('pointercancel', up);
+    });
+    bar.addEventListener('pointerdown', e => {
+      if (e.target !== bar || e.button !== 0 || !geo) return;
+      // Like the browser's scrollbar: one page toward the pointer, then keep paging while held until the thumb reaches it.
+      e.preventDefault(); stopWheelGlide();
+      let px = along(e), timer = 0;
+      const dirNow = () => { const tr = thumb.getBoundingClientRect(); const a = scrollVertical ? tr.top : tr.left, z = scrollVertical ? tr.bottom : tr.right; return px < a ? -1 : px > z ? 1 : 0; };
+      const page = () => { const d = dirNow(); if (d) reader.scrollBy({ left: d * reader.clientWidth * 0.875, behavior: 'smooth' }); return d; };
+      const stop = () => { clearTimeout(timer); window.removeEventListener('pointerup', stop, true); window.removeEventListener('pointercancel', stop, true); bar.removeEventListener('pointermove', move); };
+      const move = ev => { px = along(ev); };
+      const repeat = () => { if (page()) timer = setTimeout(repeat, 110); else stop(); };
+      page();
+      timer = setTimeout(repeat, 400);
+      bar.addEventListener('pointermove', move);
+      window.addEventListener('pointerup', stop, true); window.addEventListener('pointercancel', stop, true);
+    });
+    bar.addEventListener('wheel', e => {
+      // Same feel as over the text (the browser's scrollbar sat inside the reader, so it got the reader's wheel glide).
+      e.preventDefault();
+      reader.dispatchEvent(new WheelEvent('wheel', { deltaX: e.deltaX, deltaY: e.deltaY, deltaMode: e.deltaMode, bubbles: true, cancelable: true }));
+    }, { passive: false });
+    bar.addEventListener('contextmenu', e => e.preventDefault());
+    window.applyScrollbarMode();
+  }
   function stopWheelGlide() { cancelAnimationFrame(wheelFrame); wheelFrame = 0; wheelSpeed = 0; }
   reader.addEventListener('wheel', event => {
     if (event.ctrlKey) return; // font size (handled below)
@@ -4364,9 +4846,9 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     } else if (event.key === 'ArrowLeft' || event.key === 'PageUp') {
       event.preventDefault(); reader.scrollBy({ left: -amount, behavior: 'smooth' });
     } else if (event.key === 'Home') {
-      event.preventDefault(); reader.scrollTo({ left: leadPad - HOME_INSET, behavior: 'smooth' });
+      event.preventDefault(); scrollToX(-HOME_INSET - 2, true);
     } else if (event.key === 'End') {
-      event.preventDefault(); reader.scrollTo({ left: reader.scrollWidth, behavior: 'smooth' });
+      event.preventDefault(); scrollToX(colsTotal + leadPad, true);
     }
   });
 
@@ -4413,6 +4895,10 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       barOpacity,
       barOpacityChosen,
       jumpPos,
+      scrollLen,
+      scrollPos,
+      scrollVertical,
+      scrollOther,
       cleanView
     };
   }
@@ -4425,12 +4911,17 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     if ([0.25, 0.5, 1].includes(+p.fontStep)) fontStep = +p.fontStep;
     if (p.barOpacityChosen && Number.isFinite(+p.barOpacity)) { barOpacityChosen = true; setBarOpacity(p.barOpacity); }
     if (Number.isFinite(+p.jumpPos) && p.jumpPos !== '' && p.jumpPos !== null) jumpPos = Math.max(0, Math.min(90, Math.round(+p.jumpPos)));
+    if ('scrollLen' in p && Number.isFinite(+p.scrollLen)) scrollLen = Math.max(20, Math.min(100, Math.round(+p.scrollLen)));
+    if ('scrollPos' in p && Number.isFinite(+p.scrollPos)) scrollPos = Math.max(0, Math.min(100, Math.round(+p.scrollPos)));
+    if ('scrollVertical' in p) scrollVertical = p.scrollVertical === true;
+    if (p.scrollOther && Number.isFinite(+p.scrollOther.len) && Number.isFinite(+p.scrollOther.pos)) scrollOther = { len: Math.max(20, Math.min(100, Math.round(+p.scrollOther.len))), pos: Math.max(0, Math.min(100, Math.round(+p.scrollOther.pos))) };
+    if (window.applyScrollbarMode) window.applyScrollbarMode();
     setWordWrapUI();
     setTheme(false); // dark theme only
     applyCssSettings();
   }
 
-  function fileSettings() { const s = currentSettings(); delete s.fontStep; delete s.barOpacity; delete s.barOpacityChosen; delete s.jumpPos; delete s.cleanView; return s; }
+  function fileSettings() { const s = currentSettings(); delete s.fontStep; delete s.barOpacity; delete s.barOpacityChosen; delete s.jumpPos; delete s.scrollLen; delete s.scrollPos; delete s.scrollVertical; delete s.scrollOther; delete s.cleanView; return s; }
   function savePreferences() {
     try { localStorage.setItem(preferenceKey, JSON.stringify(currentSettings())); } catch (_) {}
     saveFileState();
@@ -4447,6 +4938,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   function readFileStates() {
     try { return JSON.parse(localStorage.getItem(filesKey) || '{}') || {}; } catch (_) { return {}; }
   }
+  const trimTail = a => { let n = a.length; while (n && a[n - 1] == null) n--; return a.slice(0, n); };
   function saveFileState() {
     scheduleViewCommit();
     if (!sourceName || reader.hidden) return;
@@ -4457,10 +4949,10 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
       all[sourceName] = {
         size: sourceSize,
         savedAt: Date.now(),
-        scrollRel: Math.round(reader.scrollLeft - leadPad),
+        scrollRel: scrollRelNow(),
         settings: fileSettings(),
-        columnWidths,
-        columnWrap,
+        columnWidths: trimTail(columnWidths),
+        columnWrap: trimTail(columnWrap),
         breaks: normalizeBreaks(breaks)
       };
       const names = Object.keys(all);
@@ -4591,14 +5083,13 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     CSS.highlights.delete('find-match'); CSS.highlights.delete('find-current');
     if (findBar.hidden || !findMatches.length) return;
     const len = fbFind.value.length, all = new Highlight(), cur = new Highlight();
-    const rr = reader.getBoundingClientRect();
-    for (let n = 0; n < findMatches.length; n++) {
+    // Only the drawn columns (on and near the screen) can be marked; more are marked as they are drawn.
+    if (renderHi < renderLo) return;
+    const from = layout[renderLo].start, to = layout[renderHi].end;
+    let n0 = 0, n1 = findMatches.length;
+    while (n0 < n1) { const m = (n0 + n1) >> 1; if (findMatches[m] + len <= from) n0 = m + 1; else n1 = m; }
+    for (let n = n0; n < findMatches.length && findMatches[n] < to; n++) {
       const a = findMatches[n];
-      if (n !== findIndex && n % 1 === 0 && findMatches.length > 3000) {
-        // Many matches: only mark those in columns near the screen.
-        const L = layout.findIndex(c => a < c.end); const el = L >= 0 && columnsEl.querySelector(`.column[data-index="${L}"]`);
-        if (!el) continue; const r = el.getBoundingClientRect(); if (r.right < rr.left - rr.width || r.left > rr.right + rr.width) continue;
-      }
       try {
         const range = document.createRange();
         const [sn, so] = domPoint(a), [en, eo] = domPoint(a + len);
@@ -4617,7 +5108,7 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
   // Scroll sideways so the column holding this offset is on screen.
   function revealOffset(a) {
     const i = layout.findIndex(c => a < c.end);
-    const el = columnsEl.querySelector(`.column[data-index="${i < 0 ? layout.length - 1 : i}"]`);
+    const el = columnEl(i < 0 ? layout.length - 1 : i);
     if (!el) return;
     const r = el.getBoundingClientRect(), rr = reader.getBoundingClientRect();
     if (r.left < rr.left + 8 || r.right > rr.right - 8) reader.scrollLeft += r.left - rr.left - Math.max(HOME_INSET, (rr.width - r.width) / 2 > 0 ? Math.min(80, (rr.width - r.width) / 2) : HOME_INSET);
@@ -4762,9 +5253,12 @@ Right-click: Save as…" aria-label="Save" disabled><svg viewBox="0 0 24 24" ari
     else if (e.key === 'F3' && !findBar.hidden) { e.preventDefault(); e.stopPropagation(); stepFind(e.shiftKey ? -1 : 1); }
   }, true);
   // The columns are rebuilt after edits, resizes and settings changes: mark the matches again.
-  new MutationObserver(() => { if (!findBar.hidden) { computeMatches(); if (findIndex >= findMatches.length) findIndex = findMatches.length - 1; updateFindCount(); schedulePaint(); } })
+  onColumnsDrawn = () => { if (!findBar.hidden) schedulePaint(); };
+  let findGen = -1;
+  new MutationObserver(() => { if (findGen === layoutGen) return; findGen = layoutGen; if (!findBar.hidden) { computeMatches(); if (findIndex >= findMatches.length) findIndex = findMatches.length - 1; updateFindCount(); schedulePaint(); } })
     .observe(columnsEl, { childList: true });
-  const observer = new MutationObserver(savePreferences);
+  let prefsGen = -1;
+  const observer = new MutationObserver(() => { if (prefsGen !== layoutGen) { prefsGen = layoutGen; savePreferences(); } }); // after each rebuild, not each scroll
   observer.observe(columnsEl, {childList:true});
   i18nStart();
 })();
