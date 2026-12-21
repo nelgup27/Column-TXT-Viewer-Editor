@@ -77,8 +77,11 @@ jobs:
           "APP_VERSION=$appVer" >> $env:GITHUB_ENV
           $kits = Join-Path ${env:ProgramFiles(x86)} 'Windows Kits\10\bin'
           $tool = { param($n) Get-ChildItem $kits -Recurse -Filter $n | Where-Object { $_.FullName -match '\\x64\\' } | Sort-Object FullName -Descending | Select-Object -First 1 -ExpandProperty FullName }
-          $makeappx = & $tool 'makeappx.exe'; $signtool = & $tool 'signtool.exe'
-          "makeappx: $makeappx"; "signtool: $signtool"
+          $makeappx = & $tool 'makeappx.exe'; $signtool = & $tool 'signtool.exe'; $makepri = & $tool 'makepri.exe'
+          "makeappx: $makeappx"; "signtool: $signtool"; "makepri: $makepri"
+          # resources.pri lets Windows pick the taskbar sizes and unplated icons (else: accent-coloured square).
+          & $makepri createconfig /cf priconfig.xml /dq en-US /pv 10.0.0 /o
+          if ($LASTEXITCODE) { throw 'makepri createconfig failed' }
 
           $publisher = 'CN=Column TXT Viewer and Editor (self-signed)'
           $template = Get-Content desktop/store-package/AppxManifest.template.xml -Raw
@@ -92,6 +95,12 @@ jobs:
               Replace('{{PUBLISHER_NAME}}', 'Column TXT Viewer &amp; Editor').Replace('{{APP_NAME}}', 'Column TXT Viewer &amp; Editor').
               Replace('{{VERSION}}', $pkgVer).Replace('ProcessorArchitecture="x64"', "ProcessorArchitecture=`"$arch`"")
             [IO.File]::WriteAllText((Join-Path (Resolve-Path $stage) 'AppxManifest.xml'), $xml, (New-Object Text.UTF8Encoding($false)))
+            & $makepri new /pr $stage /cf priconfig.xml /mn "$stage/AppxManifest.xml" /of "$stage/resources.pri" /o
+            if ($LASTEXITCODE) { throw "makepri $arch failed" }
+            & $makepri dump /if "$stage/resources.pri" /of "pri-$arch.xml" /o | Out-Null
+            $n = (Select-String -Path "pri-$arch.xml" -Pattern 'Square44x44Logo\.targetsize-\d+_altform-unplated').Count
+            "resources.pri ($arch): $n unplated taskbar icons indexed"
+            if ($n -lt 10) { throw "resources.pri for $arch is missing the unplated icons" }
             & $makeappx pack /d $stage /p "pkgs/ColumnTxtViewer_${pkgVer}_$arch.msix" /o
             if ($LASTEXITCODE) { throw "makeappx pack $arch failed" }
           }

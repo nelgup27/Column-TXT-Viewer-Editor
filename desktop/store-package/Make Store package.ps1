@@ -47,6 +47,16 @@ if (-not $makeappx) {
 }
 # One package per processor: x64 from "files", and ARM64 from "files-arm64" when that folder has
 # ColumnTxtViewer.exe (from the windows-arm64 zip). Upload every .msix made here to the same submission.
+# MakePri (also in the Windows SDK) indexes the icon variants into resources.pri. Without that file
+# Windows ignores the taskbar/Start icon sizes and the unplated versions, and draws the plain icon
+# on a coloured square (your accent colour) instead.
+$makepri = Get-ChildItem $kits -Recurse -Filter makepri.exe -ErrorAction SilentlyContinue |
+  Where-Object { $_.FullName -match '\\x64\\' } | Sort-Object FullName -Descending | Select-Object -First 1
+if (-not $makepri) { throw 'MakePri.exe (part of the Windows SDK) was not found.' }
+$priConfig = Join-Path $env:TEMP 'ctv-priconfig.xml'
+& $makepri.FullName createconfig /cf $priConfig /dq en-US /pv 10.0.0 /o | Out-Null
+if ($LASTEXITCODE -ne 0) { throw "MakePri createconfig failed (exit $LASTEXITCODE)." }
+
 $made = @()
 foreach ($arch in @('x64', 'arm64')) {
   $src = if ($arch -eq 'x64') { $files } else { Join-Path $here 'files-arm64' }
@@ -65,6 +75,8 @@ foreach ($arch in @('x64', 'arm64')) {
     [System.IO.File]::WriteAllText((Join-Path $stage 'AppxManifest.xml'), $archXml, (New-Object System.Text.UTF8Encoding($false)))
     $src = $stage
   }
+  & $makepri.FullName new /pr $src /cf $priConfig /mn (Join-Path $src 'AppxManifest.xml') /of (Join-Path $src 'resources.pri') /o | Out-Null
+  if ($LASTEXITCODE -ne 0) { throw "MakePri failed for $arch (exit $LASTEXITCODE)." }
   $out = Join-Path $here ("ColumnTxtViewer_" + $s.Version + "_" + $arch + ".msix")
   & $makeappx.FullName pack /d $src /p $out /o
   if ($LASTEXITCODE -ne 0) { throw "MakeAppx failed for $arch (exit $LASTEXITCODE)." }
